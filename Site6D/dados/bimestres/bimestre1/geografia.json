@@ -1,0 +1,47 @@
+{
+  "disciplina": "Geografia",
+  "bimestre": 1,
+  "textos": [
+    {
+      "id": "geo_1_1",
+      "titulo": "O Espaço Geográfico e a Cartografia",
+      "conteudo": "GEOGRAFIA - 1º BIMESTRE - UNIDADE 1: O ESPAÇO GEOGRÁFICO E A CARTOGRAFIA\n\n1. O QUE É ESPAÇO GEOGRÁFICO?\n   - É o espaço transformado pela ação humana ao longo do tempo.\n   - Formado pela interação entre elementos naturais e humanos.\n\n2. PAISAGEM\n   - NATURAL: formada apenas por elementos da natureza\n   - CULTURAL: modificada pela ação humana\n\n3. CARTOGRAFIA\n   - Ciência que estuda e produz mapas\n   - MAPA: representação reduzida da superfície terrestre\n\n4. ELEMENTOS DE UM MAPA\n   - TÍTULO: assunto do mapa\n   - LEGENDA: explica os símbolos e cores\n   - ESCALA: relação entre distância no mapa e real\n   - ORIENTAÇÃO: pontos cardeais (rosa dos ventos)\n\n5. COORDENADAS GEOGRÁFICAS\n   - LATITUDE: distância da Linha do Equador (0° a 90° N/S)\n   - LONGITUDE: distância do Meridiano de Greenwich (0° a 180° L/O)\n\n6. HEMISFÉRIOS\n   - Norte (Boreal): acima da Linha do Equador.\n   - Sul (Austral): abaixo da Linha do Equador.\n   - Oriental (Leste): a leste do Meridiano de Greenwich.\n   - Ocidental (Oeste): a oeste do Meridiano de Greenwich.\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Qual a diferença entre paisagem natural e cultural?\n2) O que é escala cartográfica?\n3) Qual a latitude e longitude aproximada do Brasil?",
+      "perguntas": [
+        {
+          "pergunta": "O que caracteriza o espaço geográfico, segundo o texto?",
+          "opcoes": [
+            "É o espaço transformado pela ação humana ao longo do tempo",
+            "É apenas o espaço natural intocado",
+            "É somente o espaço urbano das grandes cidades",
+            "É o espaço existente fora do planeta Terra"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "Nos mapas, o elemento que explica o significado dos símbolos e das cores é a:",
+          "opcoes": [
+            "Escala",
+            "Legenda",
+            "Orientação",
+            "Latitude"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "A latitude é medida a partir de qual referência?",
+          "opcoes": [
+            "Linha do Equador",
+            "Meridiano de Greenwich",
+            "Rosa dos ventos",
+            "Escala gráfica"
+          ],
+          "correta": 0
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Desenhe o caminho da sua casa até a escola em um mapa simples contendo título, legenda, rosa dos ventos (orientação) e escala. Identifique se a paisagem do trajeto é natural, cultural ou mista.",
+        "palavra_chave": "estou lendo"
+      }
+    }
+  ]
+}

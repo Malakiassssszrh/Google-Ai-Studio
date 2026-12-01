@@ -1,0 +1,129 @@
+{
+  "disciplina": "Introdução",
+  "bimestre": 1,
+  "textos": [
+    {
+      "id": "intro_1_1",
+      "titulo": "O que é o PNLD e Como Estudar",
+      "conteudo": "INTRODUÇÃO: O QUE É O PNLD E POR QUE ELE É IMPORTANTE PARA VOCÊ?\n\nO PNLD (Programa Nacional do Livro e do Material Didático) é o programa do governo que compra e distribui livros didáticos para todas as escolas públicas do Brasil. O FNDE (Fundo Nacional de Desenvolvimento da Educação) e o MEC trabalham juntos para que os livros cheguem até você.\n\nPara o 6º ano, os livros são escolhidos com muito cuidado por especialistas e professores de todo o país.\n\nOs livros didáticos aprovados pelo PNLD 2024 para os anos finais incluem obras de diversas editoras como FTD, Moderna, Saraiva, Ática, SM e outras. Eles são organizados em 4 volumes (um para cada bimestre) e incluem versões impressas e digitais.\n\nO Objeto 3 do PNLD 2024 também contempla obras literárias em Língua Portuguesa e em Língua Inglesa. Para o 6º e 7º anos (Categoria 1), estão disponíveis obras como 'Sherlock Holmes: Casos extraordinários' e 'O Pequeno Príncipe', além de materiais de apoio para o professor com biografias, propostas de atividades e referências complementares.\n\nCOMO ESTUDAR: DICAS PARA QUEM TEM DIFICULDADE\n\nSe você acha que é 'burro' ou 'jumento' para estudar, esqueça isso AGORA! Você só precisa aprender DO JEITO CERTO. Aqui vão as dicas:\n\n1. DIVIDA O PROBLEMA: Se a matéria parece gigante, divida em partes pequenas.\n\n2. USE EXEMPLOS REAIS: A matemática está no troco do pão, a ciência está no corpo humano, a geografia está no bairro onde você mora.\n\n3. EXPLIQUE PARA ALGUÉM: Se você consegue ensinar um amigo imaginário, é sinal de que aprendeu.\n\n4. FAÇA PERGUNTAS: Não entendeu? PERGUNTE! Não fique com vergonha.\n\n5. TAREFAS EXPLORATÓRIAS: Pesquisas mostram que tarefas bem planejadas e contextualizadas podem melhorar significativamente o aprendizado.\n\nO conhecimento é a maior ferramenta que um ser humano pode possuir. No 6º ano do Ensino Fundamental, você inicia uma jornada de aprofundamento intelectual que o acompanhará por toda a vida.",
+      "perguntas": [
+        {
+          "pergunta": "O que é o PNLD, segundo o texto?",
+          "opcoes": [
+            "Programa do governo que compra e distribui livros didáticos para as escolas públicas do Brasil",
+            "Programa de televisão educativa",
+            "Concurso nacional de redação",
+            "Aplicativo de notas escolares"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "Quais instituições trabalham juntas para que os livros cheguem até você?",
+          "opcoes": [
+            "MEC e FNDE",
+            "Ibope e Corpo de Bombeiros",
+            "ONU e UNICEF",
+            "Detran e Correios"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "Qual das dicas de estudo abaixo é apresentada no texto?",
+          "opcoes": [
+            "Dividir o problema em partes pequenas",
+            "Estudar tudo de uma vez só no final do ano",
+            "Ler apenas o título das matérias",
+            "Desistir ao encontrar uma dúvida"
+          ],
+          "correta": 0
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Escreva um plano de estudo para a próxima semana com 5 passos, aplicando as dicas do texto (dividir em partes, usar exemplos reais, explicar para alguém, fazer perguntas e usar tarefas exploratórias).",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "intro_1_2",
+      "titulo": "Habilidades Transversais",
+      "conteudo": "HABILIDADES TRANSVERSAIS PARA VIRAR UM 'GÊNIO' EM QUALQUER MATÉRIA\n\nAntes de entrarmos nos conteúdos, que tal aprender alguns 'macetes' que vão te ajudar a estudar qualquer coisa?\n\n1. PENSAMENTO COMPUTACIONAL: É a capacidade de resolver problemas de forma lógica, como um computador faria. Isso não tem nada a ver com programar, mas sim com organizar seu pensamento!\n   - DECOMPOSIÇÃO: Quando um problema parece gigante, divida ele em partes pequenas.\n   - RECONHECIMENTO DE PADRÕES: Ao fazer exercícios, procure o que se repete.\n   - ABSTRAÇÃO: Foque no que é mais importante e deixe de lado os detalhes que atrapalham.\n\n2. APRENDER A APRENDER (METACOGNIÇÃO): É pensar sobre como você aprende.\n   - Pergunte a si mesmo: 'Eu entendi mesmo isso?'.\n   - Explique a matéria em voz alta para um amigo imaginário.\n   - Identifique sua melhor forma de estudar: desenhando? Escrevendo? Ouvindo?\n\n3. LEITURA E CULTURA: Ler diferentes tipos de texto ajuda a aprender melhor.\n\nHABILIDADES TRANSVERSAIS - PENSAMENTO COMPUTACIONAL\n\n1. DECOMPOSIÇÃO: Divida problemas grandes em partes pequenas.\n   Exemplo: 'Estudar matemática' → 'Estudar adição' + 'Estudar subtração' + 'Estudar multiplicação' + 'Estudar divisão'.\n\n2. RECONHECIMENTO DE PADRÕES: Procure o que se repete.\n\n3. ABSTRAÇÃO: Foque no que é mais importante.\n\n4. METACOGNIÇÃO: Pense sobre como você aprende.",
+      "perguntas": [
+        {
+          "pergunta": "No pensamento computacional, o que é DECOMPOSIÇÃO?",
+          "opcoes": [
+            "Dividir problemas grandes em partes menores",
+            "Fazer cálculos de divisão na calculadora",
+            "Ler textos longos sem parar",
+            "Memorizar fórmulas decoradas"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "METACOGNIÇÃO significa:",
+          "opcoes": [
+            "Pensar sobre como você aprende",
+            "Aprender uma nova língua estrangeira",
+            "Decorar conteúdos rapidamente",
+            "Competir com os colegas"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "Em 'Estudar matemática → Estudar adição + subtração + multiplicação + divisão', a habilidade transversal utilizada é:",
+          "opcoes": [
+            "Abstração",
+            "Decomposição",
+            "Metacognição",
+            "Leitura"
+          ],
+          "correta": 1
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Escolha uma matéria com a qual você tem dificuldade e aplique as 4 habilidades transversais: decomponha o estudo em partes; procure padrões nos exercícios; destaque o que é mais importante (abstração); e escreva como você aprende melhor (metacognição).",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "intro_1_3",
+      "titulo": "Projetos Integradores e Eletivas",
+      "conteudo": "PROJETOS INTEGRADORES E ELETIVAS - 1º BIMESTRE\n\n1. PROJETOS INTEGRADORES:\n   - Atividades que conectam diferentes disciplinas em torno de um tema comum.\n   - Desenvolvem habilidades de pesquisa, colaboração, comunicação e resolução de problemas.\n   - Exemplos: Feira de Ciências, Projeto de Leitura, Sustentabilidade na Escola.\n\n2. ELETIVAS:\n   - Disciplinas opcionais que o aluno escolhe de acordo com seus interesses.\n   - Exemplos: Robótica, Teatro, Xadrez, Culinária, Astronomia.\n\n3. PROJETO DO 1º BIMESTRE: 'DESCUBRA O MUNDO'\n   - Objetivo: Pesquisar sobre um país diferente, apresentando sua cultura, geografia, história e língua.\n   - Disciplinas envolvidas: Geografia, História, Língua Portuguesa, Artes, Música.\n   - Produto final: Cartaz, apresentação ou vídeo.\n\nCONCLUSÃO - 1º BIMESTRE\n\nVocê concluiu o estudo do 1º bimestre do 6º ano. Parabéns! Cada página estudada, cada exercício resolvido, cada dúvida superada representa um passo em direção ao seu crescimento intelectual.\n\nLembre-se:\n- Estude com regularidade (30 minutos por dia são melhores do que 3 horas em um único dia).\n- Revise o conteúdo semanalmente.\n- Não tenha medo de errar; o erro é parte do processo de aprendizado.\n- Busque ajuda sempre que precisar.\n\nAgora, você está preparado para o 2º bimestre. Continue com a mesma dedicação e disciplina. O conhecimento é a maior riqueza que você pode adquirir.\n\nVOCÊ É CAPAZ. VOCÊ É PROTAGONISTA DA SUA PRÓPRIA HISTÓRIA.",
+      "perguntas": [
+        {
+          "pergunta": "O que são projetos integradores, segundo o texto?",
+          "opcoes": [
+            "Atividades que conectam diferentes disciplinas em torno de um tema comum",
+            "Provas que valem nota extra apenas para matemática",
+            "Tarefas individuais de leitura obrigatória",
+            "Excursões sem objetivo pedagógico"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "São exemplos de ELETIVAS apresentadas no texto:",
+          "opcoes": [
+            "Robótica, Teatro, Xadrez, Culinária e Astronomia",
+            "Geografia, História e Língua Portuguesa",
+            "Português, Inglês e Matemática",
+            "Educação Física e Artes apenas"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "O projeto do 1º bimestre 'Descubra o Mundo' tem como produto final:",
+          "opcoes": [
+            "Cartaz, apresentação ou vídeo",
+            "Somente uma prova escrita",
+            "Um caderno de receitas",
+            "Uma apresentação de dança"
+          ],
+          "correta": 0
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Liste 2 projetos integradores que você gostaria de realizar na escola e 2 eletivas que escolheria. Explique, em pelo menos 3 linhas, por que cada um desperta o seu interesse.",
+        "palavra_chave": "estou lendo"
+      }
+    }
+  ]
+}

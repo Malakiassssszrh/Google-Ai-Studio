@@ -1,0 +1,47 @@
+{
+  "disciplina": "História da Cultura",
+  "bimestre": 1,
+  "textos": [
+    {
+      "id": "hisc_1_1",
+      "titulo": "O que é Cultura e a Formação da Cultura Brasileira",
+      "conteudo": "HISTÓRIA DA CULTURA - 1º BIMESTRE - UNIDADE 1: O QUE É CULTURA\n\n1. O QUE É CULTURA?\n   - Conjunto de conhecimentos, crenças, valores, artes, costumes, tradições, leis, linguagens e técnicas de um povo.\n   - É o que nos diferencia dos outros animais.\n\n2. CULTURA MATERIAL E IMATERIAL:\n   - MATERIAL: objetos físicos (ferramentas, roupas, casas, monumentos, obras de arte)\n   - IMATERIAL: manifestações simbólicas (língua, mitos, crenças, rituais, festas, danças, músicas, valores)\n\n3. DIVERSIDADE CULTURAL:\n   - Cada sociedade desenvolve sua própria cultura.\n   - É importante respeitar e valorizar as diferenças, combatendo o preconceito.\n\n4. FORMAÇÃO DA CULTURA BRASILEIRA:\n   - Resultado da fusão (miscigenação) de três grandes matrizes:\n\n   A) HERANÇA INDÍGENA:\n      - Alimentos: mandioca, milho, batata-doce, guaraná, açaí\n      - Costumes: banho diário, uso de redes\n      - Língua: palavras (tapioca, beija-flor, sucupira, capim)\n      - Artesanato: cerâmica, cestaria, plumária\n      - Crenças: respeito à natureza, mitos (Saci, Boitatá, Curupira)\n\n   B) HERANÇA AFRICANA:\n      - Música e dança: samba, maracatu, capoeira, candomblé\n      - Alimentos: feijão, azeite de dendê, vatapá, acarajé\n      - Religiões: Candomblé, Umbanda\n      - Língua: palavras (samba, caçula, moleque, tanga)\n\n   C) HERANÇA EUROPEIA (PORTUGUESA):\n      - Língua: português (oficial)\n      - Religião: catolicismo\n      - Arquitetura: igrejas, casarões coloniais\n      - Costumes: festas juninas, futebol\n\nEXERCÍCIO DE FIXAÇÃO:\n1) O que é cultura? Dê três exemplos de elementos culturais.\n2) Quais são as três grandes matrizes da cultura brasileira?\n3) Dê um exemplo de patrimônio cultural brasileiro.",
+      "perguntas": [
+        {
+          "pergunta": "Segundo o texto, o que é cultura?",
+          "opcoes": [
+            "Conjunto de conhecimentos, crenças, valores, artes, costumes e técnicas de um povo",
+            "Somente as obras de arte guardadas em museus",
+            "Apenas a língua oficial de um país",
+            "Um único prato típico de uma região"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "Quais são as três grandes matrizes que formam a cultura brasileira?",
+          "opcoes": [
+            "Indígena, africana e europeia (portuguesa)",
+            "Oriental, europeia e africana",
+            "Indígena, asiática e nórdica",
+            "Europeia, africana e árabe"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "São exemplos de cultura IMATERIAL:",
+          "opcoes": [
+            "Ferramentas e roupas",
+            "Língua, mitos, rituais e danças",
+            "Casas e monumentos",
+            "Obras de arte em bronze"
+          ],
+          "correta": 1
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Escolha 3 elementos do seu cotidiano (comidas, palavras, músicas, festas ou objetos) e identifique a partir de qual matriz cultural da formação brasileira (indígena, africana ou europeia) cada um chegou. Explique brevemente.",
+        "palavra_chave": "estou lendo"
+      }
+    }
+  ]
+}

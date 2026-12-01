@@ -1,0 +1,181 @@
+{
+  "disciplina": "Ciências",
+  "bimestre": 1,
+  "textos": [
+    {
+      "id": "cie_1_1",
+      "titulo": "O que é Matéria e suas Propriedades",
+      "conteudo": "CIÊNCIAS - 1º BIMESTRE - UNIDADE 1: O QUE É MATÉRIA\n\n1. CONCEITO DE MATÉRIA\nMatéria é tudo aquilo que tem massa e ocupa lugar no espaço (possui volume). Tudo ao nosso redor é feito de matéria: o ar que respiramos, a água que bebemos, a carteira da escola, os livros e o nosso próprio corpo.\n\n2. MASSA E VOLUME\n- MASSA: é a quantidade de matéria que um corpo possui. Medida em gramas (g) ou quilogramas (kg) usando balanças.\n- VOLUME: é o espaço ocupado por um corpo. Medido em litros (L), mililitros (mL) ou centímetros cúbicos (cm³).\n\n3. PROPRIEDADES GERAIS DA MATÉRIA\nSão características comuns a toda matéria, sem exceção:\n- Inércia: um corpo tende a manter seu estado de repouso ou movimento até que uma força atue sobre ele.\n- Impenetrabilidade: dois corpos não podem ocupar o mesmo lugar no espaço ao mesmo tempo.\n- Compressibilidade: a matéria pode ter seu volume reduzido quando submetida a uma pressão (muito visível nos gases).\n- Elasticidade: capacidade da matéria de retornar ao seu volume inicial após o término da pressão.\n- Divisibilidade: a matéria pode ser dividida em porções menores sem perder suas propriedades básicas.\n\n4. PROPRIEDADES ESPECÍFICAS\nPermitem diferenciar um material do outro:\n- Dureza: resistência que uma substância oferece ao ser riscada por outra (o diamante é o mineral natural mais duro).\n- Densidade: relação entre massa e volume (d = massa / volume). Determina por que certos objetos flutuam na água e outros afundam.\n- Pontos de Fusão e Ebulição: temperaturas em que ocorrem as transformações de estado físico.",
+      "perguntas": [
+        {
+          "pergunta": "Qual é a definição científica de matéria?",
+          "opcoes": [
+            "Tudo o que tem massa e ocupa lugar no espaço",
+            "Apenas o que podemos ver com os olhos",
+            "Somente os objetos sólidos e pesados",
+            "A energia que vem do Sol"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "A propriedade segundo a qual dois corpos não podem ocupar o mesmo espaço ao mesmo tempo chama-se:",
+          "opcoes": [
+            "Compressibilidade",
+            "Impenetrabilidade",
+            "Elasticidade",
+            "Inércia"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Por que um pedaço de madeira flutua na água e uma moeda de metal afunda?",
+          "opcoes": [
+            "Porque a madeira tem maior densidade que a água",
+            "Porque a moeda é mais redonda que a madeira",
+            "Porque a madeira é menos densa que a água, e a moeda é mais densa",
+            "Porque a água empurra a madeira para fora"
+          ],
+          "correta": 2
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Dê 3 exemplos de matéria presentes na sua casa e descreva o estado físico de cada uma. Em seguida, explique por que o ar é considerado matéria mesmo quando não conseguimos vê-lo.",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "cie_1_2",
+      "titulo": "Estados Físicos da Matéria",
+      "conteudo": "CIÊNCIAS - 1º BIMESTRE - UNIDADE 2: ESTADOS FÍSICOS DA MATÉRIA\n\n1. COMO A MATÉRIA SE ORGANIZA\nA matéria é formada por partículas minúsculas. A forma e o volume dos corpos dependem de como essas partículas estão organizadas e com que intensidade elas se atraem ou se movimentam.\n\n2. OS TRÊS ESTADOS FÍSICOS FUNDAMENTAIS\n- ESTADO SÓLIDO:\n  * As partículas estão muito unidas e organizadas, vibrando em posições quase fixas.\n  * Possui forma definida e volume constante.\n  * Exemplos: uma pedra, um lápis, o gelo, uma mesa.\n\n- ESTADO LÍQUIDO:\n  * As partículas têm maior liberdade de movimento e deslizam umas sobre as outras.\n  * Possui volume constante, mas assume a forma do recipiente em que é colocado.\n  * Exemplos: água mineral, suco, leite, óleo vegetal.\n\n- ESTADO GASOSO:\n  * As partículas estão muito afastadas umas das outras e se movem com alta velocidade em todas as direções.\n  * Não possui forma definida e nem volume constante (expande-se para ocupar todo o espaço disponível).\n  * Exemplos: o oxigênio, o gás carbônico, o vapor de água no ar.\n\n3. TEMPERATURA E ESTADO FÍSICO\nO que determina em que estado uma substância se encontra é a temperatura e a pressão ambiente. Aquecer um corpo aumenta a agitação de suas partículas; resfriar diminui a agitação.",
+      "perguntas": [
+        {
+          "pergunta": "Qual das seguintes alternativas descreve corretamente o estado líquido?",
+          "opcoes": [
+            "Forma definida e volume constante",
+            "Forma variável (do recipiente) e volume constante",
+            "Forma variável e volume variável",
+            "Partículas imóveis e totalmente compactadas"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "O que acontece com as partículas de um corpo quando ele é aquecido?",
+          "opcoes": [
+            "Elas diminuem de tamanho e congelam",
+            "Elas desaparecem e viram vácuo",
+            "Aumentam a velocidade de agitação e se afastam",
+            "Ficam completamente paradas"
+          ],
+          "correta": 2
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Imagine que você colocou água líquida em uma forminha de gelo e levou ao congelador. Explique o que acontece com a organização das moléculas de água durante esse processo.",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "cie_1_3",
+      "titulo": "Mudanças de Estado Físico",
+      "conteudo": "CIÊNCIAS - 1º BIMESTRE - UNIDADE 3: MUDANÇAS DE ESTADO FÍSICO\n\n1. AS TRANSFORMAÇÕES FÍSICAS\nQuando a matéria ganha ou perde energia térmica (calor), ela pode mudar de um estado físico para outro sem alterar sua composição química. A água continua sendo água, seja em forma de gelo, líquida ou vapor.\n\n2. MUDANÇAS COM GANHO DE CALOR (AQUECIMENTO):\n- FUSÃO: passagem do sólido para o líquido. Exemplo: gelo derretendo à temperatura ambiente (0 ºC para a água pura).\n- VAPORIZAÇÃO: passagem do líquido para o gasoso. Pode ocorrer de três modos:\n  * Evaporação: lenta e natural na superfície do líquido (roupa secando no varal).\n  * Ebulição: rápida e turbulenta com formação de bolhas em todo o líquido (água fervendo a 100 ºC ao nível do mar).\n  * Calefação: instantânea, quando o líquido toca uma superfície muito quente (gotas de água numa frigideira em brasa).\n\n3. MUDANÇAS COM PERDA DE CALOR (RESFRIAMENTO):\n- SOLIDIFICAÇÃO: passagem do líquido para o sólido. Exemplo: água virando gelo no freezer.\n- CONDENSAÇÃO (ou LIQUEFAÇÃO): passagem do gasoso para o líquido. Exemplo: gotículas de água se formando no lado externo de um copo gelado ou na tampa da panela.\n\n4. SUBLIMAÇÃO:\nÉ a passagem direta do estado sólido para o gasoso (ou vice-versa, ressublimação), sem passar pelo estado líquido.\nExemplos: naftalina bolinhas que 'desaparecem' no guarda-roupa, gelo seco (gás carbônico sólido).",
+      "perguntas": [
+        {
+          "pergunta": "Como se chama a mudança do estado gasoso para o estado líquido?",
+          "opcoes": [
+            "Fusão",
+            "Condensação ou Liquefação",
+            "Evaporação",
+            "Sublimação"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "A roupa secando calmamente no varal em um dia ensolarado é um exemplo de:",
+          "opcoes": [
+            "Ebulição",
+            "Solidificação",
+            "Evaporação",
+            "Calefação"
+          ],
+          "correta": 2
+        },
+        {
+          "pergunta": "A passagem direta do estado sólido para o estado gasoso chama-se:",
+          "opcoes": [
+            "Sublimação",
+            "Fusão",
+            "Solidificação",
+            "Condensação"
+          ],
+          "correta": 0
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Explique por que a tampa de uma panela com sopa quente fica cheia de gotas de água na parte de dentro quando a destampamos. Qual mudança de estado ocorreu ali?",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "cie_1_4",
+      "titulo": "Substâncias Puras e Misturas",
+      "conteudo": "CIÊNCIAS - 1º BIMESTRE - UNIDADE 4: SUBSTÂNCIAS PURAS E MISTURAS\n\n1. SUBSTÂNCIAS PURAS\nSão formadas por um único tipo de partícula (átomos ou moléculas iguais), com propriedades físicas constantes (pontos de fusão e ebulição fixos).\n- Substância Simples: formada por átomos de um mesmo elemento químico (Ex: gás oxigênio O2, gás hidrogênio H2).\n- Substância Composta: formada por átomos de elementos químicos diferentes combinados quimicamente (Ex: água destilada H2O, cloreto de sódio NaCl).\n\n2. MISTURAS\nSão formadas pela união física de duas ou mais substâncias diferentes, onde cada uma mantém suas propriedades.\n\n- MISTURA HOMOGÊNEA (SOLUÇÃO):\n  * Apresenta um aspecto uniforme, tendo apenas uma única fase visual.\n  * Não conseguimos distinguir os componentes, nem mesmo com auxílio de microscópio óptico.\n  * Exemplos: água com uma pitada de sal completamente dissolvido, ar atmosférico filtrado, vinagre, aço (liga metálica).\n\n- MISTURA HETEROGÊNEA:\n  * Apresenta duas ou mais fases distintas a olho nu ou ao microscópio.\n  * É possível identificar visualmente os componentes.\n  * Exemplos: água e óleo, água com areia, granito, sangue (ao microscópio observam-se células e plasma).\n\n3. MÉTODOS SIMPLES DE SEPARAÇÃO:\n- Filtração: separa sólido de líquido ou gás (ex: filtro de café).\n- Decantação: separa líquidos de densidades diferentes ou sólido assentado no fundo.\n- Separação magnética: atrai metais com ímã.\n- Catação e Peneiração: separa sólidos por tamanho manualmente.",
+      "perguntas": [
+        {
+          "pergunta": "Qual das seguintes misturas é considerada homogênea?",
+          "opcoes": [
+            "Água e óleo",
+            "Água com sal totalmente dissolvido",
+            "Água com areia",
+            "Salada de frutas"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "O que caracteriza uma mistura heterogênea?",
+          "opcoes": [
+            "Apresentar uma única fase perfeitamente uniforme",
+            "Ter duas ou mais fases visíveis com aspectos diferentes",
+            "Ser composta por apenas um tipo de molécula pura",
+            "Não poder ser separada por nenhum método físico"
+          ],
+          "correta": 1
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Se você misturar água, sal, areia e óleo em um mesmo copo, quantas fases você observará? Descreva quais substâncias ficarão juntas e como você separaria a areia do restante.",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "cie_1_5",
+      "titulo": "Energia e suas Formas no Cotidiano",
+      "conteudo": "CIÊNCIAS - 1º BIMESTRE - UNIDADE 5: ENERGIA E SUAS FORMAS\n\n1. O QUE É ENERGIA?\nEnergia é a capacidade de realizar trabalho, produzir movimento ou provocar transformações na matéria. A energia não pode ser criada nem destruída, apenas transformada de uma forma em outra (Princípio da Conservação da Energia).\n\n2. PRINCIPAIS FORMAS DE ENERGIA:\n- ENERGIA CINÉTICA: associada ao movimento dos corpos (um carro em alta velocidade, o vento soprando).\n- ENERGIA POTENCIAL GRAVITACIONAL: armazenada em função da altura de um objeto em relação ao solo (a água de uma represa no topo de uma cachoeira).\n- ENERGIA TÉRMICA: associada à agitação das partículas da matéria (calor).\n- ENERGIA QUÍMICA: armazenada nas ligações químicas das substâncias (nos alimentos que ingerimos, na queima de combustíveis, nas pilhas e baterias).\n- ENERGIA LUMINOSA: transportada pela luz (radiação solar, lâmpadas).\n- ENERGIA ELÉTRICA: associada ao movimento ordenado de elétrons nos condutores.\n\n3. TRANSFORMAÇÕES DE ENERGIA NO DIA A DIA:\n- No ventilador: energia elétrica se transforma em energia mecânica (cinética) e um pouco de calor.\n- No ferro de passar: energia elétrica se transforma em energia térmica.\n- No corpo humano: a energia química dos alimentos é convertida em energia térmica (para nos manter aquecidos) e mecânica (para nos movermos e respirarmos).\n- Na lâmpada: energia elétrica é convertida em luz (luminosa) e calor (térmica).\n\n4. USO CONSCIENTE E EFICIÊNCIA ENERGÉTICA:\nEvitar o desperdício de energia em casa e na escola reduz custos e diminui os impactos ambientais causados pela construção de usinas e emissão de poluentes.",
+      "perguntas": [
+        {
+          "pergunta": "Segundo o Princípio da Conservação da Energia:",
+          "opcoes": [
+            "A energia se desgasta e acaba com o tempo",
+            "A energia não é criada nem destruída, apenas transformada",
+            "Toda energia precisa ser recarregada na tomada",
+            "Apenas o calor é energia real"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual transformação principal de energia ocorre em um ferro de passar roupas ligado à tomada?",
+          "opcoes": [
+            "Energia química em energia luminosa",
+            "Energia mecânica em energia sonora",
+            "Energia elétrica em energia térmica",
+            "Energia luminosa em energia nuclear"
+          ],
+          "correta": 2
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Escolha dois aparelhos eletrônicos da sua casa e descreva qual tipo de energia entra neles e em quais tipos de energia ela é transformada. Cite uma atitude que sua família pode adotar para economizar energia.",
+        "palavra_chave": "estou lendo"
+      }
+    }
+  ]
+}

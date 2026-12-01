@@ -1,0 +1,211 @@
+{
+  "disciplina": "Geografia",
+  "bimestre": 3,
+  "textos": [
+    {
+      "id": "geo_3_1",
+      "titulo": "Geomorfologia - Formas do Relevo",
+      "conteudo": "GEOGRAFIA - 3º BIMESTRE - UNIDADE 1: GEOMORFOLOGIA - FORMAS DO RELEVO\n\n1. O QUE É GEOMORFOLOGIA?\n   - Estudo das formas do relevo terrestre e os processos que as formam\n   - Estuda: montanhas, vales, plateaus, depressões, planícies\n   - Processa: erosão, sedimentação, tectônica de placas\n\n2. AGENTES MODELADORES DO RELEVO\n   - AGENTES INTERNOS (endógenos): vêm do interior da Terra\n     * Tectônica de placas: movimento das placas\n     * Vulcanismo: erupções vulcânicas\n     * Terremotos: abalos sísmicos\n   \n   - AGENTES EXTERNOS (exógenos): atuam na superfície\n     * Erosão por água: chuva, rios, ondas\n     * Erosão eólica: vento\n     * Erosão glacial: gelo\n     * Intemperismo: desintegração de rochas\n\n3. ESTRUTURA INTERNA DA TERRA\n   - CROSTA: camada externa (continental e oceânica)\n   - MANTO: camada intermediária (quente, em movimento)\n   - NÚCLEO: centro (sólido externo, líquido interno)\n\n4. TEORIA DA TECTÔNICA DE PLACAS\n   - A crosta se divide em placas que se movem\n   - Limites convergentes: placas se chocam (formam montanhas, vulcões, fossas)\n   - Limites divergentes: placas se afastam (formam dorsais oceânicas)\n   - Limites transcorrentes: placas deslizam uma sobre a outra (terremotos)\n\n5. PRINCIPAIS FORMAS DE RELEVO\n   \n   MONTANHAS:\n   - Elevações acima de 1000m\n   - Formadas por tectônica de placas ou vulcanismo\n   - Exemplos: Andes, Himalaia, Rockies, Alpes, Serra da Mantiqueira\n   - Clima: mais frio conforme altitude aumenta\n   \n   PLATEAUS (OU PLANALTOS):\n   - Elevações com topo mais ou menos plano (acima de 600m)\n   - Exemplos: Planalto Brasileiro, Planalto da Paraíba\n   \n   PLANÍCIES:\n   - Terreno plano ou pouco elevado (abaixo de 300m)\n   - Formadas por sedimentação de rios\n   - Exemplos: Planície Amazônica, Planície Pantaneira\n   \n   VALES:\n   - Depressões alongadas entre montanhas ou colinas\n   - Formadas por erosão de rios ou glaciares\n   \n   DEPRESSÕES:\n   - Áreas rebaixadas do relevo (podem estar abaixo do nível do mar)\n   - Exemplo: Mar Morto, Vale da Rift\n   \n   FOSSAS OCEÂNICAS:\n   - Depressões profundas no oceano (limite de placas convergente)\n   - Exemplos: Fossa das Marianas (11km), Fossa do Tonga\n\n6. EROSÃO E SEDIMENTAÇÃO\n   - EROSÃO: desgaste e transporte de material da crosta\n   - SEDIMENTAÇÃO: deposição de materiais erodidos\n   - Cria solos e novos estratos rochosos\n\n7. CICLO DE EROSÃO (Teoria de W.M. Davis)\n   - JUVENTUDE: relevo acidentado, vales em V\n   - MATURIDADE: relevo mais suave, vales alargados\n   - SENILIDADE: relevo plano e baixo, rio com curvas suaves (meandrante)\n\n8. VULCÕES\n   - Estruturas formadas pela expulsão de magma\n   - Tipos:\n     * Cones (base circular): vulcões com formato cônico\n     * Escudos (base larga): vulcões com lava fluida\n     * Complexos: múltiplos cones\n   - Exemplos: Vesúvio (Itália), Krakatoa (Indonésia), Etna (Itália)\n   - Brasil: Caldeira de Urbino (RJ), Vulcão Araguaia (GO) - extintos\n\n9. TERREMOTOS\n   - Abalos sísmicos causados por movimento de placas\n   - Medidos em escala Richter (magnitude) ou Mercalli (intensidade)\n   - Epicentro: ponto na superfície acima do foco\n   - Foco: ponto de origem no interior da Terra\n   - Principais zonas: Cinturão de Fogo do Pacífico (Japão, Filipinas, Peru, Chile, Califórnia)\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Qual é a diferença entre montanha e planalto?\n2) Cite 3 agentes externos que modelam o relevo.\n3) O que é tectônica de placas?",
+      "perguntas": [
+        {
+          "pergunta": "Qual é a diferença entre montanha e planície?",
+          "opcoes": [
+            "Não há diferença",
+            "Montanha é elevada; planície é plana e baixa",
+            "Planície tem montanhas",
+            "Montanha é plana"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "O que são agentes exógenos?",
+          "opcoes": [
+            "Vêm do interior da Terra",
+            "Atuam na superfície terrestre",
+            "São apenas vulcões",
+            "Formam apenas oceanos"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual teoria explica o movimento das placas?",
+          "opcoes": [
+            "Catastrofismo",
+            "Uniformitarismo",
+            "Tectônica de Placas",
+            "Sedimentação"
+          ],
+          "correta": 2
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Pesquise sobre um vulcão ativo no mundo: (a) Localização; (b) Última erupção; (c) Impactos; (d) População próxima. Faça um relatório de 1 página.",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "geo_3_2",
+      "titulo": "Hidrografia - Recursos Hídricos Mundiais",
+      "conteudo": "GEOGRAFIA - 3º BIMESTRE - UNIDADE 2: HIDROGRAFIA - RECURSOS HÍDRICOS MUNDIAIS\n\n1. DISTRIBUIÇÃO DA ÁGUA NA TERRA\n   - Total: ~1,386 bilhões de km³\n   - ÁGUA SALGADA: ~97,5% (oceanos e mares)\n   - ÁGUA DOCE: ~2,5%\n     * Gelo e neve: ~69% (Antártida, Groenlândia)\n     * Águas subterrâneas: ~30%\n     * Águas superficiais: ~1% (lagos, rios, pântanos)\n\n2. CICLO HIDROLÓGICO\n   - Evaporação: água líquida → vapor (calor do sol)\n   - Transpiração: plantas liberam vapor\n   - Condensação: vapor → gotículas na atmosfera\n   - Precipitação: chuva, neve, granizo\n   - Infiltração: água penetra o solo\n   - Escoamento: água corre para rios e oceanos\n   - Ciclo nunca termina; água é reciclada\n\n3. RIOS MAIS IMPORTANTES DO MUNDO\n   - AMAZONAS (Brasil): maior volume de água; 6.992 km\n   - NILO (África): maior comprimento; 6.650 km\n   - YANGTSE (China): 6.300 km; importante para economia\n   - MISSISSÍPI (EUA): 3.710 km; importante comercialmente\n   - MEKONG (Sudeste Asiático): 4.880 km\n   - DANÚBIO (Europa): 2.857 km; interliga países europeus\n   - CONGO (África): 4.667 km; grande volume de água\n   - RIO DA PRATA (América do Sul): 3.200 km\n\n4. RIOS BRASILEIROS\n   - AMAZONAS: maior do mundo em volume; região Norte\n   - SÃO FRANCISCO: 2.914 km; integra Nordeste e Sudeste; importante para energia\n   - RIO DE JANEIRO: 1.200 km; região Sudeste\n   - PURUS: 2.896 km; afluente do Amazonas\n   - MADEIRA: 1.900 km; importante afluente do Amazonas\n   - PARANÁ: 4.880 km (parcialmente no Brasil); muito importante\n   - URUGUAI: 1.838 km; divide Brasil, Argentina, Uruguai\n\n5. BACIAS HIDROGRÁFICAS\n   - Conjunto de rios que drenam água para um rio principal\n   - BACIA AMAZÔNICA: maior do mundo; cobre ~40% da América do Sul\n   - BACIA DO RIO CONGO: segunda maior do mundo\n   - BACIA DO RIO MISSISSÍPI: importante para EUA\n   - BACIA DO RIO NILO: atravessa Saara; essencial para Egito\n   - BACIA DO PARANÁ: compartilhada por Brasil, Paraguai, Argentina\n   - BACIA DO RIO SÃO FRANCISCO: fundamental para semiárido brasileiro\n\n6. LAGOS\n   - Corpos de água cercados por terra\n   - MAR CÁSPIO (Ásia): maior lago do mundo; na verdade é mar interior\n   - LAGO SUPERIOR (América do Norte): maior lago de água doce\n   - LAKE VITÓRIA (África): segundo maior lago de água doce\n   - MAR NEGRO: é lago (Ásia-Europa)\n   - MAR MORTO: menor altitude do planeta (-430m); mais salgado que oceano\n   - LAGO BAIKAL (Rússia): maior reserva de água doce do mundo\n   - GUARANI (Brasil, Paraguai, Argentina, Uruguai): maior aquífero subterrâneo\n\n7. AQUÍFEROS SUBTERRÂNEOS\n   - Depósitos de água doce no solo e rochas\n   - Recarga lenta (pode levar séculos)\n   - AQUÍFERO GUARANI: 1.200.000 km²; fornece água para milhões\n   - Importante para regiões com pouca chuva\n   - Risco: superexploração e contaminação\n\n8. GELEIRAS E CALOTAS POLARES\n   - GROENLÂNDIA: segunda maior quantidade de gelo do mundo\n   - ANTÁRTIDA: maior concentração de gelo; 90% do gelo terrestre\n   - Importante regulador do clima\n   - Risco: derretimento por aquecimento global\n\n9. DISTRIBUIÇÃO DE ÁGUA DOCE NO PLANETA\n   - Desigual: algumas regiões com abundância, outras com falta\n   - Ásia: 60% da população mas apenas 30% da água doce\n   - América do Sul: 13% da população mas 26% da água doce\n   - Brasil: 12% de toda a água doce do planeta\n   - Nordeste brasileiro: semi-árido, pouca água\n\n10. PROBLEMAS DE RECURSOS HÍDRICOS\n    - Escassez em regiões áridas e semiáridas\n    - Poluição: industrial, agrícola, doméstica\n    - Desperdício: vazamentos, irrigação inadequada\n    - Conflitos internacionais: compartilhamento de rios\n    - Salinização de aquíferos\n    - Aquecimento global: alteração do ciclo hidrológico\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Quantos % da água do planeta é água doce?\n2) Cite 3 rios mais importantes do Brasil.\n3) O que é uma bacia hidrográfica?",
+      "perguntas": [
+        {
+          "pergunta": "Qual é o percentual de água doce na Terra?",
+          "opcoes": [
+            "10%",
+            "2,5%",
+            "50%",
+            "97,5%"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual é o maior rio do mundo em volume de água?",
+          "opcoes": [
+            "Nilo",
+            "Yangtse",
+            "Amazonas",
+            "Mississípi"
+          ],
+          "correta": 2
+        },
+        {
+          "pergunta": "O que é ciclo hidrológico?",
+          "opcoes": [
+            "Movimento da água nos oceanos",
+            "Processo contínuo de evaporação, condensação e precipitação",
+            "Apenas a chuva",
+            "Formação de rios"
+          ],
+          "correta": 1
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Desenhe e explique o ciclo hidrológico com os seguintes processos: evaporação, transpiração, condensação, precipitação, infiltração e escoamento.",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "geo_3_3",
+      "titulo": "Geopolítica e Fronteiras Políticas",
+      "conteudo": "GEOGRAFIA - 3º BIMESTRE - UNIDADE 3: GEOPOLÍTICA E FRONTEIRAS POLÍTICAS\n\n1. O QUE É GEOPOLÍTICA?\n   - Estudo das relações entre geografia e política\n   - Como a localização, recursos naturais e características geográficas influenciam poder político\n   - Analisa conflitos, alianças e relações internacionais\n\n2. CONCEITOS IMPORTANTES\n   - TERRITÓRIO: espaço delimitado pelo Estado onde exerce soberania\n   - FRONTEIRA: linha que delimita o território de um Estado\n   - SOBERANIA: poder do Estado sobre seu território\n   - GEOPOLITICA: análise do poder baseado em geografia\n   - POTÊNCIA: país com grande poder econômico, militar ou político\n\n3. TIPOS DE FRONTEIRAS\n   - NATURAIS: definem-se por características geográficas\n     * Rios: Rio Nilo (Egito-Sudão), Rio Paraná (Brasil-Paraguai-Argentina)\n     * Montanhas: Andes (limite entre países sul-americanos)\n     * Oceanos: maioria das fronteiras litorâneas\n   \n   - ARTIFICIAIS (ou Politicamente Determinadas):\n     * Linhas retas traçadas por accordos\n     * Exemplos: muitas fronteiras africanas e asiáticas (herança colonial)\n     * Brasil-Bolívia, Brasil-Guyana, Brasil-Surinã\n\n4. POTÊNCIAS MUNDIAIS\n   - POTÊNCIAS ANTIGAS:\n     * Reino Unido: império colonial, agora potência europeia\n     * França: potência política e militar europeia\n     * Rússia: grande poder militar e energético\n   \n   - POTÊNCIAS ATUAIS:\n     * EUA: maior potência militar, econômica, tecnológica\n     * China: segunda economia, potência em crescimento\n     * Japão: potência tecnológica e econômica\n     * Alemanha: potência econômica europeia\n     * Brasil: potência regional, emergente\n\n5. CONFLITOS GEOPOLÍTICOS ATUAIS\n   - Ucrânia-Rússia: disputa por influência na Europa Oriental\n   - Israel-Palestina: disputa territorial no Oriente Médio\n   - Irã-EUA: rivalidade por poder regional e nuclear\n   - China-Taiwan: disputa por reunificação\n   - Kashmir (Índia-Paquistão): disputa territorial no Sul Asiático\n   - Síria: guerra civil com envolvimento de potências\n\n6. RECURSOS NATURAIS E GEOPOLÍTICA\n   - PETRÓLEO: controla economia mundial; guerras por petróleo\n     * Principais produtores: Arábia Saudita, Rússia, EUA\n     * Consumo: EUA, China, Japão\n   \n   - ÁGUA: futuro será conflito pela água\n     * Rios compartilhados: Nilo (11 países), Mekong (6 países), Danúbio (10 países)\n   \n   - MINERAIS: cobre, lítio, cobalto para tecnologia\n     * China controla minério de terras raras\n   \n   - GÁS NATURAL: importante para energia\n     * Rússia abastece Europa\n\n7. ALIANÇAS E ORGANISMOS INTERNACIONAIS\n   - ONU: Organização das Nações Unidas (195 membros)\n   - OTAN: Aliança militar ocidental (32 membros)\n   - União Europeia: integração político-econômica (27 membros)\n   - MERCOSUL: integração América do Sul (4 membros plenos)\n   - BRICS: mercados emergentes (5 membros)\n   - G7 / G20: encontros de potências\n\n8. CONSEQUÊNCIAS GEOPOLÍTICAS\n   - HEGEMONIA: domínio de uma potência (era EUA, agora questionada por China)\n   - SOFT POWER: influência cultural, econômica (não militar)\n   - TRADE WARS: guerra comercial (EUA-China)\n   - CIBERGUERRA: conflito no espaço digital\n   - MUDANÇA CLIMÁTICA: futuro recurso de conflito\n\n9. BRASIL NA GEOPOLÍTICA\n   - Potência emergente mas com influência regional\n   - Amazônia: interesse geopolítico internacional\n   - MERCOSUL: liderança regional\n   - BRICS: participante em potências emergentes\n   - Diplomacia: importância no sul-americano\n\nEXERCÍCIO DE FIXAÇÃO:\n1) O que é geopolítica?\n2) Cite 3 potências mundiais atuais.\n3) Qual é a diferença entre fronteira natural e artificial?",
+      "perguntas": [
+        {
+          "pergunta": "O que estuda geopolítica?",
+          "opcoes": [
+            "Apenas mapas e países",
+            "Relações entre geografia e política",
+            "Apenas economia",
+            "Apenas história"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual é uma fronteira natural?",
+          "opcoes": [
+            "Linha reta traçada por acordo",
+            "Rio ou montanha que delimita países",
+            "Todas as fronteiras são artificiais",
+            "Cerca de madeira"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual é a maior potência militar do mundo?",
+          "opcoes": [
+            "Rússia",
+            "China",
+            "EUA",
+            "Alemanha"
+          ],
+          "correta": 2
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Escolha um conflito geopolítico atual (Ucrânia, Israel-Palestina, China-Taiwan, etc). Pesquise e explique: (a) Origem do conflito; (b) Atores envolvidos; (c) Recursos em disputa; (d) Situação atual. Faça um resumo de 2 páginas.",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "geo_3_4",
+      "titulo": "Economia e Desenvolvimento Regional",
+      "conteudo": "GEOGRAFIA - 3º BIMESTRE - UNIDADE 4: ECONOMIA E DESENVOLVIMENTO REGIONAL\n\n1. INDICADORES DE DESENVOLVIMENTO\n   - PIB (Produto Interno Bruto): valor total de bens e serviços produzidos\n   - PIB PER CAPITA: PIB dividido pela população (renda média por pessoa)\n   - IDH (Índice de Desenvolvimento Humano): combina renda, educação, saúde\n   - Taxa de desemprego: % de população desempregada\n   - Expectativa de vida: idade média esperada\n   - Taxa de alfabetização: % que sabe ler e escrever\n\n2. CLASSIFICAÇÃO DE PAÍSES\n   - DESENVOLVIDOS (ou ricos): alto PIB per capita, alta tecnologia, alta qualidade de vida\n     * Exemplos: EUA, Japão, Alemanha, Suécia, Noruega, Canadá\n   \n   - EM DESENVOLVIMENTO: PIB médio, industrialização, educação crescente\n     * Exemplos: Brasil, México, Tailândia, Vietnã, Turquia\n   \n   - SUBDESENVOLVIDOS (ou pobres): baixo PIB per capita, pouca industria, baixa qualidade de vida\n     * Exemplos: Haiti, Mali, Afeganistão, Somália, Níger\n   \n   - EMERGENTES: em rápido desenvolvimento, potencial de crescimento\n     * Exemplos: Brasil, China, Índia, Indonésia, África do Sul\n\n3. SETORES ECONÔMICOS\n   - SETOR PRIMÁRIO: agricultura, pecuária, pesca, mineração\n     * Países pobres: % alto de população no primário\n     * Países ricos: % baixo (mecanizado)\n   \n   - SETOR SECUNDÁRIO: indústria, construção, manufatura\n     * Indica industrialização\n     * Cria empregos de qualidade\n   \n   - SETOR TERCIÁRIO: comércio, educação, saúde, turismo, serviços financeiros\n     * Crescente em países desenvolvidos\n     * Inclui economia informal\n\n4. DESENVOLVIMENTO REGIONAL DESIGUAL\n   - Alguns lugares desenvolvem mais que outros (geografia afeta!)\n   - FATORES HISTÓRICOS: colonização, escravidão, guerras\n   - FATORES GEOGRÁFICOS: localização, clima, recursos naturais, relevo\n   - FATORES ECONÔMICOS: investimento, educação, infraestrutura\n   - FATORES POLÍTICOS: estabilidade, corrupção, instituições\n\n5. DIVERGÊNCIA NORTE-SUL\n   - HEMISFÉRIO NORTE: maioria de países desenvolvidos (EUA, Europa, Japão, Canadá)\n   - HEMISFÉRIO SUL: maioria de países em desenvolvimento (Brasil, Ásia do Sul, África)\n   - Explicação: história colonial, geografias diferentes\n\n6. DESIGUALDADE DENTRO DOS PAÍSES\n   - Regiões ricas vs. regiões pobres no mesmo país\n   - BRASIL:\n     * Sudeste: mais desenvolvido (SP, RJ, MG)\n     * Nordeste: menos desenvolvido (BA, PE, CE)\n     * Norte: recursos mas pouco desenvolvimento\n     * Sul: desenvolvimento médio-alto (SC, RS)\n   - Exigem políticas de redistribuição e desenvolvimento regional\n\n7. POBREZA E DESIGUALDADE\n   - POBREZA: falta de recursos para necessidades básicas\n   - DESIGUALDADE: diferença de renda entre grupos\n   - Coeficiente de Gini: mede desigualdade (0=igualdade perfeita; 1=desigualdade total)\n   - BRASIL: uma das maiores desigualdades do mundo (Gini 0,54)\n   - Causas: história, educação, oportunidades desiguais\n\n8. DESENVOLVIMENTO SUSTENTÁVEL\n   - Atender necessidades presentes sem comprometer futuro\n   - Equilibra: crescimento econômico + proteção ambiental + justiça social\n   - Metas de Desenvolvimento Sustentável (ONU): 17 objetivos\n\n9. ECONOMIA INFORMAL\n   - Atividades econômicas não registradas legalmente\n   - Muito comum em países pobres e em desenvolvimento\n   - Includes: vendedores ambulantes, trabalho doméstico, trabalho infantil\n   - Falta proteção legal, seguro, estabilidade\n   - Brasil: ~40% da economia é informal\n\n10. GLOBALIZAÇÃO E ECONOMIA LOCAL\n    - Multinacionais dominam mercados locais\n    - Lucros saem do país (não beneficia população local)\n    - Desemprego local devido à competição\n    - Mas: cria alguns empregos, traz tecnologia\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Qual é a diferença entre país desenvolvido e em desenvolvimento?\n2) Cite 3 indicadores de desenvolvimento.\n3) Como a geografia afeta o desenvolvimento econômico?",
+      "perguntas": [
+        {
+          "pergunta": "O que é PIB?",
+          "opcoes": [
+            "Produto Industrial Brasileiro",
+            "Valor total de bens e serviços produzidos",
+            "População em desenvolvimento",
+            "Programa de Inclusão Bancária"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual setor é dominante em países desenvolvidos?",
+          "opcoes": [
+            "Primário (agricultura)",
+            "Secundário (indústria)",
+            "Terciário (serviços)",
+            "Todos igualmente"
+          ],
+          "correta": 2
+        },
+        {
+          "pergunta": "O que mede o Índice de Gini?",
+          "opcoes": [
+            "Crescimento econômico",
+            "Desigualdade de renda",
+            "Educação",
+            "Saúde"
+          ],
+          "correta": 1
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Pesquise um país em desenvolvimento (Brasil, México, Vietnã, Tailândia, Índia). Analise: (a) PIB e PIB per capita; (b) Taxa de desemprego e pobreza; (c) Principais setores econômicos; (d) Desafios de desenvolvimento. Faça um relatório de 2 páginas.",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "geo_3_5",
+      "titulo": "Mudanças Climáticas e Questões Ambientais Globais",
+      "conteudo": "GEOGRAFIA - 3º BIMESTRE - UNIDADE 5: MUDANÇAS CLIMÁTICAS E QUESTÕES AMBIENTAIS GLOBAIS\n\n1. O QUE É AQUECIMENTO GLOBAL?\n   - Aumento da temperatura média da Terra\n   - Evidências: derretimento de gelo, nível do mar subindo, fenômenos climáticos extremos\n   - Causa principal: emissão de gases de efeito estufa (atividades humanas)\n   - Variação: +1,1°C desde era pré-industrial\n   - Projeção: +1,5°C a +3°C até 2100 se não mudar\n\n2. EFEITO ESTUFA\n   - Processo natural que mantém Terra aquecida\n   - Gases prendem calor: CO₂, CH₄ (metano), N₂O (óxido nitroso), vapor de água\n   - PROBLEMA: aumento desses gases intensifica o efeito\n   - Fontes:\n     * CO₂: queima de combustíveis fósseis (carvão, petróleo, gás natural)\n     * CH₄: pecuária, arrozais, lixo\n     * N₂O: fertilizantes agrícolas\n\n3. CONSEQUÊNCIAS DO AQUECIMENTO GLOBAL\n   - DERRETIMENTO DE GELO:\n     * Calotas polares: água do mar sobe de nível\n     * Geleiras de montanha: perda de água doce\n   \n   - AUMENTO DO NÍVEL DO MAR:\n     * Ameaça ilhas baixas (Maldivas, Tuvalu, Kiribati)\n     * Inundação de cidades costeiras (Miami, Veneza, Bangkok, Xangai)\n   \n   - EVENTOS CLIMÁTICOS EXTREMOS:\n     * Furacões mais intensos (Katrina, Harvey, Irma)\n     * Secas prolongadas (Saara, Sudoeste EUA, Nordeste Brasil)\n     * Enchentes e chuvas torrenciais\n     * Ondas de calor\n   \n   - IMPACTOS NA BIODIVERSIDADE:\n     * Perda de habitat\n     * Extinção de espécies\n     * Migrações forçadas de animais\n   \n   - IMPACTOS NA SAÚDE HUMANA:\n     * Doenças de insetos: dengue, malária em novas regiões\n     * Desnutrição: colheitas reduzidas\n     * Migrações forçadas: refugiados climáticos\n\n4. ACORDO DE PARIS (2015)\n   - Acordo climático internacional com 195 países\n   - Objetivo: limitar aquecimento a 1,5-2°C acima de era pré-industrial\n   - Cada país define meta de redução de emissões\n   - Brasil: reduções até 2025\n   - EUA: voltou ao acordo em 2021 (havia saído em 2017)\n   - China: maior emissor, comprometida com emissões zero em 2060\n\n5. SOLUÇÕES PARA AQUECIMENTO GLOBAL\n   - ENERGIAS RENOVÁVEIS:\n     * Solar: painéis fotovoltaicos\n     * Eólica: turbinas de vento\n     * Hidrelétrica: barragens em rios\n     * Geotérmica: calor do interior da Terra\n   \n   - EFICIÊNCIA ENERGÉTICA:\n     * Edifícios com isolamento\n     * Carros elétricos\n     * Iluminação LED\n   \n   - REFLORESTAMENTO E PROTEÇÃO DE FLORESTAS:\n     * Árvores absorvem CO₂\n     * Amazônia crucial (pulmão do planeta)\n   \n   - MUDANÇAS INDIVIDUAIS:\n     * Reduzir consumo\n     * Separar lixo para reciclagem\n     * Usar transporte público\n     * Comer menos carne\n\n6. DESERTIFICAÇÃO\n   - Transformação de terra fértil em deserto\n   - Causas: seca prolongada, pastagem excessiva, desflorestamento\n   - Afeta: Saara, Sahel (África), Brasil (Nordeste), Ásia\n   - ~1 bilhão de pessoas em risco\n\n7. POLUIÇÃO DO AR\n   - Indústrias, carros, queimadas liberam poluentes\n   - Afeta saúde: problemas respiratórios, câncer\n   - Cidades mais poluídas: Nova Délhi, Lahore, Wuhan, Pequim\n   - Solução: filtros, energias limpas, transporte público\n\n8. POLUIÇÃO DA ÁGUA\n   - Industrial, agrícola, doméstica contamina rios e oceanos\n   - Morte de peixes, inabitável para humanos\n   - Plásticos no oceano: ilhas de lixo\n   - Solução: tratamento de esgoto, leis ambientais\n\n9. DESTRUIÇÃO DE HABITATS\n   - Desflorestamento: perda de biodiversidade\n   - Construção: wetlands destruídos\n   - Resultado: extinção de espécies\n   - Solução: parques naturais, proteção legal\n\n10. RESPONSABILIDADE COMPARTILHADA\n    - Países ricos causaram mais emissão históricas\n    - Mas emissões atuais lideradas por países em desenvolvimento\n    - Solução requer cooperação global\n    - Países pobres sofrem mais consequências mas são menos responsáveis\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Qual é a causa principal do aquecimento global?\n2) Cite 3 consequências do aquecimento global.\n3) Qual é o objetivo do Acordo de Paris?",
+      "perguntas": [
+        {
+          "pergunta": "O que causa o efeito estufa?",
+          "opcoes": [
+            "Apenas o sol",
+            "Gases que prendem calor na atmosfera",
+            "Apenas a poluição automóvel",
+            "Vulcões"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual é uma consequência do aquecimento global?",
+          "opcoes": [
+            "Mais gelo nos polos",
+            "Menos eventos climáticos extremos",
+            "Aumento do nível do mar",
+            "Clima mais estável"
+          ],
+          "correta": 2
+        },
+        {
+          "pergunta": "Qual é o objetivo do Acordo de Paris?",
+          "opcoes": [
+            "Acabar com indústrias",
+            "Limitar aquecimento a 1,5-2°C acima de era pré-industrial",
+            "Proibir carros",
+            "Parar toda emissão de CO₂"
+          ],
+          "correta": 1
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Crie um plano de ação pessoal para reduzir sua pegada de carbono. Liste 10 ações que você pode fazer diariamente/semanalmente para ajudar o planeta (transporte, consumo, energia, alimentos, etc). Implemente pelo menos 5 no próximo mês e relate os resultados.",
+        "palavra_chave": "estou lendo"
+      }
+    }
+  ]
+}

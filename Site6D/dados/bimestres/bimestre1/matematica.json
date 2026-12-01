@@ -1,0 +1,88 @@
+{
+  "disciplina": "Matemática",
+  "bimestre": 1,
+  "textos": [
+    {
+      "id": "mat_1_1",
+      "titulo": "Sistema de Numeração Decimal",
+      "conteudo": "MATEMÁTICA - 1º BIMESTRE - UNIDADE 1: SISTEMA DE NUMERAÇÃO DECIMAL\n\n1. ESTRUTURA DO SISTEMA DECIMAL\n   - Utiliza 10 algarismos: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9.\n   - É POSICIONAL: o valor do algarismo depende da posição que ele ocupa.\n\n2. ORDENS E CLASSES DOS NÚMEROS\n\n   CLASSE DOS MILHÕES   | CLASSE DOS MILHARES | CLASSE DAS UNIDADES\n   CM | DM | UM         | C  | D  | U         | C  | D  | U\n   9  | 8  | 7          | 6  | 5  | 4         | 3  | 2  | 1\n\n   Legenda:\n   CM = Centena de Milhão\n   DM = Dezena de Milhão\n   UM = Unidade de Milhão\n   C = Centena\n   D = Dezena\n   U = Unidade\n\n3. LEITURA DE NÚMEROS GRANDES\n   - Número: 987.654.321\n   - Leitura: novecentos e oitenta e sete milhões, seiscentos e cinquenta e quatro mil, trezentos e vinte e um.\n\n4. DECOMPOSIÇÃO DE NÚMEROS\n   - 3.756 = 3 x 1000 + 7 x 100 + 5 x 10 + 6 x 1\n\n5. COMPARAÇÃO E ORDENAÇÃO\n   - Para comparar números, observe primeiro a quantidade de algarismos.\n   - Se tiverem a mesma quantidade, compare algarismo a algarismo da esquerda para a direita.\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Escreva por extenso: 45.678.\n2) Decomponha: 82.903.\n3) Compare: 45.678 ______ 45.679 (use >, < ou =).",
+      "perguntas": [
+        {
+          "pergunta": "O sistema de numeração decimal utiliza quantos algarismos?",
+          "opcoes": [
+            "10",
+            "5",
+            "12",
+            "7"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "No número 987.654.321, o algarismo 5 ocupa a posição de:",
+          "opcoes": [
+            "Dezena de milhar",
+            "Centena de milhão",
+            "Unidade de milhão",
+            "Centena simples"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "A decomposição correta de 3.756 é:",
+          "opcoes": [
+            "3 × 1000 + 7 × 100 + 5 × 10 + 6 × 1",
+            "3 × 100 + 7 × 10 + 5 × 1 + 6",
+            "3 + 7 + 5 + 6",
+            "3 × 10000 + 7 × 1000 + 5 × 100 + 6 × 10"
+          ],
+          "correta": 0
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Escreva por extenso o número 987.654.321, decomponha o ano atual (ex.: 2.026) por ordens e compare dois números grandes do seu cotidiano (preços, distâncias ou população) usando >, < ou =.",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "mat_1_2",
+      "titulo": "Operações com Números Naturais",
+      "conteudo": "MATEMÁTICA - 1º BIMESTRE - UNIDADE 2: AS QUATRO OPERAÇÕES FUNDAMENTAIS\n\n1. ADIÇÃO\n   - É a operação de juntar quantidades.\n   - Símbolo: +\n   - Termos: parcelas + parcelas = SOMA ou TOTAL.\n   - Propriedades: Comutativa (a+b=b+a), Associativa [(a+b)+c=a+(b+c)], Elemento neutro (a+0=a)\n\n2. SUBTRAÇÃO\n   - É a operação de retirar ou comparar quantidades.\n   - Símbolo: -\n   - Termos: minuendo - subtraendo = RESTO ou DIFERENÇA.\n\n3. MULTIPLICAÇÃO\n   - É a adição de parcelas iguais.\n   - Símbolo: × ou ·\n   - Termos: fatores × fatores = PRODUTO.\n   - Propriedades: Comutativa, Associativa, Distributiva [a x (b+c) = a x b + a x c], Elemento neutro (a x 1 = a)\n\n4. DIVISÃO\n   - É a operação inversa da multiplicação.\n   - Símbolo: ÷ ou / ou : (dois pontos)\n   - Termos: dividendo ÷ divisor = QUOCIENTE (e pode ter resto).\n\n5. EXPRESSÕES NUMÉRICAS (ORDEM DE RESOLUÇÃO)\n   1º) Parênteses ( )\n   2º) Colchetes [ ]\n   3º) Chaves { }\n   4º) Potências e raízes\n   5º) Multiplicação e divisão (da esquerda para a direita)\n   6º) Adição e subtração (da esquerda para a direita)\n\n6. MÚLTIPLOS E DIVISORES\n   - MÚLTIPLO: resultado da multiplicação de um número por um natural. M(6) = {0, 6, 12, 18, 24, 30, ...}\n   - DIVISOR: número que divide outro exatamente. D(12) = {1, 2, 3, 4, 6, 12}\n   - NÚMERO PRIMO: tem exatamente dois divisores (1 e ele mesmo): 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, ...\n   - NÚMERO COMPOSTO: tem mais de dois divisores.\n   - MMC: mínimo múltiplo comum entre dois ou mais números\n   - MDC: máximo divisor comum entre dois ou mais números\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Calcule: 15 + 8 × (6 - 2) =\n2) Determine os divisores de 24.\n3) Calcule o MMC de 6 e 8.\n4) Calcule o MDC de 12 e 18.",
+      "perguntas": [
+        {
+          "pergunta": "Qual é a primeira etapa na resolução de uma expressão numérica?",
+          "opcoes": [
+            "Parênteses ( )",
+            "Potências e raízes",
+            "Multiplicação e divisão",
+            "Adição e subtração"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "Os divisores de 12 são:",
+          "opcoes": [
+            "1, 2, 3, 4, 6, 12",
+            "1, 2, 3, 4, 5, 6",
+            "2, 3, 4, 6, 8",
+            "1, 2, 4, 8, 12"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "O resultado de 5 + 3 × 2 é:",
+          "opcoes": [
+            "11",
+            "16",
+            "13",
+            "30"
+          ],
+          "correta": 0
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Resolva passo a passo a expressão 2 × (8 + 4) − 6 ÷ 2. Depois, crie uma situação-problema do dia a dia que utilize divisão e calcule o MMC e o MDC de 12 e 18.",
+        "palavra_chave": "estou lendo"
+      }
+    }
+  ]
+}

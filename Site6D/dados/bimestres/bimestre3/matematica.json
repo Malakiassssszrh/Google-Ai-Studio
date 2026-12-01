@@ -1,0 +1,211 @@
+{
+  "disciplina": "Matemática",
+  "bimestre": 3,
+  "textos": [
+    {
+      "id": "mat_3_1",
+      "titulo": "Números Decimais - Aprofundamento",
+      "conteudo": "MATEMÁTICA - 3º BIMESTRE - UNIDADE 1: NÚMEROS DECIMAIS - APROFUNDAMENTO\n\n1. DÍZIMAS PERIÓDICAS\n   - Números decimais que têm um padrão que se repete indefinidamente\n   - DÍZIMA SIMPLES: o período começa logo após a vírgula\n     Exemplo: 1/3 = 0,333... = 0,3̄ (o período é 3)\n     Exemplo: 1/7 = 0,142857142857... = 0,1̄4̄2̄8̄5̄7̄ (período é 142857)\n   \n   - DÍZIMA COMPOSTA: há algarismos não-periódicos após a vírgula\n     Exemplo: 1/6 = 0,1666... = 0,1̄6̄ (não-período = 1; período = 6)\n     Exemplo: 5/12 = 0,41666... = 0,41̄6̄ (não-período = 41; período = 6)\n\n2. CONVERSÃO DE DÍZIMA PERIÓDICA PARA FRAÇÃO\n   - DÍZIMA SIMPLES 0,333...:\n     Seja x = 0,333...\n     10x = 3,333...\n     10x - x = 3,333... - 0,333...\n     9x = 3\n     x = 3/9 = 1/3\n   \n   - DÍZIMA COMPOSTA 0,1666...:\n     Seja x = 0,1666...\n     10x = 1,666...\n     100x = 16,666...\n     100x - 10x = 16,666... - 1,666...\n     90x = 15\n     x = 15/90 = 1/6\n\n3. OPERAÇÕES COM DECIMAIS (REVISÃO E APROFUNDAMENTO)\n   - MULTIPLICAÇÃO DE TRÊS OU MAIS DECIMAIS:\n     2,5 × 1,2 × 0,5\n     = 25 × 12 × 5 ÷ 10 ÷ 10 ÷ 10\n     = 1500 ÷ 1000\n     = 1,5\n   \n   - DIVISÃO DE DECIMAIS SUCESSIVAS:\n     10 ÷ 2,5 ÷ 2 = 4 ÷ 2 = 2\n   \n   - EXPRESSÕES COM DECIMAIS E PARÊNTESES:\n     (2,5 + 1,5) × 2 - 3,2 ÷ 0,8\n     = 4 × 2 - 4\n     = 8 - 4\n     = 4\n\n4. ARREDONDAMENTO E TRUNCAMENTO\n   - ARREDONDAMENTO:\n     * Se o próximo algarismo ≥ 5, arredonda para cima\n     * Se o próximo algarismo < 5, arredonda para baixo\n     * 2,56 arredondado para 1 casa = 2,6\n     * 2,54 arredondado para 1 casa = 2,5\n   \n   - TRUNCAMENTO (corta sem considerar o próximo algarismo):\n     * 2,567 truncado para 2 casas = 2,56\n     * 2,89 truncado para 1 casa = 2,8\n\n5. NOTAÇÃO CIENTÍFICA\n   - Forma de escrever números muito grandes ou muito pequenos\n   - Formato: a × 10^n, onde 1 ≤ a < 10 e n é inteiro\n   - Exemplos:\n     * 1500 = 1,5 × 10³\n     * 0,00025 = 2,5 × 10⁻⁴\n     * 3.456.000 = 3,456 × 10⁶\n   - OPERAÇÕES em notação científica:\n     * (2 × 10³) × (3 × 10²) = 6 × 10⁵\n     * (8 × 10⁴) ÷ (2 × 10²) = 4 × 10²\n\n6. ESTIMATIVA E ORDEM DE GRANDEZA\n   - ESTIMATIVA: resultado aproximado de uma operação\n     * 4,85 × 2,3 ≈ 5 × 2 = 10 (verdadeiro: 11,155)\n     * 19,6 ÷ 3,9 ≈ 20 ÷ 4 = 5 (verdadeiro: 5,026...)\n   - ORDEM DE GRANDEZA: potência de 10 mais próxima\n     * 25 está mais próximo de 10¹ que 10² → ordem 10¹\n     * 750 está mais próximo de 10³ que 10² → ordem 10³\n\n7. COMPARAÇÃO DE DECIMAIS GRANDES\n   - 1,23 × 10⁵ > 9,99 × 10⁴ (porque expoentes diferentes)\n   - 2,5 × 10³ > 1,8 × 10³ (porque mantissa 2,5 > 1,8)\n\n8. APLICAÇÕES PRÁTICAS\n   - Preços: R$ 12,50 (vinte centavos = 0,20)\n   - Medidas: 1,75 metros; 2,5 km\n   - Percentuais: 25% = 0,25\n   - Notas: 7,5 / 10\n   - Estatísticas: média de 8,3 gols por jogo\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Converta 0,666... em fração.\n2) Escreva 0,00035 em notação científica.\n3) Calcule: (3,2 × 10²) ÷ (1,6 × 10¹)",
+      "perguntas": [
+        {
+          "pergunta": "O que é dízima periódica?",
+          "opcoes": [
+            "Número inteiro que se repete",
+            "Decimal com padrão que se repete indefinidamente",
+            "Número que não pode ser escrito como decimal",
+            "Fração imprópria"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Como se converte 0,333... em fração?",
+          "opcoes": [
+            "3/10",
+            "1/3",
+            "3/9",
+            "Não é possível"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Como se escreve 5000 em notação científica?",
+          "opcoes": [
+            "5 × 10²",
+            "50 × 10²",
+            "5 × 10³",
+            "0,5 × 10⁴"
+          ],
+          "correta": 2
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: (a) Converta estas dízimas em frações: 0,222...; 0,555...; (b) Escreva em notação científica: 12500; 0,00045; (c) Estime e depois calcule: 9,8 × 4,9",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "mat_3_2",
+      "titulo": "Porcentagem - Aprofundamento",
+      "conteudo": "MATEMÁTICA - 3º BIMESTRE - UNIDADE 2: PORCENTAGEM - APROFUNDAMENTO\n\n1. REVISÃO: O QUE É PORCENTAGEM?\n   - Percentual é uma razão com denominador 100\n   - Símbolo: %\n   - 50% = 50/100 = 0,5\n   - 25% = 25/100 = 0,25 = 1/4\n   - 20% = 20/100 = 0,2 = 1/5\n\n2. CÁLCULO DE PORCENTAGEM\n   - Método 1 (Regra de três):\n     * 20% de 150\n     * 100% → 150\n     * 20% → x\n     * 100x = 20 × 150\n     * x = 3000 ÷ 100 = 30\n   \n   - Método 2 (Decimal):\n     * 20% de 150 = 0,2 × 150 = 30\n   \n   - Método 3 (Fracionário):\n     * 20% = 1/5\n     * 1/5 de 150 = 150 ÷ 5 = 30\n\n3. PROBLEMAS COM PORCENTAGEM\n   - AUMENTOS:\n     * Preço aumentou 10%: novo preço = preço × 1,10\n     * Um item de R$100 aumenta 10% → R$110\n     * Fórmula: Novo = Original × (1 + percentual)\n   \n   - DESCONTOS:\n     * Preço com desconto de 20%: novo preço = preço × 0,80\n     * Um item de R$100 com desconto de 20% → R$80\n     * Fórmula: Novo = Original × (1 - percentual)\n   \n   - AUMENTOS SUCESSIVOS:\n     * Aumento de 10%, depois aumento de 5%\n     * Total = 1,10 × 1,05 = 1,155 = 15,5% de aumento\n     * NÃO é 10% + 5% = 15%\n   \n   - DESCONTOS SUCESSIVOS:\n     * Desconto de 20%, depois desconto de 10%\n     * Total = 0,80 × 0,90 = 0,72 = 28% de desconto final\n     * NÃO é 20% + 10% = 30%\n\n4. ENCONTRANDO A PORCENTAGEM\n   - Qual porcentagem 30 é de 150?\n   - 30/150 = 0,2 = 20%\n   - Ou: 30 ÷ 150 × 100 = 20%\n\n5. ENCONTRANDO O TOTAL\n   - 30 é 20% de qual número?\n   - 30 = 0,20 × x\n   - x = 30 ÷ 0,20 = 150\n   - Ou: se 30 é 20%, então 100% = 30 ÷ 0,20\n\n6. PORCENTAGEM EM GRÁFICOS\n   - Gráfico de pizza (setor): cada fatia é um percentual\n   - Gráfico de barras: altura da barra representa percentual\n   - Leitura: 'A categoria A representa 35% do total'\n\n7. APLICAÇÕES PRÁTICAS\n   - JUROS SIMPLES:\n     * Montante = Capital + (Capital × Taxa × Tempo)\n     * M = C + (C × i × t)\n     * Exemplo: R$1000 a 5% ao ano por 2 anos\n     * M = 1000 + (1000 × 0,05 × 2) = 1000 + 100 = R$1100\n   \n   - JUROS COMPOSTOS (mais usado):\n     * Montante = Capital × (1 + Taxa)^Tempo\n     * M = C × (1 + i)^t\n     * Exemplo: R$1000 a 5% ao ano por 2 anos\n     * M = 1000 × (1,05)² = 1000 × 1,1025 = R$1102,50\n   \n   - LUCRO E PREJUÍZO:\n     * Lucro = Preço de Venda - Preço de Custo\n     * % Lucro = (Lucro / Custo) × 100\n     * Exemplo: Comprou por R$50, vendeu por R$60\n     * Lucro = R$10; % Lucro = (10/50) × 100 = 20%\n\n8. PROBLEMAS COMPLEXOS\n   - Encadeamento de operações\n   - Múltiplas porcentagens em uma situação\n   - Exigem interpretação cuidadosa do enunciado\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Calcule 35% de 280.\n2) Um produto de R$200 teve aumento de 15%. Qual é o novo preço?\n3) Uma loja oferece desconto de 20% e depois mais 10%. Qual é o desconto total?",
+      "perguntas": [
+        {
+          "pergunta": "Como calcular um aumento de 15% em um preço de R$100?",
+          "opcoes": [
+            "100 - 15 = 85",
+            "100 + 15 = 115",
+            "100 × 1,15 = 115",
+            "100 ÷ 1,15"
+          ],
+          "correta": 2
+        },
+        {
+          "pergunta": "Se há dois descontos sucessivos de 10%, qual é o desconto total?",
+          "opcoes": [
+            "20%",
+            "19%",
+            "21%",
+            "Depende do valor original"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual é o montante de R$1000 a juros compostos de 10% ao ano por 2 anos?",
+          "opcoes": [
+            "R$1200",
+            "R$1210",
+            "R$1100",
+            "R$1020"
+          ],
+          "correta": 1
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: (a) Uma camiseta custa R$60. Se há desconto de 25%, qual é o novo preço? (b) Uma loja vende um produto com 40% de lucro. Se o custo é R$50, qual é o preço de venda? (c) R$5000 em juros compostos a 5% ao ano por 3 anos = ?",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "mat_3_3",
+      "titulo": "Razão e Proporção",
+      "conteudo": "MATEMÁTICA - 3º BIMESTRE - UNIDADE 3: RAZÃO E PROPORÇÃO\n\n1. O QUE É RAZÃO?\n   - Comparação entre duas grandezas usando divisão\n   - Notação: a:b ou a/b\n   - Leitura: 'a está para b'\n   - Exemplo: proporção meninos/meninas é 5:3 (cinco meninos para cada 3 meninas)\n   - A razão 5:3 significa 5/3 = 1,667...\n\n2. RAZÕES EQUIVALENTES\n   - Razões que representam a mesma comparação\n   - Multiplicando ou dividindo por um mesmo número, obtém-se razão equivalente\n   - Exemplo: 2:3 = 4:6 = 6:9 = 8:12\n   - Todas representam 'dois para três'\n\n3. O QUE É PROPORÇÃO?\n   - Igualdade entre duas razões\n   - Notação: a:b = c:d ou a/b = c/d\n   - Leitura: 'a está para b assim como c está para d'\n   - Exemplo: 2:3 = 4:6 é uma proporção\n   - Verifica-se: 2 × 6 = 3 × 4 (12 = 12) ✓\n\n4. PROPRIEDADE FUNDAMENTAL DA PROPORÇÃO\n   - Em uma proporção a:b = c:d, o produto dos meios = produto dos extremos\n   - a × d = b × c\n   - Extremos: a e d\n   - Meios: b e c\n   - Exemplo: 2:5 = 4:10\n   - 2 × 10 = 5 × 4\n   - 20 = 20 ✓\n\n5. ENCONTRANDO TERMO DESCONHECIDO\n   - Use a propriedade fundamental\n   - Exemplo: x:4 = 3:6\n   - x × 6 = 4 × 3\n   - 6x = 12\n   - x = 2\n\n6. ESCALA\n   - Proporção entre dimensões em um mapa/desenho e o objeto real\n   - Escala 1:100 significa: 1 cm no mapa = 100 cm na realidade\n   - Exemplo: um mapa com escala 1:50000\n     * 2 cm no mapa = 2 × 50000 = 100000 cm = 1 km na realidade\n\n7. VELOCIDADE MÉDIA\n   - Razão entre distância e tempo\n   - v = distância / tempo\n   - Exemplo: se percorre 120 km em 2 horas\n   - Velocidade média = 120/2 = 60 km/h\n\n8. DENSIDADE\n   - Razão entre massa e volume\n   - d = massa / volume\n   - Exemplo: densidade do ferro é ~7,8 g/cm³\n\n9. PROPORÇÃO DIRETA\n   - Quando uma grandeza aumenta, a outra também aumenta na mesma proporção\n   - Exemplo: preço de maçãs\n     * 1 kg custa R$3\n     * 2 kg custam R$6\n     * 3 kg custam R$9\n   - Quanto mais kg, mais se paga\n   - Gráfico: linha reta passando pela origem\n\n10. PROPORÇÃO INVERSA\n    - Quando uma grandeza aumenta, a outra diminui na mesma proporção\n    - Exemplo: velocidade e tempo para percorrer distância fixa\n      * A 60 km/h, leva 2 horas\n      * A 120 km/h, leva 1 hora\n      * A 30 km/h, leva 4 horas\n    - Quanto mais rápido, menos tempo\n    - Fórmula: a × b = constante\n    - Gráfico: hipérbole\n\n11. IDENTIFICAR PROPORÇÃO DIRETA vs. INVERSA\n    - Pergunte: quando uma cresce, a outra cresce? → DIRETA\n    - Pergunte: quando uma cresce, a outra diminui? → INVERSA\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Simplificar a razão 15:25.\n2) Encontre x em x:6 = 5:10.\n3) Uma escala de 1:1000 em um mapa mostra 3 cm. Qual é a distância real?",
+      "perguntas": [
+        {
+          "pergunta": "O que é proporção?",
+          "opcoes": [
+            "Uma razão",
+            "Igualdade entre duas razões",
+            "Divisão de dois números",
+            "Multiplicação de dois números"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Na proporção 3:4 = x:8, qual é o valor de x?",
+          "opcoes": [
+            "2",
+            "4",
+            "6",
+            "12"
+          ],
+          "correta": 2
+        },
+        {
+          "pergunta": "Se aumentar a velocidade, o tempo para chegar diminui. Isso é proporção:",
+          "opcoes": [
+            "Direta",
+            "Inversa",
+            "Não é proporção",
+            "Depende da distância"
+          ],
+          "correta": 1
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: (a) Simplificar razões: 20:30; 12:18; 100:25; (b) Encontre x: x:5 = 12:15; (c) Em um mapa com escala 1:500, 4 cm equivalem a quantos metros na realidade?",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "mat_3_4",
+      "titulo": "Regra de Três Simples",
+      "conteudo": "MATEMÁTICA - 3º BIMESTRE - UNIDADE 4: REGRA DE TRÊS SIMPLES\n\n1. O QUE É REGRA DE TRÊS?\n   - Método para encontrar um valor desconhecido usando proporção\n   - Baseia-se na propriedade fundamental de proporções\n   - Muito prático para resolver problemas do dia a dia\n\n2. REGRA DE TRÊS SIMPLES DIRETA\n   - Quando aumentar uma grandeza, a outra aumenta também\n   - Mais de uma causa mais de outra\n   - Passos:\n     1) Organize os dados em coluna (ou linha)\n     2) Verifique se é direta ou inversa\n     3) Multiplique cruzado\n     4) Resolva a equação\n   \n   Exemplo: Se 3 kg de maçã custam R$12, quanto custam 5 kg?\n   \n   Kg        Preço\n   3    →    12\n   5    →    x\n   \n   Regra de três direta: 3/5 = 12/x\n   3x = 5 × 12\n   3x = 60\n   x = 20\n   \n   Resposta: 5 kg custam R$20\n\n3. REGRA DE TRÊS SIMPLES INVERSA\n   - Quando aumentar uma grandeza, a outra diminui\n   - Mais de uma causa menos de outra\n   - Multiplicação é diferente!\n   \n   Exemplo: 4 máquinas fazem um trabalho em 6 horas. Quantas horas levam 8 máquinas?\n   \n   Máquinas    Horas\n   4      →    6\n   8      →    x\n   \n   Regra de três inversa: 4/8 = x/6 (inverteu!)\n   8x = 4 × 6\n   8x = 24\n   x = 3\n   \n   Resposta: 8 máquinas levam 3 horas\n   \n   OU simplemente: 4 × 6 = 8 × x → 24 = 8x → x = 3\n\n4. COMO IDENTIFICAR DIRETA vs. INVERSA?\n   - Pense: 'Se uma aumenta, a outra aumenta?' \n     * SIM = DIRETA (multiplicar cruzado normalmente)\n     * NÃO = INVERSA (multiplicar na mesma linha ou inverter uma fração)\n\n5. EXEMPLOS DE REGRA DE TRÊS DIRETA\n   - Preço e quantidade: mais quantidade = mais caro\n   - Tempo e distância (velocidade constante): mais tempo = maior distância\n   - Número de funcionários e trabalho produzido: mais funcionários = mais trabalho\n   - Velocidade e combustível: mais veloz = mais combustível (no mesmo tempo)\n\n6. EXEMPLOS DE REGRA DE TRÊS INVERSA\n   - Velocidade e tempo (distância fixa): mais rápido = menos tempo\n   - Número de máquinas e tempo (trabalho fixo): mais máquinas = menos tempo\n   - Número de pessoas e comida (quantidade fixa): mais pessoas = menos comida por pessoa\n   - Número de operários e dias (obra fixa): mais operários = menos dias\n\n7. REGRA DE TRÊS COM MAIS DE DUAS GRANDEZAS (Composta)\n   - Envolve 3 ou mais grandezas\n   - Não é foco do 3º bimestre, mas é bom saber que existe\n   - Exemplo: 8 operários, trabalhando 6 horas por dia, constroem 30 m² em 5 dias. Quantos m² 12 operários, trabalhando 8 horas por dia, constroem em 7 dias?\n\n8. APLICAÇÕES PRÁTICAS\n   - Conversão de unidades\n   - Cálculo de receitas\n   - Problemas de trabalho\n   - Velocidade e deslocamento\n   - Proporção em receitas culinárias\n\n9. ERROS COMUNS\n   - Confundir direta com inversa\n   - Multiplicar errado (não cruzado)\n   - Esquecer de simplificar antes de calcular\n   - Não verificar a resposta (faz sentido lógico?)\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Se 2 litros de leite custam R$8, quanto custam 5 litros?\n2) 10 pessoas comem 40 bolinhos em 1 hora. Quantos bolinhos 15 pessoas comem em 1 hora?\n3) Um carro a 80 km/h leva 3 horas para chegar. Quanto tempo leva a 120 km/h?",
+      "perguntas": [
+        {
+          "pergunta": "Qual é a diferença entre regra de três direta e inversa?",
+          "opcoes": [
+            "Não há diferença",
+            "Direta: mais causa mais; Inversa: mais causa menos",
+            "Inversa é mais difícil",
+            "Direta usa fração; inversa não"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Se 5 kg de feijão custam R$20, quanto custam 8 kg?",
+          "opcoes": [
+            "R$25",
+            "R$32",
+            "R$40",
+            "R$50"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Uma torneira enche um tanque em 4 horas. Duas torneiras enchem em quantas horas?",
+          "opcoes": [
+            "8 horas",
+            "2 horas",
+            "4 horas",
+            "1 hora"
+          ],
+          "correta": 1
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Resolva usando regra de três: (a) 6 camisetas custam R$180. Quanto custa 1 camiseta? (b) Se 3 pintores fazem um trabalho em 8 dias, em quantos dias 6 pintores fazem o mesmo trabalho? (c) Um carro com velocidade constante percorre 100 km em 2 horas. Quantos km percorre em 5 horas?",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "mat_3_5",
+      "titulo": "Estatística Descritiva Básica",
+      "conteudo": "MATEMÁTICA - 3º BIMESTRE - UNIDADE 5: ESTATÍSTICA DESCRITIVA BÁSICA\n\n1. O QUE É ESTATÍSTICA?\n   - Ciência que coleta, organiza, analisa e interpreta dados\n   - Dividida em:\n     * DESCRITIVA: descreve e resume dados (foco desta unidade)\n     * INFERENCIAL: faz previsões e conclusões a partir de amostra\n\n2. CONCEITOS BÁSICOS\n   - POPULAÇÃO: conjunto total de elementos de interesse\n   - AMOSTRA: parte da população selecionada para estudo\n   - VARIÁVEL: característica que varia entre elementos\n     * Variável qualitativa: não numérica (cor, gênero)\n     * Variável quantitativa: numérica (idade, peso, altura)\n\n3. COLETA DE DADOS\n   - CENSAMENTO: coleta de dados de TODA a população\n   - AMOSTRAGEM: coleta de dados de PARTE da população\n   - QUESTIONÁRIO: instrumento para coleta de dados\n\n4. ORGANIZAÇÃO DE DADOS\n   - ROL: dados dispostos em ordem crescente ou decrescente\n     Exemplo: 2, 3, 5, 5, 7, 8, 9, 10 (ordem crescente)\n   - FREQUÊNCIA: número de vezes que um valor aparece\n   - TABELA DE FREQUÊNCIA: organiza dados e frequências\n\n5. MEDIDAS DE TENDÊNCIA CENTRAL\n   \n   MODA (Mo):\n   - Valor que aparece com maior frequência\n   - Exemplo: 2, 3, 5, 5, 7, 8, 9, 10 → Moda = 5\n   - Dados amodais: sem moda (nenhum valor se repete)\n   - Dados multimodais: mais de uma moda\n   \n   MEDIANA (Me):\n   - Valor do meio quando dados estão ordenados\n   - Se número PAR de dados: média dos dois centrais\n   - Se número ÍMPAR de dados: o valor central\n   - Exemplo (7 dados): 2, 3, 5, 5, 7, 8, 9 → Mediana = 5 (4º termo)\n   - Exemplo (6 dados): 2, 3, 5, 5, 7, 8 → Mediana = (5+5)/2 = 5\n   \n   MÉDIA ARITMÉTICA (x̄):\n   - Soma de todos os valores dividida pela quantidade\n   - x̄ = (Σx) / n\n   - Exemplo: 2, 3, 5, 5, 7, 8, 9, 10\n   - x̄ = (2+3+5+5+7+8+9+10) / 8 = 49/8 = 6,125\n   \n   MÉDIA PONDERADA:\n   - Quando dados têm pesos diferentes\n   - x̄ = (Σ(valor × peso)) / (Σpesos)\n   - Exemplo: notas com pesos\n     * Nota 8 com peso 2\n     * Nota 7 com peso 3\n     * x̄ = (8×2 + 7×3) / (2+3) = (16+21) / 5 = 37/5 = 7,4\n\n6. MEDIDAS DE DISPERSÃO\n   \n   AMPLITUDE (A):\n   - Diferença entre maior e menor valor\n   - A = máximo - mínimo\n   - Exemplo: 2, 3, 5, 5, 7, 8, 9, 10\n   - A = 10 - 2 = 8\n   \n   VARIÂNCIA (σ²):\n   - Média do quadrado das diferenças da média\n   - σ² = Σ(x - x̄)² / n\n   - Mede quanto os dados se afastam da média\n   \n   DESVIO PADRÃO (σ):\n   - Raiz quadrada da variância\n   - σ = √(σ²)\n   - Mesma unidade dos dados\n   - Mede dispersão em linguagem mais natural\n\n7. REPRESENTAÇÃO DE DADOS\n   - GRÁFICO DE BARRAS: compara categorias\n   - GRÁFICO DE PIZZA (SETOR): mostra partes de um todo (percentuais)\n   - HISTOGRAMA: dados agrupados em intervalos\n   - GRÁFICO DE LINHA: mostra evolução ao longo do tempo\n   - GRÁFICO DE DISPERSÃO: mostra relação entre duas variáveis\n\n8. INTERPRETAÇÃO DE GRÁFICOS\n   - Leia o título\n   - Identifique os eixos\n   - Analise a escala\n   - Tire conclusões dos dados\n   - Cuidado com manipulações visuais\n\n9. APLICAÇÕES PRÁTICAS\n   - Pesquisas de opinião\n   - Análise de notas escolares\n   - Estudo de comportamento de consumo\n   - Análise de desempenho esportivo\n   - Previsões econômicas\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Encontre moda, mediana e média: 3, 5, 7, 5, 9, 5, 11\n2) Uma turma tem notas: 6 (peso 2), 7 (peso 3), 8 (peso 2). Qual é a média?\n3) Amplitude dos dados: 15, 18, 22, 20, 16, 25",
+      "perguntas": [
+        {
+          "pergunta": "O que é moda em estatística?",
+          "opcoes": [
+            "O valor do meio",
+            "A soma de todos os valores",
+            "O valor que aparece com maior frequência",
+            "A diferença entre máximo e mínimo"
+          ],
+          "correta": 2
+        },
+        {
+          "pergunta": "Qual é a mediana de: 2, 4, 6, 8, 10?",
+          "opcoes": [
+            "4",
+            "6",
+            "5",
+            "8"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Como se calcula média aritmética?",
+          "opcoes": [
+            "Valor do meio",
+            "Valor mais frequente",
+            "Soma de todos dividida pela quantidade",
+            "Diferença entre máximo e mínimo"
+          ],
+          "correta": 2
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Colete dados de 10 pessoas (altura, idade, peso, número de irmãos, etc). Organize em rol. Calcule: (a) Moda; (b) Mediana; (c) Média; (d) Amplitude. Faça um gráfico dos dados.",
+        "palavra_chave": "estou lendo"
+      }
+    }
+  ]
+}

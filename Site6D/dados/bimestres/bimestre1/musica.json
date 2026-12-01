@@ -1,0 +1,47 @@
+{
+  "disciplina": "Música",
+  "bimestre": 1,
+  "textos": [
+    {
+      "id": "mus_1_1",
+      "titulo": "Os Elementos da Música",
+      "conteudo": "MÚSICA - 1º BIMESTRE - UNIDADE 1: OS ELEMENTOS DA MÚSICA\n\n1. O QUE É MÚSICA?\n   - Arte de organizar sons e silêncios no tempo.\n   - Linguagem universal, presente em todas as culturas.\n\n2. OS PARÂMETROS DO SOM:\n   - ALTURA: grave (baixo) ou agudo (alto)\n   - INTENSIDADE: fraco (baixo volume) ou forte (alto volume)\n   - DURAÇÃO: longo ou curto\n   - TIMBRE: 'cor' do som (distingue uma voz/instrumento de outro)\n\n3. ELEMENTOS FUNDAMENTAIS:\n   - RITMO: organização do som no tempo (batida, pulsação)\n   - MELODIA: sucessão de sons organizados (linha musical)\n   - HARMONIA: combinação de sons simultâneos (acordes)\n\n4. NOTAÇÃO MUSICAL:\n   - NOTAS: DÓ, RÉ, MI, FÁ, SOL, LÁ, SI\n   - PENTAGRAMA: conjunto de cinco linhas e quatro espaços\n   - CLAVE: símbolo que define a altura das notas (Clave de Sol e Clave de Fá)\n\n5. INSTRUMENTOS MUSICAIS:\n   - CORDAS: violino, violão, contrabaixo, harpa\n   - SOPRO: flauta, clarinete, saxofone, trompete\n   - PERCUSSÃO: bateria, pandeiro, tambor, triângulo\n   - TECLADO: piano, órgão, teclado, sintetizador\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Explique a diferença entre ritmo, melodia e harmonia.\n2) O que é timbre?\n3) Dê um exemplo de som grave e um som agudo.",
+      "perguntas": [
+        {
+          "pergunta": "Segundo o texto, o que é música?",
+          "opcoes": [
+            "A arte de organizar sons e silêncios no tempo",
+            "Apenas tocar instrumentos elétricos",
+            "Qualquer barulho produzido em festas",
+            "A dança do corpo seguindo o ritmo"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "A 'cor' do som que permite distinguir uma voz ou um instrumento de outro é o(a):",
+          "opcoes": [
+            "Timbre",
+            "Altura",
+            "Intensidade",
+            "Duração"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "A sucessão de sons organizados que forma a linha musical é a:",
+          "opcoes": [
+            "Melodia",
+            "Harmonia",
+            "Ritmo",
+            "Clave"
+          ],
+          "correta": 0
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Escolha uma música do seu repertório e identifique nela o ritmo (batida), a melodia (a linha que você consegue assobiar) e a harmonia (acordes). Em seguida, classifique os instrumentos usados na gravação em cordas, sopro, percussão ou teclado.",
+        "palavra_chave": "estou lendo"
+      }
+    }
+  ]
+}

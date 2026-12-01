@@ -1,0 +1,211 @@
+{
+  "disciplina": "Matemática",
+  "bimestre": 2,
+  "textos": [
+    {
+      "id": "mat_2_1",
+      "titulo": "Frações - Conceito e Representação",
+      "conteudo": "MATEMÁTICA - 2º BIMESTRE - UNIDADE 1: FRAÇÕES - CONCEITO E REPRESENTAÇÃO\n\n1. O QUE É UMA FRAÇÃO?\n   - Uma fração é uma parte de um todo.\n   - Representa uma divisão de um objeto ou quantidade em partes iguais.\n   - Notação: a/b, onde 'a' é o numerador e 'b' é o denominador.\n   - Exemplo: 1/2 (um meio), 3/4 (três quartos), 2/5 (dois quintos)\n\n2. PARTES DE UMA FRAÇÃO\n   - NUMERADOR: o número acima do traço; indica quantas partes estamos pegando.\n   - DENOMINADOR: o número abaixo do traço; indica em quantas partes o todo foi dividido.\n   - TRAÇO (ou BARRA): separa numerador e denominador.\n\n3. REPRESENTAÇÃO DE FRAÇÕES\n   - VISUAL: desenho com partes coloridas\n     Exemplo: Um círculo dividido em 4 partes; 3 partes coloridas = 3/4\n   - NUMÉRICA: números (3/4)\n   - TEXTUAL: por extenso ('três quartos')\n\n4. TIPOS DE FRAÇÕES\n   - FRAÇÃO PRÓPRIA: numerador menor que denominador (0 < fração < 1)\n     Exemplo: 2/3, 1/5, 4/7\n   - FRAÇÃO IMPRÓPRIA: numerador maior ou igual ao denominador (fração ≥ 1)\n     Exemplo: 5/3, 4/4, 7/2\n   - FRAÇÃO APARENTE: numerador é divisível pelo denominador (resultado é inteiro)\n     Exemplo: 4/2 = 2, 9/3 = 3\n   - FRAÇÃO MISTA: inteiro + fração própria\n     Exemplo: 1 2/3 (um inteiro e dois terços) = 5/3\n\n5. LEITURA DE FRAÇÕES\n   - 1/2 = um meio\n   - 1/3 = um terço\n   - 1/4 = um quarto\n   - 1/5 = um quinto\n   - 1/6 = um sexto\n   - 1/7 = um sétimo\n   - 1/8 = um oitavo\n   - 1/9 = um nono\n   - 1/10 = um décimo\n   - 1/11 = um onze avos\n   - 1/100 = um centésimo\n\n6. FRAÇÃO DE UMA QUANTIDADE\n   - Para encontrar uma fração de uma quantidade, divide-se pelo denominador e multiplica pelo numerador.\n   - Exemplo: 2/5 de 50 = (50 ÷ 5) × 2 = 10 × 2 = 20\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Represente 3/4 visualmente (desenhando).\n2) Qual é a fração imprópria equivalente a 2 1/4?\n3) Calcule 3/8 de 40.",
+      "perguntas": [
+        {
+          "pergunta": "O que representa o denominador de uma fração?",
+          "opcoes": [
+            "A quantidade de partes que pegamos",
+            "Em quantas partes o todo foi dividido",
+            "O número inteiro da fração",
+            "A soma da fração"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual é a diferença entre fração própria e imprópria?",
+          "opcoes": [
+            "Própria tem numerador maior; imprópria tem numerador menor",
+            "Própria tem numerador menor que denominador; imprópria tem numerador maior ou igual",
+            "Não há diferença",
+            "Própria é usada em casa; imprópria na escola"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Como se lê a fração 3/7?",
+          "opcoes": [
+            "Três e sete",
+            "Três sete",
+            "Três sétimos",
+            "Sete terços"
+          ],
+          "correta": 2
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Desenhe uma pizza dividida em 8 partes iguais e pinte 5 partes. Depois, escreva a fração correspondente, identifique o numerador e denominador, e classifique como própria ou imprópria.",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "mat_2_2",
+      "titulo": "Frações Equivalentes e Simplificação",
+      "conteudo": "MATEMÁTICA - 2º BIMESTRE - UNIDADE 2: FRAÇÕES EQUIVALENTES E SIMPLIFICAÇÃO\n\n1. O QUE SÃO FRAÇÕES EQUIVALENTES?\n   - São frações que representam a mesma quantidade, apesar de terem numeradores e denominadores diferentes.\n   - Exemplo: 1/2 = 2/4 = 3/6 = 4/8 (todos representam metade)\n\n2. COMO OBTER FRAÇÕES EQUIVALENTES?\n   - MULTIPLICANDO: multiplica-se numerador e denominador pelo mesmo número\n     Exemplo: 1/2 × 2/2 = 2/4\n     Exemplo: 1/2 × 3/3 = 3/6\n   - DIVIDINDO: divide-se numerador e denominador pelo mesmo número (se for possível)\n     Exemplo: 4/8 ÷ 2/2 = 2/4\n\n3. SIMPLIFICAÇÃO DE FRAÇÕES\n   - Simplificar é reduzir uma fração à sua forma mais simples.\n   - Divide-se numerador e denominador pelo mesmo número (divisor comum).\n   - Uma fração está totalmente simplificada quando o MDC(numerador, denominador) = 1.\n   - Também chamada de FRAÇÃO IRREDUTÍVEL.\n   - Exemplo: 6/8 = 3/4 (simplificada por 2)\n   - Exemplo: 12/18 = 2/3 (simplificada por 6)\n\n4. PASSOS PARA SIMPLIFICAR\n   1) Encontre um divisor comum entre numerador e denominador\n   2) Divida ambos pelo divisor\n   3) Repita até não haver mais divisores comuns\n\n5. MDC E SIMPLIFICAÇÃO DIRETA\n   - Você pode achar o MDC e dividir ambos de uma vez\n   - Exemplo: 24/36 → MDC(24,36) = 12 → 24÷12 / 36÷12 = 2/3\n\n6. COMPARAÇÃO DE FRAÇÕES COM MESMO DENOMINADOR\n   - Quando têm o mesmo denominador, a maior é a que tem maior numerador\n   - Exemplo: 3/8 > 2/8\n\n7. COMPARAÇÃO DE FRAÇÕES COM DENOMINADORES DIFERENTES\n   - Encontre frações equivalentes com mesmo denominador (usando MMC)\n   - Depois compare os numeradores\n   - Exemplo: 1/2 vs. 1/3 → 3/6 vs. 2/6 → 3/6 > 2/6, então 1/2 > 1/3\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Encontre 3 frações equivalentes a 2/5.\n2) Simplifique 15/20.\n3) Compare 3/4 e 2/3.",
+      "perguntas": [
+        {
+          "pergunta": "O que são frações equivalentes?",
+          "opcoes": [
+            "Frações que têm o mesmo numerador",
+            "Frações que representam a mesma quantidade",
+            "Frações que têm o mesmo denominador",
+            "Frações que não podem ser simplificadas"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Como obtemos frações equivalentes?",
+          "opcoes": [
+            "Apenas dividindo",
+            "Multiplicando ou dividindo numerador e denominador pelo mesmo número",
+            "Somando ao numerador e denominador",
+            "Mudando apenas o denominador"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual é a forma simplificada de 12/18?",
+          "opcoes": [
+            "2/3",
+            "6/9",
+            "4/6",
+            "12/18 (já está simplificada)"
+          ],
+          "correta": 0
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Simplifique as frações a seguir até sua forma irredutível: a) 8/12 b) 15/25 c) 20/30 d) 14/21",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "mat_2_3",
+      "titulo": "Operações Básicas com Frações",
+      "conteudo": "MATEMÁTICA - 2º BIMESTRE - UNIDADE 3: OPERAÇÕES BÁSICAS COM FRAÇÕES\n\n1. ADIÇÃO E SUBTRAÇÃO DE FRAÇÕES COM MESMO DENOMINADOR\n   - Mantém o denominador e soma/subtrai os numeradores\n   - Fórmula: a/b + c/b = (a+c)/b\n   - Exemplo: 2/5 + 1/5 = 3/5\n   - Exemplo: 3/4 - 1/4 = 2/4 = 1/2\n\n2. ADIÇÃO E SUBTRAÇÃO DE FRAÇÕES COM DENOMINADORES DIFERENTES\n   - Encontre o MMC dos denominadores\n   - Converta as frações para ter o mesmo denominador (frações equivalentes)\n   - Depois soma/subtrai\n   - Exemplo: 1/2 + 1/3\n     → MMC(2,3) = 6\n     → 1/2 = 3/6 e 1/3 = 2/6\n     → 3/6 + 2/6 = 5/6\n\n3. MULTIPLICAÇÃO DE FRAÇÕES\n   - Multiplica numerador por numerador e denominador por denominador\n   - Fórmula: (a/b) × (c/d) = (a×c)/(b×d)\n   - Exemplo: 2/3 × 3/4 = 6/12 = 1/2\n   - Dica: simplifique ANTES de multiplicar se possível\n\n4. DIVISÃO DE FRAÇÕES\n   - Multiplica a primeira fração pelo inverso da segunda\n   - Fórmula: (a/b) ÷ (c/d) = (a/b) × (d/c) = (a×d)/(b×c)\n   - Exemplo: 2/3 ÷ 1/2 = 2/3 × 2/1 = 4/3\n\n5. ORDEM DE OPERAÇÕES COM FRAÇÕES\n   - Segue a mesma regra dos números inteiros:\n     1º) Parênteses\n     2º) Multiplicação e divisão (esquerda para direita)\n     3º) Adição e subtração (esquerda para direita)\n\n6. TRANSFORMANDO FRAÇÕES EM DECIMAIS\n   - Divide o numerador pelo denominador\n   - Exemplo: 1/2 = 0,5\n   - Exemplo: 1/4 = 0,25\n   - Exemplo: 1/3 ≈ 0,333...\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Calcule: 1/4 + 2/4 =\n2) Calcule: 2/3 + 1/2 =\n3) Calcule: 3/4 × 2/5 =\n4) Calcule: 1/2 ÷ 1/3 =",
+      "perguntas": [
+        {
+          "pergunta": "Como se soma duas frações com o mesmo denominador?",
+          "opcoes": [
+            "Soma numerador e denominador",
+            "Mantém o denominador e soma os numeradores",
+            "Multiplica as frações",
+            "Divide uma pela outra"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Como se multiplica duas frações?",
+          "opcoes": [
+            "Multiplica numerador por numerador e denominador por denominador",
+            "Multiplica tudo junto",
+            "Soma os numeradores e denominadores",
+            "Inverte uma e divide"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "Qual é o resultado de 1/2 ÷ 1/3?",
+          "opcoes": [
+            "1/6",
+            "1/5",
+            "3/2",
+            "2/3"
+          ],
+          "correta": 2
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Resolva as operações: (a) 1/3 + 2/3 = (b) 1/2 + 1/4 = (c) 2/5 × 3/4 = (d) 3/5 ÷ 2/5 =",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "mat_2_4",
+      "titulo": "Números Decimais - Conceitos e Operações",
+      "conteudo": "MATEMÁTICA - 2º BIMESTRE - UNIDADE 4: NÚMEROS DECIMAIS\n\n1. O QUE SÃO NÚMEROS DECIMAIS?\n   - Números que usam vírgula para separar a parte inteira da parte fracionária.\n   - Baseados em potências de 10: 0,1 = 1/10; 0,01 = 1/100; 0,001 = 1/1000\n   - Exemplo: 3,14; 0,5; 2,718\n\n2. ESTRUTURA DE UM NÚMERO DECIMAL\n   - Parte inteira à esquerda da vírgula\n   - Parte decimal à direita da vírgula\n   - Exemplo: 12,345\n     12 = parte inteira\n     345 = parte decimal\n\n3. ORDEM DE CASAS DECIMAIS\n   - 0,1 = um décimo\n   - 0,01 = um centésimo\n   - 0,001 = um milésimo\n   - 0,0001 = um décimo de milésimo\n\n4. LEITURA DE DECIMAIS\n   - 0,5 = zero vírgula cinco (ou cinco décimos)\n   - 3,14 = três vírgula quatorze centésimos\n   - 2,718 = dois vírgula setecentos e dezoito milésimos\n\n5. COMPARAÇÃO DE DECIMAIS\n   - Primeiro compara a parte inteira\n   - Se forem iguais, compara a primeira casa decimal\n   - Se forem iguais, compara a segunda casa, e assim por diante\n   - Exemplo: 2,5 > 2,3 (porque 5 > 3 na primeira casa decimal)\n\n6. ADIÇÃO E SUBTRAÇÃO DE DECIMAIS\n   - Alinha pela vírgula\n   - Adiciona zeros se necessário para igualar casas decimais\n   - Realiza a operação normalmente\n   - Exemplo:\n     2,5 + 1,25 = 2,50 + 1,25 = 3,75\n\n7. MULTIPLICAÇÃO DE DECIMAIS\n   - Multiplica os números sem a vírgula\n   - Conta o total de casas decimais em ambos os números\n   - Coloca a vírgula no resultado\n   - Exemplo: 2,5 × 1,2\n     25 × 12 = 300\n     2,5 tem 1 casa decimal; 1,2 tem 1 casa decimal → 2 casas no total\n     Resultado: 3,00 = 3\n\n8. DIVISÃO DE DECIMAIS\n   - Se o divisor tiver decimais, multiplica ambos por 10, 100, etc. para eliminar a vírgula\n   - Depois realiza a divisão normalmente\n   - Exemplo: 10 ÷ 0,5 → 100 ÷ 5 = 20\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Leia em voz alta: 0,75; 2,105; 15,8\n2) Compare: 2,5 __ 2,50 (use =, >, <)\n3) Calcule: 2,5 + 1,3 =\n4) Calcule: 3,2 × 0,5 =",
+      "perguntas": [
+        {
+          "pergunta": "O que representa a casa dos décimos em um número decimal?",
+          "opcoes": [
+            "1/10 (um décimo)",
+            "1/100 (um centésimo)",
+            "1/1000 (um milésimo)",
+            "Um inteiro"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "Como se comparam dois números decimais?",
+          "opcoes": [
+            "Sempre multiplicando",
+            "Comparando primeiro a parte inteira, depois a decimal",
+            "Contando a quantidade de algarismos",
+            "Aleatoriamente"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual é o resultado de 2,5 × 0,4?",
+          "opcoes": [
+            "1,0",
+            "2,9",
+            "10,0",
+            "0,25"
+          ],
+          "correta": 0
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Realize as operações: (a) 1,5 + 2,7 = (b) 5,0 - 2,3 = (c) 1,5 × 2,0 = (d) 6,0 ÷ 1,5 =",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "mat_2_5",
+      "titulo": "Operações Avançadas com Números Decimais",
+      "conteudo": "MATEMÁTICA - 2º BIMESTRE - UNIDADE 5: OPERAÇÕES AVANÇADAS COM NÚMEROS DECIMAIS\n\n1. ADIÇÃO E SUBTRAÇÃO DE VÁRIOS DECIMAIS\n   - Alinha TODOS pela vírgula\n   - Soma/subtrai coluna a coluna\n   - Exemplo:\n     2,5 + 1,25 + 0,3 = 2,50 + 1,25 + 0,30 = 4,05\n\n2. MULTIPLICAÇÃO POR POTÊNCIAS DE 10\n   - Multiplicar por 10: move vírgula 1 casa para a direita\n   - Multiplicar por 100: move vírgula 2 casas para a direita\n   - Multiplicar por 1000: move vírgula 3 casas para a direita\n   - Exemplo: 2,5 × 10 = 25\n   - Exemplo: 2,5 × 100 = 250\n\n3. DIVISÃO POR POTÊNCIAS DE 10\n   - Dividir por 10: move vírgula 1 casa para a esquerda\n   - Dividir por 100: move vírgula 2 casas para a esquerda\n   - Dividir por 1000: move vírgula 3 casas para a esquerda\n   - Exemplo: 25 ÷ 10 = 2,5\n   - Exemplo: 25 ÷ 100 = 0,25\n\n4. MULTIPLICAÇÃO DE DECIMAIS (MÉTODO PRÁTICO)\n   - 2,5 × 1,5\n   - Ignora vírgulas: 25 × 15 = 375\n   - Conta casas decimais: 2,5 tem 1; 1,5 tem 1 → total 2\n   - Coloca vírgula: 3,75\n\n5. DIVISÃO DE DECIMAIS (MÉTODO PRÁTICO)\n   - 10 ÷ 2,5\n   - Multiplica ambos para eliminar vírgula:\n     10 × 10 = 100 e 2,5 × 10 = 25\n   - Divide: 100 ÷ 25 = 4\n   - Resultado: 4\n\n6. CONVERSÃO ENTRE FRAÇÕES E DECIMAIS\n   - Fração para decimal: divide numerador por denominador\n   - Decimal para fração: lê o decimal e coloca sobre potência de 10\n     0,5 = 5/10 = 1/2\n     0,75 = 75/100 = 3/4\n     0,25 = 25/100 = 1/4\n\n7. ARREDONDAMENTO DE DECIMAIS\n   - Arredondar para 1 casa decimal: olha 2ª casa\n   - Se 2ª casa ≥ 5, arredonda para cima\n   - Se 2ª casa < 5, arredonda para baixo\n   - Exemplo: 2,57 arredondado para 1 casa = 2,6\n   - Exemplo: 2,54 arredondado para 1 casa = 2,5\n\n8. EXPRESSÕES COM DECIMAIS\n   - Segue ordem de operações\n   - Exemplo: 2,5 + 1,5 × 2 = 2,5 + 3 = 5,5\n   - Exemplo: (2,5 + 1,5) × 2 = 4 × 2 = 8\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Calcule: 5,2 + 2,8 + 1,5 =\n2) Calcule: 3,6 × 10 =\n3) Calcule: 45 ÷ 100 =\n4) Converta 0,6 em fração\n5) Arredonde 3,74 para 1 casa decimal",
+      "perguntas": [
+        {
+          "pergunta": "Quando multiplica 2,5 por 100, para onde move-se a vírgula?",
+          "opcoes": [
+            "1 casa para a esquerda",
+            "2 casas para a direita",
+            "2 casas para a esquerda",
+            "Não se move"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual é o resultado de 0,5 × 0,5?",
+          "opcoes": [
+            "0,10",
+            "0,25",
+            "0,5",
+            "2,5"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual é a fração equivalente a 0,75?",
+          "opcoes": [
+            "75/100 = 3/4",
+            "7/5",
+            "75/1000",
+            "4/3"
+          ],
+          "correta": 0
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Resolva: (a) 12,5 ÷ 2,5 = (b) 3,4 × 100 = (c) 567 ÷ 1000 = (d) Arredonde 5,67 para 1 casa decimal",
+        "palavra_chave": "estou lendo"
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "disciplina": "Espanhol",
+  "bimestre": 1,
+  "textos": [
+    {
+      "id": "esp_1_1",
+      "titulo": "Verbos SER y ESTAR",
+      "conteudo": "ESPANHOL - 1º BIMESTRE - UNIDADE 1: VERBOS SER Y ESTAR\n\n1. VERBO SER (SER):\n   YO SOY            (eu sou)\n   TÚ ERES           (você é)\n   ÉL/ELLA/USTED ES  (ele/ela/você é)\n   NOSOTROS/AS SOMOS (nós somos)\n   VOSOTROS/AS SOIS  (vocês são - na Espanha)\n   ELLOS/ELLAS/USTEDES SON (eles/elas/vocês são)\n\n2. USOS DE SER:\n   - IDENTIDADE: Yo soy María. (Eu sou Maria.)\n   - ORIGEM: Ellos son de Brasil. (Eles são do Brasil.)\n   - PROFISSÃO: Él es médico. (Ele é médico.)\n   - CARACTERÍSTICAS PERMANENTES: La casa es grande. (A casa é grande.)\n\n3. VERBO ESTAR (ESTAR):\n   YO ESTOY          (eu estou)\n   TÚ ESTÁS          (você está)\n   ÉL/ELLA/USTED ESTÁ (ele/ela/você está)\n   NOSOTROS/AS ESTAMOS (nós estamos)\n   VOSOTROS/AS ESTÁIS (vocês estão - na Espanha)\n   ELLOS/ELLAS/USTEDES ESTÁN (eles/elas/vocês estão)\n\n4. USOS DE ESTAR:\n   - LOCALIZAÇÃO: Estamos en la escuela. (Estamos na escola.)\n   - ESTADO DE ÂNIMO: Ella está triste. (Ela está triste.)\n   - CONDIÇÃO FÍSICA: La sopa está caliente. (A sopa está quente.)\n   - AÇÕES EM PROGRESSO: Estoy estudiando. (Estou estudando.)\n\n5. SAUDAÇÕES:\n   - ¡Hola! = Olá!\n   - Buenos días = Bom dia!\n   - Buenas tardes = Boa tarde!\n   - Buenas noches = Boa noite!\n   - ¿Cómo te llamas? = Como você se chama?\n   - Me llamo... = Me chamo...\n   - Mucho gusto = Prazer.\n   - ¿Cómo estás? = Como você está?\n   - Estoy bien, gracias. = Estou bem, obrigado.\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Traduza: 'Nós somos brasileiros.'\n2) Traduza: 'Você está em casa?'\n3) Traduza: 'Ela é professora e está feliz.'",
+      "perguntas": [
+        {
+          "pergunta": "Como se conjuga o verbo SER para 'nós' em espanhol?",
+          "opcoes": [
+            "Somos",
+            "Son",
+            "Estamos",
+            "Eres"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "Qual frase usa corretamente o verbo ESTAR para indicar localização?",
+          "opcoes": [
+            "Estamos en la escuela.",
+            "Ellos son de Brasil.",
+            "Yo soy María.",
+            "La casa es grande."
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "Qual alternativa indica o uso de SER para uma característica permanente?",
+          "opcoes": [
+            "Ella está triste.",
+            "La casa es grande.",
+            "Estoy estudiando.",
+            "Estás en casa."
+          ],
+          "correta": 1
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Escreva 4 frases em espanhol usando o verbo SER (identidade, origem, profissão e característica permanente) e 3 frases usando o verbo ESTAR (localização, estado de ânimo e ação em progresso).",
+        "palavra_chave": "estou lendo"
+      }
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "disciplina": "Geografia",
+  "bimestre": 2,
+  "textos": [
+    {
+      "id": "geo_2_1",
+      "titulo": "Tipos de Clima e Características",
+      "conteudo": "GEOGRAFIA - 2º BIMESTRE - UNIDADE 1: TIPOS DE CLIMA E CARACTERÍSTICAS\n\n1. O QUE É CLIMA?\n   - Clima é o conjunto de condições atmosféricas médias de um lugar ao longo dos anos.\n   - Diferente de TEMPO (que é momentâneo: hoje está chovendo).\n   - CLIMA é padrão: 'nessa região sempre chove no verão'.\n\n2. FATORES QUE INFLUENCIAM O CLIMA\n   - LATITUDE: distância da Linha do Equador (quanto mais perto do Equador, mais quente)\n   - ALTITUDE: altura do terreno em relação ao nível do mar (quanto maior, mais frio)\n   - CONTINENTALIDADE: distância do oceano (oceano modera temperaturas)\n   - CORRENTES OCEÂNICAS: movimentação das águas do oceano\n   - RELEVO: montanhas e depressões afetam a circulação de ar\n   - VEGETAÇÃO: plantas influenciam na umidade e temperatura\n\n3. ELEMENTOS DO CLIMA\n   - TEMPERATURA: medida em graus Celsius (°C)\n   - PRECIPITAÇÃO: chuvas, medidas em milímetros (mm)\n   - UMIDADE: quantidade de água no ar\n   - PRESSÃO ATMOSFÉRICA: força do ar\n   - VENTOS: movimentação do ar\n\n4. ZONAS CLIMÁTICAS DA TERRA\n   - ZONA TROPICAL: próxima ao Equador, quente e úmida o ano todo\n   - ZONA SUBTROPICAL: entre trópico e zona temperada, estações bem definidas\n   - ZONA TEMPERADA: entre subtropicais, 4 estações bem marcadas\n   - ZONA POLAR: próxima aos pólos, muito fria e seca\n\n5. PRINCIPAIS TIPOS DE CLIMA\n   - EQUATORIAL: quente e muito úmido o ano todo; chuvas abundantes\n   - TROPICAL: quente com chuvas no verão; seco no inverno\n   - SUBTROPICAL: temperaturas agradáveis; 4 estações\n   - TEMPERADO OCEÂNICO: ameno; chuva distribuída no ano\n   - TEMPERADO CONTINENTAL: invernos muito frios; verões quentes; pouca chuva\n   - SEMIÁRIDO: quente; pouca chuva (200-600mm/ano); solos secos\n   - ÁRIDO: muito quente; quase nenhuma chuva; desertos\n   - POLAR: extremamente frio; pouca precipitação (neve)\n   - ALPINO: frio; diminui com a altitude\n\n6. CLIMA DO BRASIL\n   - Maioria tropical e subtropical (pela latitude próxima ao Equador)\n   - Semiárido no interior do Nordeste (Sertão)\n   - Equatorial na Região Norte (Amazônia)\n   - Subtropical no Sul (por estar mais afastado do Equador)\n   - Tropical no Centro-Oeste\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Qual é a diferença entre tempo e clima?\n2) Cite 3 fatores que influenciam o clima.\n3) Qual tipo de clima predomina no Brasil?",
+      "perguntas": [
+        {
+          "pergunta": "Qual é a diferença entre clima e tempo?",
+          "opcoes": [
+            "Tempo é momentâneo; clima é padrão ao longo dos anos",
+            "Clima é momentâneo; tempo é padrão",
+            "São a mesma coisa",
+            "Tempo é local; clima é global"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "Qual fator influencia mais o clima?",
+          "opcoes": [
+            "Apenas a altitude",
+            "Latitude, altitude, continentalidade e correntes oceânicas",
+            "Apenas o relevo",
+            "Apenas a vegetação"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual tipo de clima é caracterizado por calor extremo e pouca chuva?",
+          "opcoes": [
+            "Equatorial",
+            "Subtropical",
+            "Árido",
+            "Temperado oceânico"
+          ],
+          "correta": 2
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Pesquise e liste os 5 principais tipos de clima e suas características (temperatura média, chuva anual, exemplos de regiões). Faça uma tabela comparativa.",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "geo_2_2",
+      "titulo": "Biomas e Ecossistemas Brasileiros",
+      "conteudo": "GEOGRAFIA - 2º BIMESTRE - UNIDADE 2: BIOMAS E ECOSSISTEMAS BRASILEIROS\n\n1. O QUE É BIOMA?\n   - Bioma é um grande conjunto de ecossistemas com características similares.\n   - Formado por clima, vegetação, fauna e adaptações únicas.\n   - Exemplos: floresta, cerrado, caatinga, pantanal.\n\n2. DIFERENÇA ENTRE BIOMA E ECOSSISTEMA\n   - BIOMA: escala grande (continental ou continental), mesmas características gerais\n   - ECOSSISTEMA: escala menor, comunidades de organismos em um ambiente específico\n   - Exemplo: Bioma Amazônia contém vários ecossistemas (várzea, terra firme, igapó)\n\n3. BIOMAS BRASILEIROS PRINCIPAIS\n   - AMAZÔNIA: maior floresta tropical do mundo, norte do Brasil\n   - CERRADO: savana tropical, centro-oeste do Brasil\n   - CAATINGA: vegetação seca, nordeste do Brasil\n   - MATA ATLÂNTICA: floresta tropical, leste do Brasil (muito destruída)\n   - PANTANAL: maior área úmida, centro-oeste do Brasil\n   - PAMPAS: planície com pastagens, sul do Brasil\n\n4. CARACTERÍSTICAS DA AMAZÔNIA\n   - Localização: Região Norte e partes do Centro-Oeste, Nordeste, Sudeste\n   - Clima: equatorial (quente e úmido)\n   - Vegetação: floresta densa com árvores altas\n   - Fauna: jaguar, onça-parda, tucano, anaconda, boto-rosa\n   - Hidrografia: Rio Amazonas (maior em volume de água do mundo)\n   - Biodiversidade: ~10% de todas as espécies do planeta\n\n5. CARACTERÍSTICAS DO CERRADO\n   - Localização: centro-oeste do Brasil\n   - Clima: tropical com estação seca\n   - Vegetação: árvores esparsas, arbustos, gramíneas\n   - Fauna: lobo-guará, ema, tatu-canastra, gato-do-mato\n   - Solo: muito poroso, apropriado para agricultura\n   - Desmatamento: ~50% já foi destruído\n\n6. CARACTERÍSTICAS DA CAATINGA\n   - Localização: semiárido do Nordeste\n   - Clima: semiárido (pouca chuva, muito quente)\n   - Vegetação: arbustos baixos, muitos com espinhos, plantas suculentas\n   - Fauna: seca-lixeira, preá, onça-do-nordeste\n   - Importância: especialmente adaptada ao clima seco\n\n7. CARACTERÍSTICAS DA MATA ATLÂNTICA\n   - Localização: leste do Brasil, da Bahia ao Rio Grande do Sul\n   - Clima: tropical/subtropical, chuvas abundantes\n   - Vegetação: floresta tropical densa\n   - Fauna: onça-pintada, preguiça, macaco-aranha, gavião-real\n   - Estado: ~12% preservada (98% destruída desde o descobrimento)\n\n8. CARACTERÍSTICAS DO PANTANAL\n   - Localização: centro-oeste (Mato Grosso e Mato Grosso do Sul)\n   - Clima: tropical com períodos de alagação\n   - Características: maior área úmida de água doce do mundo\n   - Fauna: capivara, jacaré, onça-pintada, piracanã, ariranhas\n   - Importância: refúgio de biodiversidade durante seca\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Qual bioma é o maior e onde está localizado?\n2) Cite características do Cerrado.\n3) Por que a Mata Atlântica é tão importante?",
+      "perguntas": [
+        {
+          "pergunta": "O que define um bioma?",
+          "opcoes": [
+            "Apenas a vegetação",
+            "Conjunto de ecossistemas com características similares (clima, vegetação, fauna)",
+            "Apenas o clima",
+            "Apenas a fauna"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual é o bioma de maior biodiversidade do Brasil?",
+          "opcoes": [
+            "Cerrado",
+            "Caatinga",
+            "Amazônia",
+            "Pantanal"
+          ],
+          "correta": 2
+        },
+        {
+          "pergunta": "Qual bioma tem características de alagação periódica?",
+          "opcoes": [
+            "Mata Atlântica",
+            "Cerrado",
+            "Pampas",
+            "Pantanal"
+          ],
+          "correta": 3
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Escolha um dos biomas brasileiros e faça uma apresentação visual (desenho, colagem ou digital) que mostre: localização, clima, vegetação típica e 3 animais característicos.",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "geo_2_3",
+      "titulo": "Recursos Naturais e Sustentabilidade",
+      "conteudo": "GEOGRAFIA - 2º BIMESTRE - UNIDADE 3: RECURSOS NATURAIS E SUSTENTABILIDADE\n\n1. O QUE SÃO RECURSOS NATURAIS?\n   - Elementos da natureza que o ser humano utiliza.\n   - Podem ser RENOVÁVEIS (se regeneram) ou NÃO-RENOVÁVEIS (finitos).\n\n2. RECURSOS RENOVÁVEIS\n   - Energia solar: luz do sol, infinita\n   - Energia eólica: força do vento\n   - Energia hidrelétrica: queda de água\n   - Energia geotérmica: calor da Terra\n   - Biomassa: madeira, carvão vegetal\n   - Água: chuva regenera, mas distribuição é desigual\n   - Solo: regenera lentamente\n   - Florestas: regeneram se bem manejadas\n   - Fauna: pode se reproduzir\n   - Flora: pode se reproduzir\n\n3. RECURSOS NÃO-RENOVÁVEIS\n   - Petróleo: formação leva milhões de anos\n   - Carvão mineral: formação leva milhões de anos\n   - Gás natural: associado ao petróleo\n   - Minérios: ouro, ferro, cobre, bauxita (para alumínio)\n   - Depósitos de areia e cascalho\n   - Uranium (para energia nuclear)\n\n4. IMPACTOS DA EXPLORAÇÃO DE RECURSOS\n   - Desmatamento: perda de habitat e biodiversidade\n   - Poluição do ar: queima de combustíveis fósseis\n   - Poluição da água: derramamentos e resíduos\n   - Degradação do solo: erosão e contaminação\n   - Aquecimento global: emissão de gases de efeito estufa\n   - Esgotamento de recursos: espaços vazios deixados (pedreiras, minas)\n\n5. O QUE É DESENVOLVIMENTO SUSTENTÁVEL?\n   - Desenvolvimento que atende às necessidades do presente sem comprometer o futuro.\n   - Três pilares: econômico, social e ambiental.\n\n6. PRÁTICAS SUSTENTÁVEIS\n   - REDUZIR: usar menos recursos\n   - REUTILIZAR: dar novo uso antes de descartar\n   - RECICLAR: transformar resíduos em novos produtos\n   - ENERGIAS LIMPAS: solar, eólica, hidrelétrica\n   - REFLORESTAMENTO: plantar árvores para compensar desmatamento\n   - COMPOSTAGEM: transformar resíduos orgânicos em adubo\n   - AGRICULTURA SUSTENTÁVEL: rotação de culturas, sem agrotóxicos\n   - TURISMO SUSTENTÁVEL: visitar com respeito ao ambiente\n   - CIDADES SUSTENTÁVEIS: planejamento urbano que proteja ambiente\n\n7. METAS DE DESENVOLVIMENTO SUSTENTÁVEL (ONU)\n   - 17 metas globais para um mundo melhor até 2030\n   - Exemplos: erradicar pobreza, fome zero, saúde, educação, água limpa, energia limpa, cidades sustentáveis\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Dê exemplos de recursos renováveis e não-renováveis.\n2) Qual é a diferença entre reduzir, reutilizar e reciclar?\n3) O que é desenvolvimento sustentável?",
+      "perguntas": [
+        {
+          "pergunta": "Qual é a diferença entre recursos renováveis e não-renováveis?",
+          "opcoes": [
+            "Renováveis são infinitos; não-renováveis são finitos",
+            "Renováveis se regeneram; não-renováveis não",
+            "Renováveis são mais caros; não-renováveis são baratos",
+            "Não há diferença"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual é um exemplo de recurso não-renovável?",
+          "opcoes": [
+            "Água",
+            "Madeira",
+            "Petróleo",
+            "Energia solar"
+          ],
+          "correta": 2
+        },
+        {
+          "pergunta": "O que significa desenvolvimento sustentável?",
+          "opcoes": [
+            "Explorar ao máximo os recursos",
+            "Não usar nada da natureza",
+            "Atender necessidades atuais sem comprometer o futuro",
+            "Usar apenas energias renováveis"
+          ],
+          "correta": 2
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Identifique 10 formas de ser mais sustentável na sua casa, escola ou comunidade. Escolha 3 e crie um plano de ação para implementá-las durante este mês.",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "geo_2_4",
+      "titulo": "Dinâmica Populacional e Urbanização",
+      "conteudo": "GEOGRAFIA - 2º BIMESTRE - UNIDADE 4: DINÂMICA POPULACIONAL E URBANIZAÇÃO\n\n1. INDICADORES DEMOGRÁFICOS\n   - POPULAÇÃO: total de habitantes de uma região\n   - DENSIDADE DEMOGRÁFICA: população ÷ área (hab/km²)\n   - TAXA DE NATALIDADE: nascimentos por 1000 habitantes\n   - TAXA DE MORTALIDADE: óbitos por 1000 habitantes\n   - CRESCIMENTO NATURAL: natalidade - mortalidade\n   - EXPECTATIVA DE VIDA: idade média que se espera viver\n   - TAXA DE FECUNDIDADE: número médio de filhos por mulher\n\n2. TRANSIÇÃO DEMOGRÁFICA\n   - ESTÁGIO 1 (Pré-transição): alta natalidade e mortalidade; crescimento lento\n   - ESTÁGIO 2 (Transição inicial): queda de mortalidade; alta natalidade; crescimento rápido\n   - ESTÁGIO 3 (Transição avançada): queda de natalidade; mortalidade baixa; crescimento moderado\n   - ESTÁGIO 4 (Pós-transição): baixa natalidade e mortalidade; crescimento zero ou negativo\n   - ESTÁGIO 5 (Super-transição): decrescimento populacional\n\n3. POPULAÇÃO BRASILEIRA\n   - ~215 milhões de habitantes (2024)\n   - Crescimento demográfico: ~0,6% ao ano (diminuindo)\n   - Densidade: ~25 hab/km²\n   - Distribuição: concentrada no litoral\n   - Expectativa de vida: ~76 anos\n\n4. O QUE É URBANIZAÇÃO?\n   - Processo de crescimento de cidades; aumento da população urbana.\n   - Migrações campo → cidade por oportunidades de emprego, educação, saúde.\n   - Consequências positivas: mais oportunidades, mais serviços\n   - Consequências negativas: favelização, poluição, criminalidade, desemprego\n\n5. TAXA DE URBANIZAÇÃO\n   - Percentual da população que vive em cidades\n   - Brasil: ~88% urbanizado (muito urbanizado)\n   - Mundo: ~56% urbanizado\n   - Países desenvolvidos: ~80-90%\n   - Países subdesenvolvidos: variável (20-70%)\n\n6. METRÓPOLES BRASILEIRAS\n   - São Paulo: ~22 milhões de habitantes (Grande SP)\n   - Rio de Janeiro: ~13 milhões de habitantes\n   - Belo Horizonte: ~6 milhões de habitantes\n   - Brasília: ~3 milhões de habitantes\n   - Salvador: ~3 milhões de habitantes\n   - Fortaleza: ~4 milhões de habitantes\n   - Curitiba: ~4 milhões de habitantes\n   - Porto Alegre: ~4 milhões de habitantes\n\n7. PROBLEMAS URBANOS\n   - FAVELAS: assentamentos precários, infraestrutura deficiente\n   - TRÂNSITO: congestionamento, poluição sonora\n   - POLUIÇÃO: ar, água, solo\n   - FALTA DE MORADIA: pessoas sem casa\n   - DESEMPREGO: falta de oportunidades\n   - VIOLÊNCIA: crime, criminalidade\n   - SANEAMENTO: falta de água potável, esgoto\n   - EDUCAÇÃO: falta de escolas, escolas deficientes\n\n8. PLANEJAMENTO URBANO SUSTENTÁVEL\n   - Transportes públicos eficientes\n   - Áreas verdes e parques\n   - Habitação acessível\n   - Saneamento básico para todos\n   - Educação e saúde públicas\n   - Participação comunitária no planejamento\n\nEXERCÍCIO DE FIXAÇÃO:\n1) O que é urbanização? Cite causas e consequências.\n2) Qual é a taxa de urbanização do Brasil?\n3) Liste 5 problemas urbanos brasileiros.",
+      "perguntas": [
+        {
+          "pergunta": "O que é densidade demográfica?",
+          "opcoes": [
+            "Total de habitantes",
+            "Número de habitantes por km²",
+            "Taxa de nascimento",
+            "Taxa de mortalidade"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual é a principal causa de urbanização?",
+          "opcoes": [
+            "Decretos governamentais",
+            "Migrações do campo para a cidade em busca de oportunidades",
+            "Aumento de nascimentos",
+            "Diminuição da mortalidade"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual é a taxa de urbanização do Brasil?",
+          "opcoes": [
+            "Cerca de 50%",
+            "Cerca de 70%",
+            "Cerca de 88%",
+            "Cerca de 100%"
+          ],
+          "correta": 2
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Pesquise sobre sua cidade: (a) População e densidade demográfica; (b) Principais problemas urbanos; (c) Projetos de desenvolvimento sustentável em andamento. Faça um resumo de 1 página.",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "geo_2_5",
+      "titulo": "Globalização e Interdependência Mundial",
+      "conteudo": "GEOGRAFIA - 2º BIMESTRE - UNIDADE 5: GLOBALIZAÇÃO E INTERDEPENDÊNCIA MUNDIAL\n\n1. O QUE É GLOBALIZAÇÃO?\n   - Processo de integração econômica, cultural e social em escala mundial.\n   - Facilitado por tecnologia, comunicação e transporte.\n   - Intensificou-se após 1980s com internet e computadores.\n\n2. CAUSAS DA GLOBALIZAÇÃO\n   - TECNOLOGIA: internet, comunicação instantânea\n   - TRANSPORTES: aviões mais rápidos, navios maiores\n   - ECONOMIA: empresas multinacionais, comércio internacional\n   - POLÍTICA: fim da Guerra Fria, abertura de mercados\n   - CULTURA: mídia global, redes sociais\n\n3. DIMENSÕES DA GLOBALIZAÇÃO\n   - ECONÔMICA: comércio internacional, investimentos, multinacionais\n   - CULTURAL: disseminação de idiomas, modas, músicas, alimentos\n   - POLÍTICA: organismos internacionais (ONU, OTAN), tratados\n   - SOCIAL: migrações internacionais, turismo\n   - TECNOLÓGICA: softwares, smartphones, inteligência artificial\n\n4. OPORTUNIDADES DA GLOBALIZAÇÃO\n   - Acesso a produtos e serviços de todo o mundo\n   - Criação de empregos em empresas multinacionais\n   - Compartilhamento de conhecimento científico\n   - Intercâmbios culturais e educacionais\n   - Redução de conflitos através da interdependência\n   - Inovação tecnológica acelerada\n   - Turismo e viagens internacionais\n\n5. DESAFIOS DA GLOBALIZAÇÃO\n   - DESIGUALDADE: pobres ficam ainda mais pobres; ricos ficam mais ricos\n   - PERDA DE IDENTIDADE: culturas locais desaparecem\n   - DESEMPREGO: terceirização, automação, outsourcing\n   - EXPLORAÇÃO: trabalho infantil, salários baixos em países pobres\n   - POLUIÇÃO: transporte internacional, produção em larga escala\n   - DEPENDÊNCIA: países pobres dependem de ricos\n   - HOMOGENEIZAÇÃO CULTURAL: McDonald's, Netflix em tudo quanto é lugar\n   - INSTABILIDADE: crises financeiras se propagam globalmente\n\n6. BLOCOS ECONÔMICOS\n   - UNIÃO EUROPEIA: 27 países; mercado único; moeda comum (Euro)\n   - MERCOSUL: Brasil, Argentina, Paraguai, Uruguai; livre comércio\n   - NAFTA/USMCA: EUA, México, Canadá; livre comércio\n   - ASEAN: países do Sudeste Asiático\n   - BRICS: Brasil, Rússia, Índia, China, África do Sul; mercados emergentes\n\n7. MULTINACIONAIS E EMPRESAS GLOBAIS\n   - Exemplos: Apple, Google, Coca-Cola, Nike, McDonald's, Samsung\n   - Produzem em vários países; vendem em todo o mundo\n   - Concentram poder econômico\n   - Geram empregos mas também exploram\n\n8. INTERDEPENDÊNCIA GLOBAL\n   - Um evento em um país afeta outros (crises financeiras)\n   - Produtos que compramos vêm de várias partes do mundo\n   - Alimentos: tomate do México, maçã do Chile, cacao da Costa do Marfim\n   - Tecnologia: componentes da China, Coreia, Vietnã\n   - Roupas: produzidas em Bangladesh, China, Vietnã\n\n9. DESENVOLVIMENTO DESIGUAL\n   - Países ricos: EUA, Alemanha, Japão, Austrália\n   - Países em desenvolvimento: Brasil, México, Tailândia, África do Sul\n   - Países pobres: Haiti, Afeganistão, Somália, muitos africanos\n   - Globalização aumentou as diferenças\n\nEXERCÍCIO DE FIXAÇÃO:\n1) O que é globalização? Cite causas.\n2) Cite 3 oportunidades e 3 desafios da globalização.\n3) O que são blocos econômicos? Dê exemplos.",
+      "perguntas": [
+        {
+          "pergunta": "O que é globalização?",
+          "opcoes": [
+            "Integração econômica, cultural e social em escala mundial",
+            "Criação de um único país mundial",
+            "Apenas comércio internacional",
+            "Viagens de turismo"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "Qual é um desafio da globalização?",
+          "opcoes": [
+            "Aumento de empregos",
+            "Maior igualdade entre países",
+            "Aumento da desigualdade; perda de identidades locais",
+            "Redução de poluição"
+          ],
+          "correta": 2
+        },
+        {
+          "pergunta": "O que é um bloco econômico?",
+          "opcoes": [
+            "Acordo de comércio entre vários países",
+            "Um único país muito grande",
+            "Uma empresa multinacional",
+            "Uma guerra entre países"
+          ],
+          "correta": 0
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Escolha um produto que você usa (roupas, eletrônico, alimento) e pesquise: (a) Onde é feito? (b) Quais países estão envolvidos na sua produção? (c) Como isso exemplifica a globalização e interdependência mundial?",
+        "palavra_chave": "estou lendo"
+      }
+    }
+  ]
+}

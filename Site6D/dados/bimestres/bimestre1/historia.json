@@ -1,0 +1,47 @@
+{
+  "disciplina": "História",
+  "bimestre": 1,
+  "textos": [
+    {
+      "id": "his_1_1",
+      "titulo": "O que é História e as Primeiras Sociedades",
+      "conteudo": "HISTÓRIA - 1º BIMESTRE - UNIDADE 1: O QUE É HISTÓRIA E AS PRIMEIRAS SOCIEDADES\n\n1. O QUE É HISTÓRIA?\n   - Ciência que estuda as ações dos seres humanos no tempo.\n   - Interpretação dos fatos por meio de fontes.\n\n2. FONTES HISTÓRICAS\n   - MATERIAIS: objetos, ferramentas, construções, documentos escritos\n   - IMATERIAIS: tradições orais, mitos, lendas, músicas, danças\n\n3. DIVISÃO DA HISTÓRIA:\n   - PRÉ-HISTÓRIA: do surgimento do ser humano até a escrita (cerca de 3000 a.C.)\n   - IDADE ANTIGA: da escrita à queda do Império Romano (476 d.C.)\n   - IDADE MÉDIA: da queda de Roma à tomada de Constantinopla (1453)\n   - IDADE MODERNA: de 1453 à Revolução Francesa (1789)\n   - IDADE CONTEMPORÂNEA: de 1789 aos dias atuais\n\n4. PRÉ-HISTÓRIA - PALEOLÍTICO (PEDRA LASCADA):\n   - Nômades (não tinham moradia fixa)\n   - Caça, pesca e coleta\n   - Instrumentos de pedra lascada\n   - Descoberta do fogo\n   - Pinturas rupestres\n\n5. PRÉ-HISTÓRIA - NEOLÍTICO (PEDRA POLIDA):\n   - Revolução Agrícola (agricultura e pecuária)\n   - Sedentarismo\n   - Primeiras aldeias\n   - Cerâmica e tecelagem\n\n6. IDADE DOS METAIS:\n   - Trabalho com cobre, bronze, ferro\n   - Surgimento das primeiras cidades e comércio\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Dê um exemplo de fonte histórica material e imaterial.\n2) Qual a principal diferença entre Paleolítico e Neolítico?\n3) Por que o Neolítico é considerado uma revolução?",
+      "perguntas": [
+        {
+          "pergunta": "Qual é o objeto de estudo da História, segundo o texto?",
+          "opcoes": [
+            "As ações dos seres humanos no tempo",
+            "Os fenômenos físicos da natureza",
+            "Os números e as operações matemáticas",
+            "As estruturas do planeta Terra"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "A divisão da História que vai do surgimento do ser humano até a invenção da escrita é a:",
+          "opcoes": [
+            "Idade Média",
+            "Pré-História",
+            "Idade Moderna",
+            "Idade Contemporânea"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual é a principal mudança que caracteriza o Neolítico (Pedra Polida)?",
+          "opcoes": [
+            "O nomadismo e a caça",
+            "A Revolução Agrícola e o sedentarismo",
+            "A descoberta do fogo",
+            "As pinturas rupestres"
+          ],
+          "correta": 1
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Encontre em casa 2 objetos (fontes materiais) e 1 tradição oral, como uma cantiga, lenda ou receita de família (fonte imaterial). Classifique cada um e explique que história eles contam sobre o lugar onde você vive.",
+        "palavra_chave": "estou lendo"
+      }
+    }
+  ]
+}

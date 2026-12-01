@@ -1,0 +1,211 @@
+{
+  "disciplina": "Língua Portuguesa",
+  "bimestre": 3,
+  "textos": [
+    {
+      "id": "por_3_1",
+      "titulo": "Texto Dissertativo - Estrutura e Características",
+      "conteudo": "PORTUGUÊS - 3º BIMESTRE - UNIDADE 1: TEXTO DISSERTATIVO - ESTRUTURA E CARACTERÍSTICAS\n\n1. O QUE É TEXTO DISSERTATIVO?\n   - Texto que apresenta um tema, desenvolve argumentos e defende uma posição sobre ele.\n   - Objetivo: convencer o leitor através de argumentação lógica e evidências.\n   - Características: linguagem formal, objetiva, argumentativa.\n   - Muito comum em: redações escolares, artigos de opinião, teses universitárias, editoriais.\n\n2. TIPOS DE DISSERTAÇÃO\n   - DISSERTAÇÃO EXPOSITIVA: apenas apresenta informações sobre o tema (informativa)\n   - DISSERTAÇÃO ARGUMENTATIVA: defende um ponto de vista (persuasiva)\n   - A maioria das redações escolares é argumentativa\n\n3. ESTRUTURA DA DISSERTAÇÃO\n   - INTRODUÇÃO (Parágrafo 1):\n     * Apresentação do tema\n     * Tese (posição que será defendida)\n     * Pode incluir perguntas, definições ou contexto\n     * ~3-5 linhas\n   \n   - DESENVOLVIMENTO (Parágrafos 2, 3, 4...):\n     * Argumento 1 com comprovação/exemplo\n     * Argumento 2 com comprovação/exemplo\n     * Argumento 3 com comprovação/exemplo\n     * Cada parágrafo tem: tópico frasal + desenvolvimento + conclusão\n     * ~5-7 linhas por parágrafo\n   \n   - CONCLUSÃO (Último Parágrafo):\n     * Retomada da tese\n     * Síntese dos argumentos principais\n     * Reflexão final ou sugestão de ação\n     * ~3-5 linhas\n\n4. TESE E ARGUMENTOS\n   - TESE: a posição que o autor defende (ex: 'A tecnologia melhora a educação')\n   - ARGUMENTOS: razões que comprovam a tese\n   - Cada argumento deve ter EXEMPLO ou COMPROVAÇÃO\n   - Argumentos devem ser lógicos e válidos\n\n5. RECURSOS DE COESÃO TEXTUAL\n   - Palavras que conectam ideias entre frases e parágrafos\n   - Conectivos importantes:\n     * ADIÇÃO: além disso, também, ainda, inclusive\n     * CAUSA: porque, pois, dado que, uma vez que\n     * CONSEQUÊNCIA: portanto, por isso, logo, assim\n     * CONTRASTE: porém, contudo, todavia, no entanto\n     * EXEMPLIFICAÇÃO: por exemplo, como, isto é\n     * CONCLUSÃO: em conclusão, para finalizar, enfim\n\n6. LINGUAGEM FORMAL vs. INFORMAL\n   - FORMAL (para dissertação):\n     * 'A tecnologia é essencial para o desenvolvimento'\n     * Evita gírias, contrações (vc, vc), primeira pessoa do singular\n     * Usa: apresento, concluo, demonstra-se\n   - INFORMAL (não usar):\n     * 'A tecnologia é top demais'\n     * Gírias, contrações, muita primeira pessoa\n\n7. ERROS COMUNS NA DISSERTAÇÃO\n   - Falta de tese clara\n   - Argumentos fracos ou sem comprovação\n   - Desvio do tema\n   - Mistura de linguagem formal e informal\n   - Parágrafos muito longos ou muito curtos\n   - Falta de conectivos (texto solto)\n   - Repetição de ideias\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Qual é a diferença entre tese e argumento?\n2) Escreva uma tese sobre um tema de sua escolha.\n3) Identifique a introdução, desenvolvimento e conclusão em um texto dissertativo.",
+      "perguntas": [
+        {
+          "pergunta": "Qual é a estrutura de um texto dissertativo?",
+          "opcoes": [
+            "Apenas tema e conclusão",
+            "Introdução, desenvolvimento e conclusão",
+            "Apenas argumentos",
+            "Não tem estrutura fixa"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "O que é tese em um texto dissertativo?",
+          "opcoes": [
+            "A posição que o autor defende sobre o tema",
+            "Um argumento específico",
+            "Um exemplo dado",
+            "A conclusão do texto"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "Qual conectivo indica CONSEQUÊNCIA?",
+          "opcoes": [
+            "Porém",
+            "Além disso",
+            "Portanto",
+            "Por exemplo"
+          ],
+          "correta": 2
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Escreva uma redação dissertativa (15-20 linhas) sobre um tema de seu interesse. Certifique-se de ter: (a) tese clara na introdução; (b) pelo menos 2 argumentos com exemplos; (c) conclusão que retoma a tese.",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "por_3_2",
+      "titulo": "Argumentação e Recursos Persuasivos",
+      "conteudo": "PORTUGUÊS - 3º BIMESTRE - UNIDADE 2: ARGUMENTAÇÃO E RECURSOS PERSUASIVOS\n\n1. O QUE É ARGUMENTAÇÃO?\n   - É o processo de apresentar razões (argumentos) para convencer alguém de algo.\n   - Argumentar = dar provas, justificar, defender uma posição.\n   - Diferente de opinião (que é pessoal) e fato (que é comprovado).\n   - OPINIÃO: 'Acho que chocolate é delicioso' (pessoal, não é argumento)\n   - FATO: 'O chocolate contém componentes que aumentam serotonina' (comprovado)\n   - ARGUMENTO: 'O chocolate deveria ser consumido diariamente porque aumenta serotonina e melhora o humor' (opinião + fato)\n\n2. TIPOS DE ARGUMENTOS\n   - ARGUMENTO DE AUTORIDADE: cita especialista ou pessoa respeitada\n     Exemplo: 'Segundo o médico Silva, exercício diário melhora a saúde'\n   \n   - ARGUMENTO ESTATÍSTICO: usa números, percentuais, dados\n     Exemplo: '80% dos alunos que estudam regularmente tiram notas boas'\n   \n   - ARGUMENTO DE CAUSA E EFEITO: mostra relação de causa-consequência\n     Exemplo: 'Como o desmatamento reduz as chuvas, a seca aumenta'\n   \n   - ARGUMENTO DE COMPARAÇÃO: compara duas coisas similares\n     Exemplo: 'Assim como uma planta precisa de água, o ser humano precisa de educação'\n   \n   - ARGUMENTO DEDUTIVO: parte de ideia geral para situação particular\n     Exemplo: 'Todos os mamíferos amamentam. O gato é mamífero. Logo, o gato amamenta'\n   \n   - ARGUMENTO INDUTIVO: parte de fatos particulares para conclusão geral\n     Exemplo: 'João é inteligente. Maria é inteligente. José é inteligente. Logo, todas as pessoas podem ser inteligentes'\n   \n   - ARGUMENTO HISTÓRICO: baseia-se em eventos passados\n     Exemplo: 'A ditadura no Brasil causou sofrimento. Por isso, não devemos voltar a ela'\n   \n   - ARGUMENTO DE SENSO COMUM: apresenta verdades aceitas por todos\n     Exemplo: 'Sabe-se que a honestidade é importante para viver bem em sociedade'\n   \n   - ARGUMENTO CONSENCIONAL: apela à moral, ética, valores\n     Exemplo: 'Todos temos o dever de respeitar o próximo'\n   \n   - ARGUMENTO DE EXEMPLIFICAÇÃO: usa exemplos concretos\n     Exemplo: 'Alguns alimentos são saudáveis: alface, cenoura, maçã'\n\n3. RECURSOS PERSUASIVOS EM TEXTOS\n   - APELO EMOTIVO: mexe com sentimentos do leitor\n     Exemplo: 'Imagine uma criança sem poder ir à escola...'\n   \n   - APELO À AÇÃO: convida o leitor a fazer algo\n     Exemplo: 'Você pode ajudar! Doe agora para nossa causa'\n   \n   - PERGUNTA RETÓRICA: pergunta que não espera resposta, faz pensar\n     Exemplo: 'Você quer um Brasil melhor, não é verdade?'\n   \n   - REPETIÇÃO: repete palavras ou ideias para enfatizar\n     Exemplo: 'Educação, educação, educação. Isso é o que o país precisa'\n   \n   - PARALLELISMO: estrutura similar em frases consecutivas\n     Exemplo: 'A educação transforma vidas. A educação muda comunidades. A educação constrói futuros'\n   \n   - ANALOGIA: compara situações para clarificar\n     Exemplo: 'A mente é como um computador; sem programas certos, não funciona bem'\n   \n   - DADOS E ESTATÍSTICAS: números reais fortalecem o argumento\n   - CITAÇÕES: palavra de especialista ou pessoa conhecida\n   - IRONIA: uso de linguagem para criticar indiretamente\n   - HUMOR: torna o texto mais acessível e memorável\n\n4. CONTRA-ARGUMENTAÇÃO\n   - Reconhecer argumentos contrários e refutá-los\n   - Aumenta a credibilidade do texto\n   - Exemplo: 'Alguns dizem que tecnologia afasta pessoas, mas, na verdade, conecta pessoas do mundo inteiro'\n\n5. FALÁCIAS LÓGICAS (argumentos inválidos a evitar)\n   - GENERALIZAÇÃO: afirmar que todos são assim por causa de alguns\n     Incorreto: 'Um médico foi desonesto. Logo, todos os médicos são desonestos'\n   \n   - APELO À AUTORIDADE INVÁLIDA: citar especialista em assunto que não é sua expertise\n     Incorreto: 'Segundo o ator João, o Brasil não precisa de educação' (ator não é especialista em educação)\n   \n   - APELO À MAIORIA: algo é verdade porque a maioria acredita\n     Incorreto: 'Todos acreditam nisso, então deve ser verdade'\n   \n   - APELO AO MEDO: persuade através do medo\n     Incorreto: 'Se não fizer isso, vai morrer' (exagero)\n   \n   - ATAQUE PESSOAL: critica a pessoa, não o argumento\n     Incorreto: 'Você é burro, então seu argumento está errado'\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Diferencie argumento de autoridade de argumento estatístico.\n2) Dê um exemplo de argumento dedutivo e um de indutivo.\n3) Identifique recursos persuasivos em um texto dado.",
+      "perguntas": [
+        {
+          "pergunta": "O que diferencia um argumento de uma opinião simples?",
+          "opcoes": [
+            "Argumento é mais importante",
+            "Argumento tem provas e justificativas; opinião é apenas pessoal",
+            "Não há diferença",
+            "Argumento é sempre errado"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual é um exemplo de argumentação por autoridade?",
+          "opcoes": [
+            "'80% das pessoas discordam'",
+            "'Segundo o cientista Einstein, E=mc²'",
+            "'Todo mundo sabe disso'",
+            "'Todas as pessoas deveriam pensar assim'"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "O que é uma falácia lógica?",
+          "opcoes": [
+            "Um argumento forte",
+            "Um argumento inválido ou incorreto",
+            "Uma opinião verdadeira",
+            "Uma frase bem escrita"
+          ],
+          "correta": 1
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Escolha um tema controverso (celular na escola, horário de aula, uniforme, etc). Escreva 2 argumentos a favor e 2 contra, usando diferentes tipos de argumentos (autoridade, estatístico, causa-efeito, etc).",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "por_3_3",
+      "titulo": "Figuras de Linguagem - Parte 1",
+      "conteudo": "PORTUGUÊS - 3º BIMESTRE - UNIDADE 3: FIGURAS DE LINGUAGEM - PARTE 1\n\n1. O QUE SÃO FIGURAS DE LINGUAGEM?\n   - Recursos estilísticos que usam palavras de forma criativa, diferente do sentido literal.\n   - Criam efeitos de sentido: beleza, ênfase, humor, crítica, emoção.\n   - Muito usadas em poesia, prosa literária, publicidade, discursos.\n   - Transformam uma frase comum em algo especial.\n\n2. PRINCIPAIS FIGURAS DE LINGUAGEM\n\n   COMPARAÇÃO (ou SÍMILE):\n   - Compara dois seres/coisas através de palavras: \"como\", \"parece\", \"tal qual\"\n   - Mantém as duas coisas distintas\n   - Exemplos:\n     * 'Seus olhos eram como dois diamantes' (olhos ≠ diamantes, mas parecem)\n     * 'A vida é como uma viagem de trem'\n     * 'Ela corria como uma gazela'\n   - Estrutura: A + como/parece/tal qual + B\n\n   METÁFORA:\n   - Compara dois seres/coisas sem usar \"como\"; identifica uma coisa com a outra\n   - Mais forte e concisa que a comparação\n   - Exemplos:\n     * 'Seus olhos eram diamantes' (identifica olhos com diamantes)\n     * 'A vida é uma viagem' (identifica vida com viagem)\n     * 'Você é um anjo' (você = anjo)\n   - Estrutura: A é/era + B\n\n   METONÍMIA:\n   - Troca de uma palavra por outra baseada em relação lógica (contiguidade)\n   - Tipos:\n     * PARTE PELO TODO: 'Preciso de três mãos para terminar este trabalho' (mãos = pessoas)\n     * TODO PELA PARTE: 'Os humanos conquistam o planeta' (humanos = pessoas específicas)\n     * CAUSA PELO EFEITO: 'Leia Machado de Assis' (Machado = obra de Machado)\n     * EFEITO PELA CAUSA: 'A fumaça nos despertou' (fumaça = incêndio que causa fumaça)\n     * CONTINENTE PELO CONTEÚDO: 'Bebi uma xícara' (xícara = líquido que estava na xícara)\n     * CRIADOR PELA CRIAÇÃO: 'Vamos ouvir Mozart' (Mozart = música de Mozart)\n\n   SINESTESIA:\n   - Mistura sensações de diferentes sentidos na mesma frase\n   - Combina: visual, auditivo, olfato, paladar, tato\n   - Exemplos:\n     * 'Essa música é vermelha e quente' (auditivo + visual + sensação térmica)\n     * 'Seu perfume tem um toque gelado' (olfato + sensação térmica)\n     * 'A voz rouca do cantor era agridoce' (auditivo + paladar)\n     * 'Cores barulhentas' (visual + auditivo)\n\n   HIPÉRBOLE:\n   - Exagero proposital para ênfase, humor ou crítica\n   - Exemplos:\n     * 'Já falei um milhão de vezes!' (exagero)\n     * 'Estou morrendo de fome' (exagero)\n     * 'Você é lento como uma tartaruga' (exagero)\n     * 'Pego a morte de raiva' (exagero que significa muita raiva)\n\n   IRONIA:\n   - Diz o contrário do que se pensa; crítica através de sarcasmo\n   - Intenciona afirmando o oposto\n   - Exemplos:\n     * 'Que inteligente! Ele foi para a festa de castigo' (sarcasmo)\n     * 'Que belo dia chuvoso e frio!' (quando o tempo é realmente ruim)\n     * 'Que educado! Ele cuspe no chão' (crítica do comportamento)\n\n   PARADOXO:\n   - Afirmação que parece contraditória mas pode ser verdadeira\n   - Desafia a lógica comum\n   - Exemplos:\n     * 'Menos é mais' (menos coisas = mais qualidade)\n     * 'Às vezes é preciso calar para ser ouvido'\n     * 'Quanto menos temos, mais queremos'\n     * 'Morrer de rir' (morre mas está vivo)\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Dê um exemplo de comparação e um de metáfora sobre o tema \"escola\".\n2) Identifique o tipo de metonímia em: 'A sala aplaudiu o apresentador'.\n3) Escreva uma frase com sinestesia.",
+      "perguntas": [
+        {
+          "pergunta": "Qual é a diferença entre comparação e metáfora?",
+          "opcoes": [
+            "Não há diferença",
+            "Comparação usa 'como'; metáfora não",
+            "Metáfora é mais fraca que comparação",
+            "Comparação é para poesia; metáfora é para prosa"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Em 'Bebi uma xícara de suco', qual figura de linguagem foi usada?",
+          "opcoes": [
+            "Metáfora",
+            "Metonímia (continente pelo conteúdo)",
+            "Hipérbole",
+            "Ironia"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "O que é sinestesia?",
+          "opcoes": [
+            "Exagero na linguagem",
+            "Mistura de sensações de diferentes sentidos",
+            "Comparação sem usar 'como'",
+            "Crítica através de sarcasmo"
+          ],
+          "correta": 1
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Identifique figuras de linguagem em um poema ou trecho de livro que você goste. Encontre pelo menos 3 figuras diferentes e explique qual é a figura e qual efeito ela cria no texto.",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "por_3_4",
+      "titulo": "Figuras de Linguagem - Parte 2",
+      "conteudo": "PORTUGUÊS - 3º BIMESTRE - UNIDADE 4: FIGURAS DE LINGUAGEM - PARTE 2\n\n1. CONTINUANDO COM FIGURAS DE LINGUAGEM\n\n   ANTÍTESE:\n   - Coloca palavras/ideias opostas próximas para criar contraste\n   - Também chamada de contraste ou contradição proposital\n   - Exemplos:\n     * 'Na minha juventude era rico e feliz; na velhice sou pobre e triste'\n     * 'Sou amado e odiado ao mesmo tempo'\n     * 'Vida e morte caminham juntas'\n     * 'Sucesso vem com fracasso'\n\n   OXÍMORO:\n   - Tipo especial de antítese; mistura termos contraditórios na mesma expressão\n   - Mais concentrado que antítese\n   - Exemplos:\n     * 'Silêncio ensordecedor' (silêncio + barulho)\n     * 'Escuridão luminosa' (escuro + claro)\n     * 'Doce amargura' (doce + amargo)\n     * 'Correr devagar' (correr = rápido; devagar = lento)\n     * 'Obscura claridade'\n\n   PERSONIFICAÇÃO (ou ANIMISMO):\n   - Atribui características humanas a seres inanimados ou animais\n   - Dá vida/emoção a coisas sem vida\n   - Exemplos:\n     * 'O vento sussurrava nas árvores' (vento não sussurra como pessoa)\n     * 'A noite chegou silenciosa' (noite não chega)\n     * 'O computador pediu ajuda' (computador não pede)\n     * 'A rua dormia durante a madrugada' (rua não dorme)\n     * 'As flores dançavam com a brisa'\n\n   ALITERAÇÃO:\n   - Repetição de sons consonantais iguais no início de palavras próximas\n   - Cria ritmo e musicalidade\n   - Muito usada em poesia e publicidade\n   - Exemplos:\n     * 'Silva sobrevive selvagem no sertão' (repetição do som 's')\n     * 'Sete sacerdotes carregavam cestas' (repetição do 's')\n     * 'Parado parecia preso em profundo pensamento' (repetição de 'p')\n     * 'Que Quintino quite as quinquilharias' (repetição de 'qu')\n\n   ASSONÂNCIA:\n   - Repetição de sons vocálicos (vogais) em palavras próximas\n   - Também cria ritmo e musicalidade\n   - Exemplos:\n     * 'Que belo, sereno, perfeito momento' (repetição do 'e')\n     * 'Galo cantou coração apaixonado' (repetição do 'a')\n     * 'Minha fé, meu pé...' (repetição do 'e')\n\n   ONOMATOPEIA:\n   - Palavra que imita o som que representa\n   - Sons naturais ou de ações\n   - Exemplos:\n     * 'Miau' (som do gato)\n     * 'Tique-taque' (som do relógio)\n     * 'Splash' ou 'tapa' (som de queda na água)\n     * 'Zzzzzz' (som de inseto)\n     * 'Vroom' (som de motor)\n\n   ANTONOMÁSIA:\n   - Substitui um nome próprio por uma característica do ser\n   - Também pode substituir característica por nome próprio\n   - Exemplos:\n     * 'O Rei Pelé' (Pelé = Rei do futebol)\n     * 'Aquele que não deve ser nomeado' (referência a Voldemort de Harry Potter)\n     * 'O vencedor das Malvinas' (referência ao General Galtieri)\n\n   CATACRESE:\n   - Tipo de metáfora muito desgastada; tornou-se expressão comum\n   - Ninguém mais pensa no sentido literal\n   - Exemplos:\n     * 'Cabeça da cama' (cama não tem cabeça de verdade)\n     * 'Perna da mesa' (mesa não tem perna)\n     * 'Braço da poltrona' (poltrona não tem braço)\n     * 'Focinheira do bebê' (protetor do bebê; não é focinho)\n     * 'Cabeça de seta' (ponta de seta)\n\n   EUFEMISMO:\n   - Substitui uma palavra desagradável por uma mais suave ou agradável\n   - Evita chamar atenção a algo negativo ou constrangedor\n   - Exemplos:\n     * 'Ele faleceu' (em vez de 'morreu')\n     * 'Pessoas com mobilidade reduzida' (em vez de 'aleijadas')\n     * 'Precisamos conversar' (em vez de 'vamos terminar')\n     * 'Ficou careca' (em vez de 'perdeu os cabelos')\n     * 'Fase de realocação' (em vez de 'demissão')\n\n   LITOTES:\n   - Negação de contrário para afirmar algo de forma suave ou irônica\n   - Afirma através da negação\n   - Exemplos:\n     * 'Ele não é feio' (significa que é bonito, mas suavizado)\n     * 'Não é má pessoa' (significa que é boa)\n     * 'Não é ruim' (significa que é bom)\n     * 'Isso não é nada fácil' (significa que é muito difícil, de forma suavizada)\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Diferencie antítese de oxímoro.\n2) Dê um exemplo de personificação e um de aliteração.\n3) Identifique a figura de linguagem: 'A morte eterna do inesperado'.",
+      "perguntas": [
+        {
+          "pergunta": "O que é antítese?",
+          "opcoes": [
+            "Repetição de sons",
+            "Coloca ideias opostas próximas para criar contraste",
+            "Atribui características humanas a coisas",
+            "Exagero na linguagem"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual é um exemplo de personificação?",
+          "opcoes": [
+            "'Braço da poltrona'",
+            "'A noite chegou silenciosa'",
+            "'Silêncio ensurdecedor'",
+            "'Miau' (som do gato)"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "O que é eufemismo?",
+          "opcoes": [
+            "Substitui palavra desagradável por suave",
+            "Repetição de sons",
+            "Exagero",
+            "Ironia"
+          ],
+          "correta": 0
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Crie um pequeno poema (8-10 linhas) usando pelo menos 5 figuras de linguagem diferentes da Parte 2 (antítese, personificação, aliteração, assonância, onomatopeia, eufemismo, etc). Identifique cada figura usada.",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "por_3_5",
+      "titulo": "Produção de Artigos de Opinião",
+      "conteudo": "PORTUGUÊS - 3º BIMESTRE - UNIDADE 5: PRODUÇÃO DE ARTIGOS DE OPINIÃO\n\n1. O QUE É ARTIGO DE OPINIÃO?\n   - Texto argumentativo que expressa a opinião do autor sobre um assunto atual e relevante.\n   - Publicado em jornais, revistas, blogs, redes sociais.\n   - Objetivo: persuadir o leitor através de argumentos estruturados.\n   - Diferente de: comentário simples (opinião sem estrutura), notícia (apenas fatos), carta ao editor (mais pessoal).\n   - Tom: formal, mas com voz do autor claramente marcada.\n\n2. CARACTERÍSTICAS DO ARTIGO DE OPINIÃO\n   - TEMA ATUAL: assunto que interessa ao público naquele momento\n   - POSIÇÃO CLARA: o autor deixa evidente sua posição desde o início\n   - ESTRUTURA ARGUMENTATIVA: introdução, argumentos com provas, conclusão\n   - LINGUAGEM FORMAL MAS ACESSÍVEL: sem ser extremamente técnico\n   - APELO AO LEITOR: tenta convencer ou mexer com o público\n   - AUTORIA IDENTIFICADA: sabemos quem escreveu\n   - TAMANHO: geralmente 800-1500 palavras\n\n3. ESTRUTURA DO ARTIGO DE OPINIÃO\n   - INTRODUÇÃO (1-2 parágrafos):\n     * Apresenta o tema de forma instigante\n     * Contextualiza por que esse tema é importante AGORA\n     * Apresenta a posição/tese do autor\n     * Pode fazer pergunta retórica ou afirmação forte\n   \n   - DESENVOLVIMENTO (3-5 parágrafos):\n     * Argumento 1: com exemplos e provas\n     * Argumento 2: com exemplos e provas\n     * Argumento 3: com exemplos e provas\n     * Pode reconhecer contra-argumentos e refutá-los\n     * Usa dados, citações, comparações\n   \n   - CONCLUSÃO (1-2 parágrafos):\n     * Retoma a posição inicial\n     * Sintetiza os argumentos principais\n     * Faz um apelo à ação ou à reflexão\n     * Deixa a mensagem final marcante\n\n4. TEMAS APROPRIADOS PARA ARTIGO DE OPINIÃO\n   - Assuntos de impacto social: educação, saúde, segurança, meio ambiente\n   - Temas de atualidade: política, economia, tecnologia, cultura\n   - Questões de direitos: igualdade, justiça, liberdade\n   - Problemas locais ou nacionais: trânsito, poluição, criminalidade\n   - Debates culturais: redes sociais, internet, televisão\n\n5. RECURSOS DE PERSUASÃO EM ARTIGO DE OPINIÃO\n   - DADOS E ESTATÍSTICAS: números que comprovam\n   - EXEMPLOS CONCRETOS: histórias, cases, fatos reais\n   - CITAÇÕES DE ESPECIALISTAS: palavras de autoridade\n   - PERGUNTAS RETÓRICAS: faz pensar o leitor\n   - APELO EMOTIVO: mexe com sentimentos do público\n   - COMPARAÇÕES: compara situações para clarificar\n   - IRONIA: critica indiretamente\n   - CONTRA-ARGUMENTAÇÃO: reconhece posição contrária e refuta\n\n6. DIFERENÇAS ENTRE ARTIGO E EDITORIAL\n   - ARTIGO DE OPINIÃO: opinião de um colaborador/especialista convidado; assinado; mais pessoal\n   - EDITORIAL: opinião do jornal/revista como instituição; não tem assinatura; mais formal; tem maior autoridade\n\n7. PASSOS PARA ESCREVER UM ARTIGO DE OPINIÃO\n   1) ESCOLHA UM TEMA atual e que você tenha conhecimento\n   2) DEFINA SUA POSIÇÃO: concorda ou discorda? Por quê?\n   3) PESQUISE: dados, exemplos, citações que sustentam sua posição\n   4) ORGANIZE ARGUMENTOS: do mais fraco para o mais forte (ou vice-versa)\n   5) ESCREVA RASCUNHO: deixe flui sem preocupação com perfeição\n   6) REVISE: clareza, lógica, ortografia, pontuação\n   7) PEÇA FEEDBACK: mostre para alguém ler\n   8) FINALIZE: faça ajustes finais\n\n8. ERROS A EVITAR\n   - Generalizar sem provas ('todos pensam assim')\n   - Usar linguagem muito coloquial ou gírias\n   - Perder-se no tema; desviar da posição principal\n   - Argumentos fracos ou sem comprovação\n   - Desrespeitar quem pensa diferente; atacar pessoa, não ideia\n   - Texto muito longo; canse o leitor\n   - Falta de conclusão clara\n   - Não considerar contra-argumentos\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Qual é a diferença entre artigo de opinião e notícia?\n2) Escreva um pequeno artigo (10-15 linhas) sobre um tema de seu interesse.\n3) Identifique os recursos de persuasão usados em um artigo lido.",
+      "perguntas": [
+        {
+          "pergunta": "Qual é a principal característica de um artigo de opinião?",
+          "opcoes": [
+            "Apenas relata fatos",
+            "Expressa opinião fundamentada com argumentos sobre tema atual",
+            "É sempre escrito pelo jornal",
+            "Não tem estrutura definida"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual é a diferença entre artigo de opinião e editorial?",
+          "opcoes": [
+            "Não há diferença",
+            "Artigo é assinado e pessoal; editorial é do jornal e não tem assinatura",
+            "Editorial é mais importante",
+            "Artigo é para jornais; editorial é para revistas"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual é o primeiro passo para escrever um artigo de opinião?",
+          "opcoes": [
+            "Escrever o rascunho",
+            "Revisar o texto",
+            "Escolher um tema atual",
+            "Pesquisar dados"
+          ],
+          "correta": 2
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Escreva um artigo de opinião completo (20-25 linhas) sobre um tema de atualidade que você escolha. Inclua: (a) posição clara; (b) pelo menos 3 argumentos com exemplos; (c) conclusão marcante. Revise antes de entregar.",
+        "palavra_chave": "estou lendo"
+      }
+    }
+  ]
+}

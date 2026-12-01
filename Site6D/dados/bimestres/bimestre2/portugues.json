@@ -1,0 +1,211 @@
+{
+  "disciplina": "Língua Portuguesa",
+  "bimestre": 2,
+  "textos": [
+    {
+      "id": "por_2_1",
+      "titulo": "Gêneros Textuais - Narração",
+      "conteudo": "Bom dia, pessoal! No 1º bimestre, aprendemos os tipos textuais: narração, descrição, dissertação e injunção. Agora, vamos nos aprofundar nos GÊNEROS TEXTUAIS, que são as formas concretas que os textos assumem na prática social. Cada gênero tem uma estrutura, um estilo, um propósito e um público-alvo específicos.\n\nVamos começar com os GÊNEROS NARRATIVOS. A narração conta uma história, uma sequência de fatos que acontecem com personagens em um determinado tempo e espaço. Os principais gêneros narrativos são:\n\n1. CONTO: é uma narrativa curta, com poucos personagens e um enredo simples, geralmente com um conflito que se resolve rapidamente. O conto tem uma estrutura bem definida: apresentação, conflito, desenvolvimento, clímax e desfecho.\n\n2. CRÔNICA: é uma narrativa curta que retrata o cotidiano, geralmente com um tom leve, humorístico ou reflexivo. A crônica é um 'retrato' de um momento, de uma situação, de uma personagem do dia a dia.\n\n3. FÁBULA: é uma narrativa curta, geralmente com personagens animais, que tem uma MORAL (um ensinamento) no final. A fábula é uma forma antiga de transmitir valores e lições de vida.\n\n4. LENDA: é uma narrativa tradicional, transmitida oralmente, que mistura fatos reais com elementos fantásticos ou sobrenaturais. A lenda explica a origem de lugares, de seres, de fenômenos naturais.\n\n5. MITO: é uma narrativa sagrada que explica a origem do mundo, dos deuses, dos seres humanos, dos fenômenos naturais.",
+      "perguntas": [
+        {
+          "pergunta": "O que são gêneros textuais?",
+          "opcoes": [
+            "As formas concretas que os textos assumem na prática social",
+            "Os tipos de narração apenas",
+            "Somente as histórias inventadas",
+            "Textos que não têm estrutura definida"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "Qual é a característica principal de uma fábula?",
+          "opcoes": [
+            "Tem uma moral ou ensinamento no final",
+            "Sempre tem personagens reais",
+            "É sempre muito longa",
+            "Não tem uma estrutura definida"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "Qual a diferença entre uma lenda e um mito?",
+          "opcoes": [
+            "A lenda mistura fatos reais com fantasia; o mito é uma narrativa sagrada de origem",
+            "São exatamente iguais",
+            "A lenda é só para crianças",
+            "O mito é uma história curta"
+          ],
+          "correta": 0
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Escolha um gênero narrativo (conto, crônica, fábula, lenda ou mito) e escreva um pequeno texto (8 a 10 linhas) nesse gênero. Lembre-se de manter as características do gênero escolhido.",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "por_2_2",
+      "titulo": "Gêneros Descritivos e Dissertativos",
+      "conteudo": "Olá, pessoal! Agora vamos estudar os GÊNEROS DESCRITIVOS e os GÊNEROS DISSERTATIVOS. Esses gêneros são muito importantes para a comunicação e para a expressão de ideias e opiniões.\n\nGÊNEROS DESCRITIVOS: a descrição apresenta as características de um ser, um objeto, um lugar ou um ambiente. Os principais gêneros descritivos são:\n\n1. RETRATO: é a descrição física e/ou psicológica de uma pessoa. O retrato pode ser objetivo (descrever apenas as características físicas) ou subjetivo (descrever também a personalidade).\n\n2. PAISAGEM: é a descrição de um lugar, de um ambiente. A paisagem pode ser natural (floresta, montanha, rio) ou urbana (cidade, rua, praça).\n\n3. ANÚNCIO IMOBILIÁRIO: é a descrição de um imóvel (casa, apartamento, terreno) para venda ou aluguel. O anúncio destaca as características do imóvel (tamanho, localização, cômodos, acabamento).\n\nGÊNEROS DISSERTATIVOS: a dissertação apresenta ideias, argumentos e um ponto de vista sobre um tema. Os principais gêneros dissertativos são:\n\n1. ARTIGO DE OPINIÃO: é um texto que defende um ponto de vista sobre um tema polêmico ou atual. O autor apresenta sua tese e argumentos para convencer o leitor.\n\n2. CARTA DO LEITOR: é um texto enviado por um leitor a um jornal ou revista, expressando sua opinião sobre um assunto abordado na publicação.\n\n3. RESENHA: é um texto que descreve, analisa e avalia uma obra (livro, filme, peça, exposição).",
+      "perguntas": [
+        {
+          "pergunta": "Qual é a função principal de um retrato?",
+          "opcoes": [
+            "Descrever as características físicas e psicológicas de uma pessoa",
+            "Contar uma história sobre alguém",
+            "Defender uma opinião",
+            "Dar instruções"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "O que é uma resenha?",
+          "opcoes": [
+            "Um texto que descreve, analisa e avalia uma obra",
+            "Uma carta ao autor",
+            "Uma narrativa longa",
+            "Uma lista de compras"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "Qual a diferença entre um artigo de opinião e um anúncio imobiliário?",
+          "opcoes": [
+            "O artigo defende uma opinião; o anúncio descreve um imóvel",
+            "São exatamente iguais",
+            "O anúncio é mais longo",
+            "O artigo descreve imóveis"
+          ],
+          "correta": 0
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Escreva um retrato de uma pessoa que você admira (8 a 10 linhas). Inclua características físicas e psicológicas. Use adjetivos descritivos para tornar a descrição mais vívida e interessante.",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "por_2_3",
+      "titulo": "Concordância Verbal e Nominal",
+      "conteudo": "Bom dia, pessoal! Agora vamos revisar e aprofundar um dos temas mais importantes da gramática: a CONCORDÂNCIA. A concordância é a relação de harmonia entre as palavras de uma frase. Ela garante que a frase seja gramaticalmente correta e clara. Existem dois tipos de concordância: a VERBAL e a NOMINAL.\n\nCONCORDÂNCIA VERBAL: é a relação entre o VERBO e o SUJEITO da frase. O verbo deve concordar com o sujeito em NÚMERO (singular ou plural) e em PESSOA (1ª, 2ª ou 3ª).\n\nRegras principais:\n- SUJEITO SIMPLES: o verbo concorda com o núcleo do sujeito. Ex: 'O menino correu.' (sujeito singular, verbo singular)\n- SUJEITO COMPOSTO: o verbo vai para o PLURAL. Ex: 'João e Maria estudaram.'\n- SUJEITO COLETIVO: o verbo fica no SINGULAR. Ex: 'A multidão aplaudiu.'\n- SUJEITO ORACIONAL: o verbo fica no SINGULAR. Ex: 'É importante que você estude.'\n\nCONCORDÂNCIA NOMINAL: é a relação entre um ADJETIVO, um ARTIGO, um PRONOME ou um NUMERAL e o SUBSTANTIVO. Essas palavras devem concordar em GÊNERO (masculino ou feminino) e em NÚMERO (singular ou plural) com o substantivo.\n\nExemplos:\n- 'A menina bonita.' (artigo 'a' feminino singular, adjetivo 'bonita' feminino singular)\n- 'Os meninos bonitos.' (artigo 'os' masculino plural, adjetivo 'bonitos' masculino plural)",
+      "perguntas": [
+        {
+          "pergunta": "O que é concordância verbal?",
+          "opcoes": [
+            "A relação entre o verbo e o sujeito da frase",
+            "Uma lista de verbos",
+            "Um tipo de pontuação",
+            "Um sinônimo de conjugação"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "Como concorda o verbo quando o sujeito é composto?",
+          "opcoes": [
+            "Vai para o plural",
+            "Fica no singular",
+            "Fica no feminino",
+            "Não há regra específica"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "Em uma concordância nominal, com o que o adjetivo deve concordar?",
+          "opcoes": [
+            "Com o substantivo em gênero e número",
+            "Nunca concorda",
+            "Apenas com o gênero",
+            "Apenas com o número"
+          ],
+          "correta": 0
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Complete as frases com a forma correta do verbo ou adjetivo (concordância):\na) As meninas _____ (correr) no parque.\nb) O livro _____ (ser) muito interessante.\nc) Essas flores são muito _____. (bonito)\nReescreva as frases corrigindo a concordância.",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "por_2_4",
+      "titulo": "Variação Linguística e Preconceito Linguístico",
+      "conteudo": "Olá, pessoal! Hoje vamos estudar um tema muito importante para entender a nossa língua e a nossa sociedade: a VARIAÇÃO LINGUÍSTICA e o PRECONCEITO LINGUÍSTICO.\n\nA LÍNGUA NÃO É ÚNICA E IMUTÁVEL. Ela varia de acordo com diversos fatores: região, idade, classe social, situação de comunicação, etc. Essas variações são NATURAIS E LEGÍTIMAS. Ninguém 'fala errado'; as pessoas falam de acordo com a sua comunidade, a sua história, o seu contexto.\n\nTipos de variação linguística:\n\n1. VARIAÇÃO GEOGRÁFICA (DIATÓPICA): é a variação de acordo com a região. O português falado no Nordeste é diferente do falado no Sul. Exemplos: 'mandioca' (Norte), 'macaxeira' (Nordeste), 'aipim' (Sul).\n\n2. VARIAÇÃO SOCIAL (DIASTRÁTICA): é a variação de acordo com a classe social, o grupo social, o nível de escolaridade.\n\n3. VARIAÇÃO HISTÓRICA (DIACRÔNICA): é a variação ao longo do tempo. A língua muda com o passar dos anos.\n\n4. VARIAÇÃO SITUACIONAL (DIAFÁSICA): é a variação de acordo com a situação de comunicação. A linguagem formal é diferente da informal.\n\nO PRECONCEITO LINGUÍSTICO ocorre quando uma pessoa DESVALORIZA a forma de falar de outra, considerando-a 'errada' ou 'inferior'. Ele não está baseado na língua em si, mas no julgamento social que fazemos das pessoas.",
+      "perguntas": [
+        {
+          "pergunta": "O que é variação linguística?",
+          "opcoes": [
+            "As diferentes formas de falar de acordo com região, idade e contexto",
+            "Quando uma pessoa fala incorretamente",
+            "Somente a diferença entre português de Portugal e Brasil",
+            "Um erro gramatical"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "O que é variação geográfica?",
+          "opcoes": [
+            "A variação da língua de acordo com a região",
+            "A variação de acordo com a idade",
+            "A variação de acordo com a classe social",
+            "A variação ao longo do tempo"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "Por que o preconceito linguístico é considerado uma forma de preconceito social?",
+          "opcoes": [
+            "Porque julgamos as pessoas pela sua forma de falar, associando-a a uma classe social",
+            "Porque todas as formas de falar são iguais",
+            "Porque a língua não varia",
+            "Porque todos falam da mesma forma"
+          ],
+          "correta": 0
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Pesquise e escreva (8 linhas) sobre como o 'tu' é usado em diferentes regiões do Brasil. Em quais regiões ele é mais comum? Por que há essa variação?",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "por_2_5",
+      "titulo": "Produção de Contos e Crônicas",
+      "conteudo": "Bom dia, pessoal! Vamos encerrar nosso bimestre de Língua Portuguesa com a PRODUÇÃO DE TEXTOS. Vamos focar na produção de CONTOS e CRÔNICAS, dois gêneros narrativos muito importantes.\n\nESTRUTURA DO CONTO:\n- SITUAÇÃO INICIAL: apresenta os personagens, o tempo e o espaço.\n- CONFLITO: é o problema que vai movimentar a história.\n- DESENVOLVIMENTO: as ações que levam ao clímax.\n- CLÍMAX: o ponto de maior tensão da história.\n- DESFECHO: a resolução do conflito.\n\nDicas para escrever um bom conto:\n- Escolha um tema que você conhece ou que te interessa.\n- Crie personagens interessantes e com personalidade.\n- Use um narrador (1ª ou 3ª pessoa) que se adapte à história.\n- Descreva o cenário de forma vívida.\n- Mantenha um ritmo adequado.\n- Crie um final surpreendente ou satisfatório.\n\nESTRUTURA DA CRÔNICA:\n- A crônica é mais livre que o conto. Não tem uma estrutura fixa.\n- Ela geralmente parte de um fato do cotidiano (um acontecimento, uma observação, uma lembrança).\n- O autor reflete sobre esse fato, fazendo uma análise, um comentário ou uma crítica.\n- O tom da crônica pode ser humorístico, irônico, melancólico, reflexivo, etc.\n- A crônica é curta e tem uma linguagem acessível.",
+      "perguntas": [
+        {
+          "pergunta": "Qual é a estrutura básica de um conto?",
+          "opcoes": [
+            "Situação inicial, conflito, desenvolvimento, clímax e desfecho",
+            "Introdução, desenvolvimento e conclusão",
+            "Título, corpo e assinatura",
+            "Apenas começo e fim"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "O que diferencia uma crônica de um conto?",
+          "opcoes": [
+            "A crônica é mais livre, parte do cotidiano e é reflexiva; o conto tem estrutura fixa",
+            "Ambas têm a mesma estrutura",
+            "A crônica é sempre mais longa",
+            "O conto é sempre histórico"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "Qual é a função do clímax em um conto?",
+          "opcoes": [
+            "É o ponto de maior tensão da história",
+            "É a apresentação inicial",
+            "É o desfecho",
+            "É uma descrição longa"
+          ],
+          "correta": 0
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Escreva um conto de 12 a 15 linhas. Use a estrutura: situação inicial, conflito, desenvolvimento, clímax e desfecho. Escolha um tema que você gosta (aventura, suspense, romance, fantasia).",
+        "palavra_chave": "estou lendo"
+      }
+    }
+  ]
+}

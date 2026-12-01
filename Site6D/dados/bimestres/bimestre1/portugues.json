@@ -1,0 +1,181 @@
+{
+  "disciplina": "Língua Portuguesa",
+  "bimestre": 1,
+  "textos": [
+    {
+      "id": "por_1_1",
+      "titulo": "A Comunicação Humana",
+      "conteudo": "Bom dia, sala! Hoje vamos começar nossa jornada no mundo da Língua Portuguesa. E vamos começar pelo começo: a comunicação. O que é comunicação? É o processo pelo qual trocamos informações, ideias, sentimentos e pensamentos. Nós, seres humanos, somos seres comunicativos por natureza. Desde que nascemos, nos comunicamos. Quando um bebê chora, ele está se comunicando. Quando você cumprimenta um amigo, está se comunicando. Quando você lê um livro, está se comunicando com o autor. A comunicação é a base de toda a nossa vida em sociedade.\n\nPara que a comunicação aconteça, precisamos de alguns elementos essenciais. O primeiro é o EMISSOR – a pessoa que produz e envia a mensagem. O segundo é o RECEPTOR – a pessoa que recebe e interpreta a mensagem. O terceiro é a MENSAGEM – o conteúdo que está sendo transmitido. O quarto é o CANAL – o meio físico pelo qual a mensagem trafega, como o ar (para a fala), o papel (para a escrita) ou a internet (para as mensagens digitais). O quinto é o CÓDIGO – o sistema de signos que usamos para construir a mensagem, que no nosso caso é a Língua Portuguesa. E o sexto é o CONTEXTO – a situação em que a comunicação ocorre.\n\nParece complicado? Vamos simplificar com um exemplo. Imagine que você está na escola e o professor pergunta: 'Qual é a capital do Brasil?' Nesse caso, o professor é o emissor, você é o receptor, a pergunta é a mensagem, o ar é o canal, a língua portuguesa é o código, e a sala de aula é o contexto. Simples, não é?\n\nMas a comunicação não é sempre perfeita. Às vezes, a mensagem não chega corretamente. Isso pode acontecer por vários motivos: barulho no ambiente (ruído), falta de atenção do receptor, ou até mesmo uma escolha errada de palavras por parte do emissor. Por isso, é muito importante que a gente sempre se esforce para se comunicar da melhor forma possível, usando palavras claras, organizando bem as ideias e prestando atenção no que o outro está dizendo.\n\nAo longo deste bimestre, vamos aprender muitas coisas sobre a comunicação e sobre a nossa língua. Vamos descobrir como os textos são construídos, como as palavras se organizam nas frases e como podemos usar a língua para expressar nossas ideias de forma clara e criativa. Preparados? Então vamos em frente!",
+      "perguntas": [
+        {
+          "pergunta": "O que é comunicação?",
+          "opcoes": [
+            "É o processo de trocar informações, ideias e sentimentos",
+            "É apenas falar com as pessoas",
+            "É escrever cartas",
+            "É ler livros"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "Quais são os seis elementos da comunicação?",
+          "opcoes": [
+            "Emissor, receptor, mensagem, canal, código e contexto",
+            "Falar, ouvir, escrever, ler, cantar e dançar",
+            "Sujeito, verbo, objeto, adjetivo, advérbio e preposição",
+            "Palavras, frases, parágrafos, capítulos, livros e bibliotecas"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "O que pode atrapalhar a comunicação entre as pessoas?",
+          "opcoes": [
+            "Barulho no ambiente, falta de atenção e escolha errada de palavras",
+            "Apenas o barulho",
+            "Apenas a falta de atenção",
+            "Nada pode atrapalhar"
+          ],
+          "correta": 0
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Escreva um pequeno texto (5 a 7 linhas) descrevendo uma situação de comunicação que você viveu recentemente. Identifique nela o emissor, o receptor, a mensagem, o canal, o código e o contexto.",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "por_1_2",
+      "titulo": "As Funções da Linguagem",
+      "conteudo": "Olá, pessoal! Agora que já sabemos o que é comunicação e quais são os seus elementos, vamos dar um passo adiante. Vamos aprender sobre as FUNÇÕES DA LINGUAGEM. Você já parou para pensar que a gente usa a língua de maneiras diferentes em situações diferentes? É exatamente isso que as funções da linguagem estudam: como a língua se adapta às diferentes intenções de quem fala ou escreve.\n\nCada função da linguagem privilegia um dos elementos da comunicação que estudamos na aula passada. Vamos conhecer as seis principais funções:\n\n1. FUNÇÃO REFERENCIAL (ou INFORMATIVA): O foco está no CONTEXTO, na informação. É a função que usamos quando queremos transmitir um fato, uma notícia, uma informação objetiva. Exemplos: uma notícia de jornal, um verbete de dicionário, uma aula expositiva. Quando o professor explica a matéria, ele está usando a função referencial.\n\n2. FUNÇÃO EMOTIVA (ou EXPRESSIVA): O foco está no EMISSOR, na pessoa que está falando. É a função que usamos quando queremos expressar nossos sentimentos, emoções, opiniões e estados de espírito. Exemplos: um diário pessoal, uma carta de amor, um poema lírico. Quando você diz 'Estou tão feliz hoje!', está usando a função emotiva.\n\n3. FUNÇÃO CONATIVA (ou APELATIVA): O foco está no RECEPTOR, na pessoa para quem estamos falando. É a função que usamos quando queremos convencer, persuadir, influenciar ou chamar a atenção do outro. Exemplos: propagandas, discursos políticos, ordens, pedidos. Quando você diz 'Compre este produto!', está usando a função conativa.\n\n4. FUNÇÃO POÉTICA: O foco está na MENSAGEM em si, na forma como ela é construída. É a função que valoriza a beleza, a criatividade, o jogo de palavras, as rimas e as figuras de linguagem. Exemplos: poemas, músicas, obras literárias, até mesmo uma propaganda bem criativa. Quando você escreve um poema, está usando a função poética.\n\n5. FUNÇÃO FÁTICA: O foco está no CANAL de comunicação. É a função que usamos para verificar se o canal está funcionando, se o receptor está nos ouvindo, se a comunicação está fluindo. Exemplos: 'Alô?', 'Está me ouvindo?', 'Entendeu?', 'Tá ligado?'. Quando você pergunta 'Oi, tudo bem?' para iniciar uma conversa, também está usando a função fática.\n\n6. FUNÇÃO METALINGUÍSTICA: O foco está no CÓDIGO, na própria língua. É a função que usamos quando falamos sobre a própria língua, quando explicamos o significado de uma palavra, quando analisamos uma frase, quando criamos um dicionário. Exemplos: uma aula de gramática, um dicionário, um texto que explica o que é um texto. Quando você pergunta 'O que significa essa palavra?', está usando a função metalinguística.\n\nPercebem como a gente usa todas essas funções o tempo todo, muitas vezes sem nem perceber? O importante é que agora vocês sabem identificar cada uma delas. Isso vai ajudar vocês a entender melhor os textos que leem e também a produzir textos mais conscientes e eficazes.",
+      "perguntas": [
+        {
+          "pergunta": "Qual função da linguagem é predominante em uma notícia de jornal?",
+          "opcoes": ["Referencial", "Emotiva", "Conativa", "Poética"],
+          "correta": 0
+        },
+        {
+          "pergunta": "Qual função da linguagem é predominante em um poema?",
+          "opcoes": ["Referencial", "Emotiva", "Conativa", "Poética"],
+          "correta": 3
+        },
+        {
+          "pergunta": "Qual função da linguagem tem foco no receptor e é usada em propagandas?",
+          "opcoes": ["Referencial", "Emotiva", "Conativa", "Poética"],
+          "correta": 2
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Leia os seguintes textos e identifique qual função da linguagem predomina em cada um:\na) 'Atenção, passageiros! O trem para a Estação Central chegará em 5 minutos.'\nb) 'Meu coração está partido. Eu não sei o que fazer sem você.'\nc) 'Experimente o novo sabor de chocolate! Você vai se apaixonar!'",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "por_1_3",
+      "titulo": "Tipologia Textual",
+      "conteudo": "Boa tarde, turma! Já falamos sobre comunicação e sobre as funções da linguagem. Hoje vamos aprender sobre a TIPOLOGIA TEXTUAL, ou seja, sobre os diferentes TIPOS de textos que existem. É importante entender isso porque cada tipo de texto tem uma estrutura, uma finalidade e uma linguagem próprias. Quando você sabe reconhecer o tipo de texto que está lendo, fica muito mais fácil interpretá-lo.\n\nExistem quatro tipos textuais principais: NARRAÇÃO, DESCRIÇÃO, DISSERTAÇÃO e INJUNÇÃO. Vamos conhecer cada um deles em detalhes.\n\n1. NARRAÇÃO: O texto narrativo conta uma história, uma sequência de fatos que acontecem com personagens em um determinado tempo e espaço. Ele é caracterizado por ter personagens, um enredo (a história), um tempo (quando acontece) e um espaço (onde acontece). Os verbos geralmente estão no pretérito (passado). Exemplos: contos, fábulas, romances, crônicas, notícias (em parte). Quando você conta para um amigo o que aconteceu no seu fim de semana, você está fazendo uma narração.\n\n2. DESCRIÇÃO: O texto descritivo apresenta as características de um ser, um objeto, um lugar ou um ambiente. Ele não conta uma história, mas 'pinta um quadro' com palavras. O objetivo é fazer o leitor 'ver' aquilo que está sendo descrito. Os adjetivos são muito usados nesse tipo de texto. Exemplos: a descrição de uma pessoa em um livro, a descrição de uma paisagem em um texto de viagem, um anúncio de imóvel. Quando você descreve seu melhor amigo, está fazendo uma descrição.\n\n3. DISSERTAÇÃO: O texto dissertativo apresenta ideias, argumentos e um ponto de vista sobre um determinado tema. Seu objetivo é convencer ou informar o leitor sobre algo. Ele tem uma estrutura de introdução (apresentação do tema), desenvolvimento (argumentos) e conclusão (fechamento). Exemplos: artigos de opinião, redações escolares, textos científicos, editoriais de jornais. Quando você defende uma ideia em uma redação, está fazendo uma dissertação.\n\n4. INJUNÇÃO: O texto injuntivo orienta o receptor a realizar uma ação, a seguir um procedimento. Ele dá instruções, ordens, conselhos ou regras. Os verbos geralmente estão no imperativo (faça, não faça, siga) ou no infinitivo (misturar, adicionar, colocar). Exemplos: receitas de cozinha, manuais de instrução, bulas de remédio, placas de trânsito. Quando você segue uma receita para fazer um bolo, está lendo um texto injuntivo.\n\nÉ importante saber que muitos textos misturam dois ou mais tipos. Uma notícia, por exemplo, tem elementos narrativos (conta o que aconteceu) e descritivos (descreve os envolvidos). Uma receita é injuntiva, mas pode ter uma pequena descrição dos ingredientes. O importante é saber identificar o tipo que predomina, de acordo com a intenção do autor.",
+      "perguntas": [
+        {
+          "pergunta": "Qual a principal característica de um texto narrativo?",
+          "opcoes": [
+            "Conta uma história com personagens, tempo e espaço",
+            "Descreve as características de um objeto",
+            "Apresenta argumentos sobre um tema",
+            "Dá instruções para realizar uma ação"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "Qual a principal característica de um texto descritivo?",
+          "opcoes": [
+            "Conta uma história",
+            "Apresenta características de um ser ou objeto",
+            "Defende uma opinião",
+            "Dá ordens"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual a principal característica de um texto injuntivo?",
+          "opcoes": [
+            "Conta uma história",
+            "Descreve um ambiente",
+            "Argumenta sobre um tema",
+            "Orienta o receptor a realizar uma ação"
+          ],
+          "correta": 3
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Escreva você mesmo um pequeno texto de cada um dos quatro tipos (NARRAÇÃO, DESCRIÇÃO, DISSERTAÇÃO e INJUNÇÃO). Cada texto deve ter de 3 a 5 linhas.",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "por_1_4",
+      "titulo": "Substantivos e Adjetivos",
+      "conteudo": "Olá, pessoal! Hoje vamos começar a estudar a gramática da nossa língua. E vamos começar pelo básico: as palavras. Todas as palavras da língua portuguesa podem ser classificadas em dez classes gramaticais. Nesta aula, vamos estudar duas classes muito importantes: os SUBSTANTIVOS e os ADJETIVOS.\n\nVamos começar com os SUBSTANTIVOS. Substantivo é a classe de palavras que dá nome a tudo o que existe: pessoas, lugares, objetos, sentimentos, ideias, animais, qualidades. O substantivo é a 'coisa' que existe ou que a gente pode imaginar. Por exemplo: João, casa, amor, Brasil, felicidade, cachorro, beleza. Percebam que os substantivos podem ser coisas concretas (mesa, carro, árvore) ou abstratas (alegria, verdade, coragem).\n\nOs substantivos podem ser classificados de várias formas. Vejamos as principais:\n- PRÓPRIO: nomeia um ser específico, particular. É sempre escrito com letra maiúscula. Exemplos: Brasil, Maria, Rio de Janeiro, Saci.\n- COMUM: nomeia um ser de uma espécie, de uma classe. É escrito com letra minúscula. Exemplos: país, mulher, cidade, ser mitológico.\n- CONCRETO: nomeia seres que têm existência própria, que existem no mundo real ou que a gente pode imaginar como existentes. Exemplos: casa, árvore, Deus, fada.\n- ABSTRATO: nomeia sentimentos, estados, qualidades, ações, que não têm existência própria, mas dependem de um ser para existir. Exemplos: amor, tristeza, beleza, vida, estudo.\n- COLETIVO: nomeia um conjunto de seres da mesma espécie. Exemplos: cardume (peixes), constelação (estrelas), biblioteca (livros), multidão (pessoas).\n\nAgora vamos falar dos ADJETIVOS. Adjetivo é a classe de palavras que caracteriza o substantivo, atribuindo a ele uma qualidade, um estado, uma origem ou uma relação. O adjetivo 'acompanha' o substantivo para dar mais informações sobre ele. Por exemplo: casa GRANDE, menino BONITO, dia ENSOLARADO, amor VERDADEIRO. Os adjetivos concordam com os substantivos em gênero (masculino/feminino) e número (singular/plural).",
+      "perguntas": [
+        {
+          "pergunta": "O que é um substantivo?",
+          "opcoes": [
+            "Palavra que nomeia seres, objetos, sentimentos e ideias",
+            "Palavra que caracteriza o substantivo",
+            "Palavra que indica ação",
+            "Palavra que liga outras palavras"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "'Cardume' é um substantivo do tipo:",
+          "opcoes": ["Próprio", "Comum", "Coletivo", "Abstrato"],
+          "correta": 2
+        },
+        {
+          "pergunta": "O que é um adjetivo?",
+          "opcoes": [
+            "Palavra que nomeia seres",
+            "Palavra que caracteriza o substantivo",
+            "Palavra que indica ação",
+            "Palavra que substitui o substantivo"
+          ],
+          "correta": 1
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Classifique os substantivos a seguir em PRÓPRIO, COMUM, CONCRETO, ABSTRATO ou COLETIVO:\na) Flor\nb) Brasil\nc) Coragem\nd) Cardume\ne) João\nf) Alegria",
+        "palavra_chave": "estou lendo"
+      }
+    },
+    {
+      "id": "por_1_5",
+      "titulo": "Verbos, Artigos e Pronomes",
+      "conteudo": "Boa tarde, minha querida turma! Hoje vamos continuar nosso estudo das classes de palavras. Já aprendemos sobre os substantivos e os adjetivos. Agora vamos aprender sobre os VERBOS, os ARTIGOS e os PRONOMES. Essas três classes são fundamentais para a construção das frases e para a comunicação no dia a dia.\n\nVamos começar com os VERBOS. Verbo é a classe de palavras que indica ação, estado ou fenômeno da natureza. É o coração da frase, a palavra que dá movimento, que expressa o que está acontecendo. Sem verbos, as frases não têm sentido completo. Exemplos de verbos: correr, pular, estudar, ser, estar, parecer, chover, nevar, amanhecer. Todos esses são verbos, porque expressam uma ação (correr), um estado (ser) ou um fenômeno (chover).\n\nOs verbos têm algumas características importantes. Eles se FLEXIONAM, ou seja, mudam de forma para indicar o tempo (passado, presente, futuro), o modo (indicativo, subjuntivo, imperativo), o número (singular, plural) e a pessoa (1ª, 2ª, 3ª). Por exemplo, o verbo 'estudar': eu estudo (presente, 1ª pessoa, singular), ele estudou (passado, 3ª pessoa, singular), nós estudaremos (futuro, 1ª pessoa, plural). Percebem como o verbo muda para se adaptar à frase?\n\nAgora vamos falar dos ARTIGOS. Artigo é a classe de palavras que determina ou indetermina o substantivo, indicando se ele se refere a um ser conhecido ou não. Existem dois tipos de artigos:\n- DEFINIDOS: o, a, os, as. Indicam um ser já conhecido, determinado. Exemplo: 'O livro que você pediu chegou.' (o livro específico, aquele que foi pedido).\n- INDEFINIDOS: um, uma, uns, umas. Indicam um ser de forma genérica, indeterminada. Exemplo: 'Um livro caiu da estante.' (um livro qualquer, não especificado).\n\nPor fim, vamos falar dos PRONOMES. Pronome é a classe de palavras que substitui ou acompanha o substantivo, indicando a pessoa do discurso. Existem vários tipos de pronomes:\n- PESSOAIS: indicam as pessoas do discurso. São eles: eu, tu, ele, nós, vós, eles (sujeito) e me, te, se, o, a, lhe, nos, vos, os, as, lhes (objeto). Exemplo: 'Eu te amo.' (eu = 1ª pessoa sujeito, te = 2ª pessoa objeto).\n- POSSESSIVOS: indicam posse. São eles: meu, teu, seu, nosso, vosso. Exemplo: 'Meu livro caiu.'\n- DEMONSTRATIVOS: indicam posição no espaço ou no tempo. São eles: este, esse, aquele, esta, essa, aquela. Exemplo: 'Este livro é meu, esse é seu.'",
+      "perguntas": [
+        {
+          "pergunta": "O que é um verbo?",
+          "opcoes": [
+            "Palavra que indica ação, estado ou fenômeno",
+            "Palavra que nomeia seres",
+            "Palavra que caracteriza o substantivo",
+            "Palavra que determina o substantivo"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "'O', 'a', 'os', 'as' são artigos:",
+          "opcoes": ["Indefinidos", "Definidos", "Possessivos", "Demonstrativos"],
+          "correta": 1
+        },
+        {
+          "pergunta": "'Correr', 'pensar', 'ser' são exemplos de:",
+          "opcoes": ["Substantivos", "Verbos", "Adjetivos", "Pronomes"],
+          "correta": 1
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Complete as frases com artigos (definidos ou indefinidos):\na) ________ cachorro é ________ animal doméstico.\nb) ________ menina ganhou ________ presente.\nc) ________ professores fizeram ________ reunião.",
+        "palavra_chave": "estou lendo"
+      }
+    }
+  ]
+}

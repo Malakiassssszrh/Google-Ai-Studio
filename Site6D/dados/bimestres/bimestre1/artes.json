@@ -1,0 +1,47 @@
+{
+  "disciplina": "Artes",
+  "bimestre": 1,
+  "textos": [
+    {
+      "id": "art_1_1",
+      "titulo": "Linguagens Artísticas",
+      "conteudo": "ARTES - 1º BIMESTRE - UNIDADE 1: LINGUAGENS ARTÍSTICAS\n\n1. O QUE É ARTE?\n   - Expressão da criatividade, das emoções, das ideias e da visão de mundo.\n   - Forma de comunicação que ultrapassa as palavras.\n\n2. ARTES VISUAIS:\n   - PINTURA: aplicação de pigmentos sobre uma superfície\n   - DESENHO: representação de formas por meio de linhas\n   - ESCULTURA: criação de formas tridimensionais\n   - FOTOGRAFIA: registro de imagens\n   - ARQUITETURA: arte de projetar e construir\n   - ARTESANATO: produção de objetos utilitários ou decorativos\n\n3. ELEMENTOS DAS ARTES VISUAIS:\n   - PONTO: unidade mais básica\n   - LINHA: sequência de pontos\n   - FORMA: contorno de uma figura\n   - COR: resultado da reflexão da luz nos objetos\n   - TEXTURA: superfície da obra (lisa, áspera, rugosa)\n   - VOLUME: sensação de tridimensionalidade\n   - ESPAÇO: organização dos elementos\n\n4. TEATRO:\n   - Arte de representar histórias por meio da atuação de atores\n   - ELEMENTOS: ator, personagem, cenário, figurino, iluminação, sonoplastia, enredo\n   - GÊNEROS: comédia, tragédia, drama, musical\n\n5. DANÇA:\n   - Arte de expressar emoções por meio do movimento do corpo\n   - ELEMENTOS: corpo, movimento, ritmo, espaço\n   - ESTILOS: balé, dança contemporânea, dança de salão, hip-hop, danças folclóricas\n\n6. APRECIAÇÃO ESTÉTICA:\n   - Observar com atenção, sentir emoções, pensar sobre significados e compreender o contexto de produção.\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Quais são as principais linguagens artísticas?\n2) Descreva os elementos básicos das artes visuais.\n3) Explique o que é teatro e quais são seus elementos principais.",
+      "perguntas": [
+        {
+          "pergunta": "Segundo o texto, o que é arte?",
+          "opcoes": [
+            "Expressão da criatividade, das emoções, das ideias e da visão de mundo",
+            "Apenas uma forma de decoração de ambientes",
+            "Somente a pintura de telas a óleo",
+            "Uma atividade exclusiva de museus e galerias"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "Qual é a unidade mais básica das artes visuais citada no texto?",
+          "opcoes": [
+            "Linha",
+            "Ponto",
+            "Volume",
+            "Textura"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual dos itens abaixo é um gênero teatral citado no texto?",
+          "opcoes": [
+            "Comédia",
+            "Pintura",
+            "Escultura",
+            "Balé"
+          ],
+          "correta": 0
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Escolha uma obra (pintura, escultura ou fotografia) de um artista brasileiro e descreva, em 4 a 6 linhas, os elementos das artes visuais que você consegue identificar (ponto, linha, cor, textura, volume e espaço).",
+        "palavra_chave": "estou lendo"
+      }
+    }
+  ]
+}

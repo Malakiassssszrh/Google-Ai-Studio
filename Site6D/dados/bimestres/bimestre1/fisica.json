@@ -1,0 +1,47 @@
+{
+  "disciplina": "Física",
+  "bimestre": 1,
+  "textos": [
+    {
+      "id": "fis_1_1",
+      "titulo": "Introdução à Física",
+      "conteudo": "FÍSICA - 1º BIMESTRE - UNIDADE 1: INTRODUÇÃO À FÍSICA\n\n1. O QUE É FÍSICA?\n   - Ciência que estuda os fenômenos naturais e as leis que os governam.\n   - Estuda a MATÉRIA e a ENERGIA.\n\n2. MATÉRIA E ENERGIA:\n   - MATÉRIA: tudo o que tem massa e volume\n   - ENERGIA: capacidade de produzir mudanças\n   - A energia pode se transformar (Princípio da Conservação da Energia)\n\n3. ESTADOS FÍSICOS DA MATÉRIA (REVISÃO COM APROFUNDAMENTO):\n   - SÓLIDO: partículas organizadas, forma e volume fixos\n   - LÍQUIDO: partículas com mobilidade, volume fixo, forma variável\n   - GASOSO: partículas com alta mobilidade, forma e volume variáveis\n\n4. TEMPERATURA E CALOR:\n   - TEMPERATURA: medida da agitação das partículas (°C, °F, K)\n   - CALOR: energia térmica transferida\n\n5. MOVIMENTO E REPOUSO:\n   - MOVIMENTO: mudança de posição em relação a um referencial\n   - REPOUSO: posição não muda\n   - Referencial: ponto a partir do qual observamos\n\n6. FORÇAS:\n   - FORÇA: interação que altera o movimento ou deforma um corpo\n   - TIPOS: peso, normal, atrito, elástica\n\nEXERCÍCIO DE FIXAÇÃO:\n1) O que é energia? Dê 3 exemplos de formas de energia.\n2) Explique a diferença entre temperatura e calor.\n3) O que é um referencial? Dê um exemplo de movimento relativo.",
+      "perguntas": [
+        {
+          "pergunta": "Qual é o objeto de estudo da Física, segundo o texto?",
+          "opcoes": [
+            "Os fenômenos naturais e as leis que os governam, a matéria e a energia",
+            "Somente as plantas e os animais",
+            "O estudo das línguas antigas",
+            "A história das civilizações"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "No estado sólido, as partículas:",
+          "opcoes": [
+            "Têm alta mobilidade e se espalham",
+            "Estão organizadas, com forma e volume fixos",
+            "Deslizam umas sobre as outras",
+            "Desaparecem quando aquecidas"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "De acordo com o texto, o que é CALOR?",
+          "opcoes": [
+            "A energia térmica transferida de um corpo a outro",
+            "A medida da agitação das partículas",
+            "A velocidade do vento",
+            "A cor de um corpo quente"
+          ],
+          "correta": 0
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Dê 3 exemplos do seu dia a dia em que você percebe a diferença entre temperatura e calor. Em seguida, escolha um movimento que você fez hoje e identifique o referencial usado para dizer que você 'se moveu'.",
+        "palavra_chave": "estou lendo"
+      }
+    }
+  ]
+}

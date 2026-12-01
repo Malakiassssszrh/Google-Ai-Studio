@@ -1,0 +1,47 @@
+{
+  "disciplina": "Inglês",
+  "bimestre": 1,
+  "textos": [
+    {
+      "id": "ing_1_1",
+      "titulo": "Verbo To Be e Saudações",
+      "conteudo": "INGLÊS - 1º BIMESTRE - UNIDADE 1: VERBO TO BE E SAUDAÇÕES\n\n1. VERBO TO BE (SER / ESTAR)\n   I AM            (eu sou/estou)\n   YOU ARE         (você é/está)\n   HE IS           (ele é/está)\n   SHE IS          (ela é/está)\n   IT IS           (ele/ela é/está - para coisas e animais)\n   WE ARE          (nós somos/estamos)\n   YOU ARE         (vocês são/estão)\n   THEY ARE        (eles/elas são/estão)\n\n2. FORMAS CONTRÁTIDAS\n   I AM = I'M\n   YOU ARE = YOU'RE\n   HE IS = HE'S\n   SHE IS = SHE'S\n   IT IS = IT'S\n   WE ARE = WE'RE\n   THEY ARE = THEY'RE\n\n3. FRASES AFIRMATIVAS\n   I am a student. (Eu sou um estudante.)\n   She is my friend. (Ela é minha amiga.)\n\n4. FRASES NEGATIVAS\n   I am not a teacher. (Eu não sou um professor.)\n   She is not my friend. (Ela não é minha amiga.)\n   Formas contraídas: I'm not, You aren't, He isn't, She isn't, It isn't, We aren't, They aren't.\n\n5. FRASES INTERROGATIVAS\n   Are you a student? (Você é um estudante?)\n   Is she your friend? (Ela é sua amiga?)\n\n6. SAUDAÇÕES:\n   Hello! / Hi! = Olá!\n   Good morning! = Bom dia!\n   Good afternoon! = Boa tarde!\n   Good evening! = Boa noite! (ao chegar)\n   Good night! = Boa noite! (ao despedir-se)\n   What's your name? = Qual é o seu nome?\n   My name is... = Meu nome é...\n   Nice to meet you! = Prazer em conhecê-lo!\n   How are you? = Como você está?\n   I'm fine, thank you. = Estou bem, obrigado.\n\nEXERCÍCIO DE FIXAÇÃO:\n1) Traduza: 'Ela é professora.'\n2) Traduza: 'Vocês não estão em casa.'\n3) Traduza: 'Ele é meu irmão?'",
+      "perguntas": [
+        {
+          "pergunta": "Qual é a forma correta do verbo To Be para 'Eles/Elas' no presente?",
+          "opcoes": [
+            "They are",
+            "They is",
+            "They am",
+            "They be"
+          ],
+          "correta": 0
+        },
+        {
+          "pergunta": "A forma contraída de 'She is' é:",
+          "opcoes": [
+            "She'st",
+            "She's",
+            "She is",
+            "Shes'"
+          ],
+          "correta": 1
+        },
+        {
+          "pergunta": "Qual das frases está corretamente na forma NEGATIVA?",
+          "opcoes": [
+            "I am not a teacher.",
+            "She is my friend.",
+            "Are you a student?",
+            "We are from Brazil."
+          ],
+          "correta": 0
+        }
+      ],
+      "tarefa": {
+        "enunciado": "✏️ MINI TAREFA: Escreva 3 frases afirmativas, 3 negativas e 3 perguntas usando o verbo To Be sobre você, sua família e sua escola. Use pelo menos 2 cumprimentos (greetings) no início ou no final das frases.",
+        "palavra_chave": "estou lendo"
+      }
+    }
+  ]
+}
