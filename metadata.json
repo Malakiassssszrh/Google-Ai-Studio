@@ -1,0 +1,8 @@
+{
+  "name": "Portal 6º D",
+  "description": "Portal de Estudos do 6º Ano D (Bela Vista · Vitória de Santo Antão): mural de comunicados, calendário de feriados em tempo real, disciplinas por bimestre com leitura em voz alta, questionários, caderno de tarefas e painel de gestão.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

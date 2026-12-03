@@ -1,0 +1,221 @@
+{
+  "entities": {
+    "DirectoryEntry": {
+      "title": "DirectoryEntry",
+      "description": "Public non-PII class directory entry linking a Google-authenticated user to their verified 6º D student or administrator profile.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the signed-in user."
+        },
+        "portalName": {
+          "type": "string",
+          "description": "Verified display name from 6º D (e.g., Ana, Walber, Administrador, Tester)."
+        },
+        "portalRole": {
+          "type": "string",
+          "enum": ["student", "admin"],
+          "description": "Display role label in the class directory."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() upon creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp updated via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["uid", "portalName", "portalRole", "createdAt", "updatedAt"]
+    },
+    "Conversation": {
+      "title": "Conversation",
+      "description": "Direct 1:1 conversation metadata scoped exclusively to two distinct participants.",
+      "type": "object",
+      "properties": {
+        "participantUids": {
+          "type": "array",
+          "description": "Sorted two-element array [minUid, maxUid] matching the deterministic conversation ID."
+        },
+        "participantNames": {
+          "type": "object",
+          "description": "Map of UID to portal display name for the two participants."
+        },
+        "lastMessageText": {
+          "type": "string",
+          "description": "Preview of the most recent direct message (max 300 chars)."
+        },
+        "lastSenderId": {
+          "type": "string",
+          "description": "UID of the participant who sent the most recent message."
+        },
+        "unreadUids": {
+          "type": "array",
+          "description": "Participant UIDs with unread messages in this conversation (max 2)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() when conversation is created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp updated via FieldValue.serverTimestamp() whenever a message is sent."
+        }
+      },
+      "required": [
+        "participantUids",
+        "participantNames",
+        "lastMessageText",
+        "lastSenderId",
+        "unreadUids",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "DirectMessage": {
+      "title": "DirectMessage",
+      "description": "Immutable 1:1 direct message with denormalized participantUids for zero-get security rule evaluation.",
+      "type": "object",
+      "properties": {
+        "senderId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the message author."
+        },
+        "senderName": {
+          "type": "string",
+          "description": "Display name of the sender at the time of sending."
+        },
+        "text": {
+          "type": "string",
+          "description": "Message body (1..2000 characters)."
+        },
+        "participantUids": {
+          "type": "array",
+          "description": "Denormalized sorted two-element participant UIDs array matching parent conversation."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["senderId", "senderName", "text", "participantUids", "createdAt"]
+    },
+    "Notice": {
+      "title": "Notice",
+      "description": "Class bulletin board notice synced via Firestore, optionally referencing a Vercel Blob image URL.",
+      "type": "object",
+      "properties": {
+        "titulo": {
+          "type": "string",
+          "description": "Notice headline (2..120 chars)."
+        },
+        "texto": {
+          "type": "string",
+          "description": "Notice body (2..4000 chars)."
+        },
+        "tipo": {
+          "type": "string",
+          "enum": ["Aviso", "Tarefa", "Avaliação", "Faltas"],
+          "description": "Notice category."
+        },
+        "destino": {
+          "type": "string",
+          "description": "Target audience ('todos' or student name)."
+        },
+        "autor": {
+          "type": "string",
+          "description": "Display name of the author."
+        },
+        "autorUid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the author."
+        },
+        "recipientUid": {
+          "type": "string",
+          "description": "Optional Firebase Auth UID of the target student when exclusive."
+        },
+        "data": {
+          "type": "string",
+          "description": "Formatted Brasília date/time label."
+        },
+        "imageUrl": {
+          "type": "string",
+          "description": "Optional HTTPS URL of attached image hosted on Vercel Blob."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["titulo", "texto", "tipo", "destino", "autor", "autorUid", "data", "createdAt"]
+    },
+    "StudentSync": {
+      "title": "StudentSync",
+      "description": "Per-user synced study progress and task notebook answers readable by owner and portal admins.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the student."
+        },
+        "studentName": {
+          "type": "string",
+          "description": "Portal 6º D student or user name."
+        },
+        "portalRole": {
+          "type": "string",
+          "enum": ["student", "admin"],
+          "description": "Portal role."
+        },
+        "completedUnitKeys": {
+          "type": "array",
+          "description": "Completed lesson keys formatted as subjectSlug|bimester|unitId."
+        },
+        "taskAnswers": {
+          "type": "object",
+          "description": "Map of subjectSlug|unitId to task notebook response text."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp updated via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["uid", "studentName", "portalRole", "completedUnitKeys", "taskAnswers", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/directory/{uid}": {
+      "schema": { "$ref": "#/entities/DirectoryEntry" },
+      "description": "Public class directory mapping authenticated UIDs to verified 6º D names without PII."
+    },
+    "/conversations/{conversationId}": {
+      "schema": { "$ref": "#/entities/Conversation" },
+      "description": "Private 1:1 conversations restricted strictly to the two participant UIDs."
+    },
+    "/conversations/{conversationId}/messages/{messageId}": {
+      "schema": { "$ref": "#/entities/DirectMessage" },
+      "description": "Messages belonging to a 1:1 conversation, readable and creatable only by participants."
+    },
+    "/notices/{noticeId}": {
+      "schema": { "$ref": "#/entities/Notice" },
+      "description": "Synced class mural notices and announcements."
+    },
+    "/studentSync/{uid}": {
+      "schema": { "$ref": "#/entities/StudentSync" },
+      "description": "Synced lesson completion progress and task notebook submissions per linked account."
+    }
+  }
+}

@@ -1,0 +1,394 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global safety net: deny everything by default
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Core primitives
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidId(id) {
+      return id is string &&
+             id.size() >= 1 &&
+             id.size() <= 128 &&
+             id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidParticipantList(uids) {
+      return uids is list &&
+             uids.size() == 2 &&
+             isValidId(uids[0]) &&
+             isValidId(uids[1]) &&
+             uids[0] < uids[1];
+    }
+
+    function isPortalAdmin() {
+      return ('email' in request.auth.token &&
+              'email_verified' in request.auth.token &&
+              request.auth.token.email == 'waltermiguel231@gmail.com' &&
+              request.auth.token.email_verified == true) ||
+             (exists(/databases/$(database)/documents/directory/$(request.auth.uid)) &&
+              get(/databases/$(database)/documents/directory/$(request.auth.uid)).data.portalRole == 'admin');
+    }
+
+    function isPortalPublisher() {
+      return isPortalAdmin() ||
+             (exists(/databases/$(database)/documents/directory/$(request.auth.uid)) &&
+              get(/databases/$(database)/documents/directory/$(request.auth.uid)).data.portalName == 'Walber');
+    }
+
+    // Entity validators
+    function isValidDirectoryEntry(data) {
+      return isValidId(data.uid) &&
+             data.portalName is string &&
+             data.portalName.size() >= 2 &&
+             data.portalName.size() <= 40 &&
+             data.portalRole is string &&
+             (data.portalRole == 'student' || data.portalRole == 'admin') &&
+             data.createdAt is timestamp &&
+             data.updatedAt is timestamp &&
+             data.updatedAt <= request.time;
+    }
+
+    function isValidConversation(data, conversationId) {
+      return isValidParticipantList(data.participantUids) &&
+             conversationId == (data.participantUids[0] + '_' + data.participantUids[1]) &&
+             data.participantNames is map &&
+             data.participantNames.keys().size() == 2 &&
+             data.participantNames.keys().hasAll(data.participantUids) &&
+             data.participantNames[data.participantUids[0]] is string &&
+             data.participantNames[data.participantUids[0]].size() >= 2 &&
+             data.participantNames[data.participantUids[0]].size() <= 40 &&
+             data.participantNames[data.participantUids[1]] is string &&
+             data.participantNames[data.participantUids[1]].size() >= 2 &&
+             data.participantNames[data.participantUids[1]].size() <= 40 &&
+             data.lastMessageText is string &&
+             data.lastMessageText.size() >= 1 &&
+             data.lastMessageText.size() <= 300 &&
+             isValidId(data.lastSenderId) &&
+             data.lastSenderId in data.participantUids &&
+             data.unreadUids is list &&
+             data.unreadUids.size() <= 2 &&
+             (data.unreadUids.size() == 0 || isValidId(data.unreadUids[0])) &&
+             (data.unreadUids.size() <= 1 || isValidId(data.unreadUids[1])) &&
+             data.createdAt is timestamp &&
+             data.updatedAt is timestamp &&
+             data.updatedAt <= request.time;
+    }
+
+    function isValidDirectMessage(data) {
+      return isValidId(data.senderId) &&
+             data.senderName is string &&
+             data.senderName.size() >= 2 &&
+             data.senderName.size() <= 40 &&
+             data.text is string &&
+             data.text.size() >= 1 &&
+             data.text.size() <= 2000 &&
+             isValidParticipantList(data.participantUids) &&
+             data.senderId in data.participantUids &&
+             data.createdAt is timestamp &&
+             data.createdAt <= request.time;
+    }
+
+    function isValidNotice(data) {
+      return data.titulo is string &&
+             data.titulo.size() >= 2 &&
+             data.titulo.size() <= 120 &&
+             data.texto is string &&
+             data.texto.size() >= 2 &&
+             data.texto.size() <= 4000 &&
+             data.tipo is string &&
+             (data.tipo == 'Aviso' || data.tipo == 'Tarefa' || data.tipo == 'Avaliação' || data.tipo == 'Faltas') &&
+             data.destino is string &&
+             data.destino.size() >= 2 &&
+             data.destino.size() <= 40 &&
+             data.autor is string &&
+             data.autor.size() >= 2 &&
+             data.autor.size() <= 40 &&
+             isValidId(data.autorUid) &&
+             (!('recipientUid' in data) || isValidId(data.recipientUid)) &&
+             data.data is string &&
+             data.data.size() >= 1 &&
+             data.data.size() <= 30 &&
+             (!('imageUrl' in data) || (
+               data.imageUrl is string &&
+               data.imageUrl.size() >= 10 &&
+               data.imageUrl.size() <= 1000 &&
+               data.imageUrl.matches('^https://.*')
+             )) &&
+             data.createdAt is timestamp &&
+             data.createdAt <= request.time;
+    }
+
+    function isValidStudentSync(data) {
+      return isValidId(data.uid) &&
+             data.studentName is string &&
+             data.studentName.size() >= 2 &&
+             data.studentName.size() <= 40 &&
+             data.portalRole is string &&
+             (data.portalRole == 'student' || data.portalRole == 'admin') &&
+             data.completedUnitKeys is list &&
+             data.completedUnitKeys.size() <= 500 &&
+             (data.completedUnitKeys.size() == 0 || (
+               data.completedUnitKeys[0] is string &&
+               data.completedUnitKeys[0].size() <= 80
+             )) &&
+             data.taskAnswers is map &&
+             data.taskAnswers.keys().size() <= 300 &&
+             data.createdAt is timestamp &&
+             data.createdAt <= request.time &&
+             data.updatedAt is timestamp &&
+             data.updatedAt <= request.time;
+    }
+
+    // 1. Class directory (non-PII display names for starting direct chats)
+    match /directory/{uid} {
+      allow get: if isSignedIn() && isValidId(uid);
+      allow list: if isSignedIn();
+
+      allow create: if isSignedIn() &&
+                       isValidId(uid) &&
+                       request.auth.uid == uid &&
+                       incoming().uid == uid &&
+                       incoming().keys().hasAll(['uid', 'portalName', 'portalRole', 'createdAt', 'updatedAt']) &&
+                       incoming().keys().hasOnly(['uid', 'portalName', 'portalRole', 'createdAt', 'updatedAt']) &&
+                       incoming().createdAt <= request.time &&
+                       isValidDirectoryEntry(incoming());
+
+      allow update: if isSignedIn() &&
+                       isValidId(uid) &&
+                       request.auth.uid == uid &&
+                       isValidDirectoryEntry(incoming()) &&
+                       incoming().uid == existing().uid &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().diff(existing()).affectedKeys().hasOnly(['portalName', 'portalRole', 'updatedAt']);
+
+      allow delete: if isSignedIn() && isValidId(uid) && request.auth.uid == uid;
+    }
+
+    // 2. Private 1:1 conversations
+    match /conversations/{conversationId} {
+      allow get: if isSignedIn() &&
+                    isValidId(conversationId) &&
+                    (
+                      (resource == null &&
+                        (conversationId.matches('^' + request.auth.uid + '_.*') ||
+                         conversationId.matches('.*_' + request.auth.uid + '$'))) ||
+                      (resource != null && request.auth.uid in existing().participantUids)
+                    );
+
+      allow list: if isSignedIn() &&
+                     request.auth.uid in existing().participantUids;
+
+      allow create: if isSignedIn() &&
+                       isValidId(conversationId) &&
+                       incoming().keys().hasAll([
+                         'participantUids',
+                         'participantNames',
+                         'lastMessageText',
+                         'lastSenderId',
+                         'unreadUids',
+                         'createdAt',
+                         'updatedAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'participantUids',
+                         'participantNames',
+                         'lastMessageText',
+                         'lastSenderId',
+                         'unreadUids',
+                         'createdAt',
+                         'updatedAt'
+                       ]) &&
+                       incoming().createdAt <= request.time &&
+                       isValidConversation(incoming(), conversationId) &&
+                       request.auth.uid in incoming().participantUids &&
+                       incoming().lastSenderId == request.auth.uid;
+
+      allow update: if isSignedIn() &&
+                       isValidId(conversationId) &&
+                       isValidConversation(incoming(), conversationId) &&
+                       request.auth.uid in existing().participantUids &&
+                       incoming().participantUids == existing().participantUids &&
+                       incoming().participantNames == existing().participantNames &&
+                       incoming().createdAt == existing().createdAt &&
+                       (
+                         // Action A: Send a new message in this thread
+                         (
+                           incoming().lastSenderId == request.auth.uid &&
+                           incoming().diff(existing()).affectedKeys().hasOnly([
+                             'lastMessageText',
+                             'lastSenderId',
+                             'unreadUids',
+                             'updatedAt'
+                           ])
+                         ) ||
+                         // Action B: Mark messages as read by current participant
+                         (
+                           incoming().lastMessageText == existing().lastMessageText &&
+                           incoming().lastSenderId == existing().lastSenderId &&
+                           incoming().updatedAt == existing().updatedAt &&
+                           !(request.auth.uid in incoming().unreadUids) &&
+                           incoming().diff(existing()).affectedKeys().hasOnly(['unreadUids'])
+                         )
+                       );
+
+      allow delete: if false;
+
+      // 3. Messages subcollection (denormalized participantUids for zero-get list security)
+      match /messages/{messageId} {
+        allow get: if isSignedIn() &&
+                      isValidId(conversationId) &&
+                      isValidId(messageId) &&
+                      request.auth.uid in existing().participantUids;
+
+        allow list: if isSignedIn() &&
+                       request.auth.uid in existing().participantUids;
+
+        allow create: if isSignedIn() &&
+                         isValidId(conversationId) &&
+                         isValidId(messageId) &&
+                         incoming().keys().hasAll([
+                           'senderId',
+                           'senderName',
+                           'text',
+                           'participantUids',
+                           'createdAt'
+                         ]) &&
+                         incoming().keys().hasOnly([
+                           'senderId',
+                           'senderName',
+                           'text',
+                           'participantUids',
+                           'createdAt'
+                         ]) &&
+                         isValidDirectMessage(incoming()) &&
+                         incoming().senderId == request.auth.uid &&
+                         request.auth.uid in incoming().participantUids &&
+                         existsAfter(/databases/$(database)/documents/conversations/$(conversationId)) &&
+                         getAfter(/databases/$(database)/documents/conversations/$(conversationId)).data.participantUids == incoming().participantUids;
+
+        allow update, delete: if false;
+      }
+    }
+
+    // 4. Class Mural notices
+    match /notices/{noticeId} {
+      allow get: if isSignedIn() &&
+                    isValidId(noticeId) &&
+                    resource != null &&
+                    (
+                      existing().destino == 'todos' ||
+                      existing().autorUid == request.auth.uid ||
+                      ('recipientUid' in existing() && existing().recipientUid == request.auth.uid) ||
+                      isPortalAdmin()
+                    );
+
+      allow list: if isSignedIn() &&
+                     (
+                       resource.data.destino == 'todos' ||
+                       resource.data.autorUid == request.auth.uid ||
+                       ('recipientUid' in resource.data && resource.data.recipientUid == request.auth.uid)
+                     );
+
+      allow create: if isSignedIn() &&
+                       isValidId(noticeId) &&
+                       incoming().keys().hasAll([
+                         'titulo',
+                         'texto',
+                         'tipo',
+                         'destino',
+                         'autor',
+                         'autorUid',
+                         'data',
+                         'createdAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'titulo',
+                         'texto',
+                         'tipo',
+                         'destino',
+                         'autor',
+                         'autorUid',
+                         'recipientUid',
+                         'data',
+                         'imageUrl',
+                         'createdAt'
+                       ]) &&
+                       incoming().autorUid == request.auth.uid &&
+                       isValidNotice(incoming()) &&
+                       isPortalPublisher();
+
+      allow update: if false;
+
+      allow delete: if isSignedIn() &&
+                       isValidId(noticeId) &&
+                       resource != null &&
+                       (existing().autorUid == request.auth.uid || isPortalAdmin());
+    }
+
+    // 5. Per-student progress & task notebook sync
+    match /studentSync/{uid} {
+      allow get: if isSignedIn() &&
+                    isValidId(uid) &&
+                    (request.auth.uid == uid || isPortalAdmin());
+
+      allow list: if isSignedIn() &&
+                     resource.data.uid == request.auth.uid;
+
+      allow create: if isSignedIn() &&
+                       isValidId(uid) &&
+                       request.auth.uid == uid &&
+                       incoming().uid == uid &&
+                       incoming().keys().hasAll([
+                         'uid',
+                         'studentName',
+                         'portalRole',
+                         'completedUnitKeys',
+                         'taskAnswers',
+                         'createdAt',
+                         'updatedAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'uid',
+                         'studentName',
+                         'portalRole',
+                         'completedUnitKeys',
+                         'taskAnswers',
+                         'createdAt',
+                         'updatedAt'
+                       ]) &&
+                       isValidStudentSync(incoming());
+
+      allow update: if isSignedIn() &&
+                       isValidId(uid) &&
+                       request.auth.uid == uid &&
+                       isValidStudentSync(incoming()) &&
+                       incoming().uid == existing().uid &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().diff(existing()).affectedKeys().hasOnly([
+                         'studentName',
+                         'portalRole',
+                         'completedUnitKeys',
+                         'taskAnswers',
+                         'updatedAt'
+                       ]);
+
+      allow delete: if isSignedIn() && isValidId(uid) && request.auth.uid == uid;
+    }
+  }
+}
